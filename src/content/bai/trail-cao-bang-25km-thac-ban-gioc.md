@@ -47,9 +47,9 @@ Chạy trail cần chuẩn bị gì nếu chị muốn vừa vận động, vừ
 
 Giang tham gia cự ly 25 km của giải chạy siêu đường mòn “Non nước Cao Bằng” năm 2026, còn có tên Ultra Trail Cao Bằng 2026. Trong ảnh ở khu phát race kit, Giang cầm số BIB 2233, đứng cùng mọi người trước phông của giải. Bức ảnh có mười người; điều đó không có nghĩa ai cũng đăng ký cùng cự ly.
 
-![Giang cầm số BIB 2233, đứng giữa chín người đã được che mặt trước phông giải chạy Non nước Cao Bằng 2026](../../assets/anh/trail-cao-bang-25km/trail-cao-bang-nhan-race-kit-che-mat.webp)
+![Giang cầm số BIB 2233, đứng cùng nhóm bạn trước phông giải chạy Non nước Cao Bằng 2026](../../assets/anh/trail-cao-bang-25km/trail-cao-bang-nhan-race-kit.webp)
 
-*Ảnh thật trước phông của giải. Mặt những người đi cùng đã được che.*
+*Giang và nhóm bạn tại khu nhận race kit.*
 
 Chị cũng có thể đọc [chuyến trail núi Hàm Lợn của Giang](/bai/trail-nui-ham-lon-noc-nha-thu-do/) để xem thêm một chuyến đi khác. Hai bài là hai câu chuyện riêng, chưa đủ làm thành giáo án tăng cự ly từ Hàm Lợn lên Cao Bằng.
 
