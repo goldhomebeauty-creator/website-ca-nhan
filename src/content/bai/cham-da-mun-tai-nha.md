@@ -95,7 +95,7 @@ Bôi sau rửa mặt khi da còn hơi ẩm để giúp giữ ẩm tốt hơn.
 
 ## Chống nắng: bắt buộc, không thể bỏ
 
-Chống nắng là bước nhiều chị bỏ qua nhất khi da đang mụn. Lý do thường gặp: sợ kem chống nắng làm bít lỗ chân lông hoặc nặng da hơn.
+Chống nắng là bước nhiều chị bỏ qua nhất khi da đang mụn. Lý do thường gặp: sợi kem chống nắng làm bít lỗ chân lông hoặc nặng da hơn.
 
 Có 3 lý do chống nắng là bắt buộc với da mụn:
 1. Vết thâm sau mụn (PIH - post-inflammatory hyperpigmentation) đậm hơn rất nhiều khi tiếp xúc ánh nắng mà không được bảo vệ. Không có chống nắng, dù chăm da bao nhiêu, vết thâm cũng khó mờ.
