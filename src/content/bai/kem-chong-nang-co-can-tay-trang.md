@@ -53,7 +53,7 @@ Giang gợi ý chị đặt hai món đang có cạnh nhau và đọc nhãn. M�
 
 Nếu chị chưa chắc lớp chống nắng buổi sáng đã được dùng đúng, có thể đọc trước [cách bôi kem chống nắng đúng cách](/bai/cach-boi-kem-chong-nang/). Câu chuyện làm sạch buổi tối nên dựa trên những gì mình thật sự đã bôi, không dựa trên một chu trình mẫu trên mạng.
 
-![Hai tay cầm tờ hướng dẫn cạnh tuýp trắng không nhãn](../../assets/anh/boi-kem-chong-nang-co-can-tay-trang-khong-01-doc-huong-dan.webp)
+<img src="/anh/bai-seo-2026-12-15/boi-kem-chong-nang-co-can-tay-trang-khong-01-doc-huong-dan.webp" alt="Tay cầm tờ hướng dẫn cạnh tuýp trắng, minh họa kiểm tra kem chống nắng có cần tẩy trang không" width="1536" height="1024" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI.*
 
@@ -69,7 +69,7 @@ Nếu đã thêm tẩy trang mà da càng khó chịu, cũng không thể kết 
 
 Ví dụ, chị chỉ cần ghi ngày bắt đầu, tên sản phẩm, có rát lúc rửa hay sau khi bôi dưỡng. Đây không phải cách tự chẩn đoán dị ứng; đó là thông tin để việc đánh giá sau này cụ thể hơn.
 
-![Tuýp trắng và hũ kem không nhãn bên cửa sổ](../../assets/anh/boi-kem-chong-nang-co-can-tay-trang-khong-02-co-ban.webp)
+<img src="/anh/bai-seo-2026-12-15/boi-kem-chong-nang-co-can-tay-trang-khong-02-co-ban.webp" alt="Tuýp trắng và hũ không nhãn, minh họa bài giải thích bôi kem chống nắng có cần tẩy trang không" width="1672" height="940" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI.*
 
@@ -88,7 +88,7 @@ Với chị có lịch làm việc dày, có thể chuẩn bị khu vực rửa 
 
 Nếu thường xuyên [rửa mặt xong da khô căng](/bai/rua-mat-xong-da-cang/), chị đọc thêm bài riêng để xem lại thói quen. Ở đây, Giang chỉ muốn giữ một ranh giới rõ: làm sạch là bước chăm sóc, không phải phép thử sức chịu đựng của da.
 
-![Khăn trắng gấp gọn cạnh cốc nước và chậu cây](../../assets/anh/boi-kem-chong-nang-co-can-tay-trang-khong-03-khan-sach.webp)
+<img src="/anh/bai-seo-2026-12-15/boi-kem-chong-nang-co-can-tay-trang-khong-03-khan-sach.webp" alt="Khăn gấp cạnh cốc nước và cây xanh, minh họa đồ dùng khi tẩy trang sau kem chống nắng" width="1536" height="1024" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI.*
 
@@ -104,7 +104,7 @@ Nếu đã có một cách làm sạch dễ chịu và phù hợp, việc giữ 
 
 Một điều dễ nhầm nữa là cho rằng khô căng chứng minh dầu đã được lấy hết. Cảm giác ấy không đo được hiệu quả tẩy chống nắng. Chị nên chú ý khả năng dung nạp, thay vì cố lặp lại một cảm giác sau rửa mà mình tưởng là “chuẩn”.
 
-![Bàn tay tách một hũ khỏi nhóm chai lọ không nhãn](../../assets/anh/boi-kem-chong-nang-co-can-tay-trang-khong-04-bot-san-pham.webp)
+<img src="/anh/bai-seo-2026-12-15/boi-kem-chong-nang-co-can-tay-trang-khong-04-bot-san-pham.webp" alt="Tay tách một hũ khỏi nhóm chai lọ, minh họa chọn sản phẩm tẩy trang sau kem chống nắng" width="1536" height="1024" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI.*
 
@@ -120,7 +120,7 @@ Với cảm giác khó chịu nhẹ nhưng lặp lại, chị có thể đọc t
 
 Khi xây lại [chu trình chăm sóc da tuổi 40](/bai/cham-soc-da-tuoi-40/), hãy giữ cho bước cuối ngày đủ đơn giản để làm đều. Giang mong chị biết vì sao mình cần một sản phẩm, trước khi nghĩ rằng phải thêm nó chỉ để chăm da cho đủ bộ.
 
-![Hũ kem mở nắp cạnh khăn bông và bát nước](../../assets/anh/boi-kem-chong-nang-co-can-tay-trang-khong-05-duong-am.webp)
+<img src="/anh/bai-seo-2026-12-15/boi-kem-chong-nang-co-can-tay-trang-khong-05-duong-am.webp" alt="Hũ kem cạnh khăn bông, minh họa dưỡng ẩm sau khi tẩy trang làm sạch kem chống nắng" width="1672" height="940" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI.*
 

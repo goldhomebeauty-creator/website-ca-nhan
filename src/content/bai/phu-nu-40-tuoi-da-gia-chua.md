@@ -56,7 +56,7 @@ Tổ chức Y tế Thế giới, viết tắt WHO, mô tả định kiến tuổ
 
 Nếu điều chị đang lo chủ yếu là vài thay đổi trên da, chị có thể đọc [dấu hiệu lão hóa da sớm](/bai/lao-hoa-da-som/) để phân biệt quan sát với kết luận. Còn ở đây, Giang muốn để lại khoảng trống cho một câu hỏi đời thường hơn: có việc gì chị đang muốn làm mà cứ hoãn vì nghĩ mình đã muộn?
 
-![Sổ mở, bút và tách cà phê trên bàn có ánh nắng](../../assets/anh/phu-nu-40-tuoi-da-gia-chua-01-so-ca-phe.webp)
+<img src="/anh/bai-seo-2026-12-15/phu-nu-40-tuoi-da-gia-chua-01-so-ca-phe.webp" alt="Sổ mở, bút và tách cà phê, minh họa khoảng suy ngẫm về câu hỏi phụ nữ 40 tuổi đã già chưa" width="1672" height="940" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI.*
 
@@ -72,7 +72,7 @@ Chị được phép bắt đầu lại một thói quen. Không cần đợi m�
 
 Giang muốn nói về thay đổi như một việc được tập dần. Chị có thể thấy ngày hôm nay chưa khác nhiều, nhưng vẫn biết mình đã dành một khoảng thời gian có chủ ý. Giá trị của khoảng ấy không nhất thiết phải hiện ngay trên khuôn mặt.
 
-![Điện thoại úp cạnh tách trà và một bàn tay](../../assets/anh/phu-nu-40-tuoi-da-gia-chua-02-dien-thoai.webp)
+<img src="/anh/bai-seo-2026-12-15/phu-nu-40-tuoi-da-gia-chua-02-dien-thoai.webp" alt="Điện thoại úp cạnh tách trà và bàn tay, minh họa khoảng nghỉ cho phụ nữ tuổi 40" width="1536" height="1024" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI.*
 
@@ -92,7 +92,7 @@ Bài [chăm sóc bản thân không phải ích kỷ](/bai/cham-soc-ban-than-kho
 
 Chị có thể giữ một khoảng nghỉ chỉ dành cho mình và chọn buổi chăm da vừa với sức lực hôm đó. Điều đáng nhìn lại là chị có thấy cách sắp xếp này phù hợp để tiếp tục hay cần nhờ ai chia sẻ thêm.
 
-![Tách trà và sách trên bàn cạnh ghế bành bên cửa sổ](../../assets/anh/phu-nu-40-tuoi-da-gia-chua-03-ghe-va-tra.webp)
+<img src="/anh/bai-seo-2026-12-15/phu-nu-40-tuoi-da-gia-chua-03-ghe-va-tra.webp" alt="Ghế bành bên cửa sổ cạnh trà và sách, minh họa góc thư giãn của phụ nữ tuổi 40" width="1536" height="1024" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI.*
 
@@ -106,7 +106,7 @@ Giang biết lời “đừng so sánh” đôi khi quá dễ nói. Nếu chị 
 
 Nếu da [chưa đẹp như kỳ vọng](/bai/da-chua-dep-nhu-ky-vong/), chị có thể điều chỉnh kỳ vọng mà vẫn tiếp tục chăm. Không cần chọn một trong hai: hoặc phải trẻ hơn ngay, hoặc bỏ mặc hoàn toàn. Mình có nhiều cách ở giữa để quyết định theo nhu cầu và điều kiện thật.
 
-![Bàn tay bên giỏ mây đựng ba hũ không nhãn và giấy trống](../../assets/anh/phu-nu-40-tuoi-da-gia-chua-04-gio-my-pham.webp)
+<img src="/anh/bai-seo-2026-12-15/phu-nu-40-tuoi-da-gia-chua-04-gio-my-pham.webp" alt="Tay bên giỏ mây đựng ba hũ không nhãn, minh họa chọn mỹ phẩm vừa nhu cầu của phụ nữ tuổi 40" width="1672" height="941" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI.*
 
@@ -124,7 +124,7 @@ Giang không muốn một câu “hãy yêu bản thân” thay cho sự giúp �
 
 Với câu hỏi tuổi 40, điều Giang muốn gửi chị là một khoảng mở: mình vẫn có thể hỏi cơ thể cần gì, muốn học gì và cần ai giúp. Chị không phải trẻ hơn một con số nào đó mới xứng đáng được chăm sóc tận tình.
 
-![Hai bàn tay cạnh sổ mở, cốc nước và điện thoại úp](../../assets/anh/phu-nu-40-tuoi-da-gia-chua-05-tam-dung.webp)
+<img src="/anh/bai-seo-2026-12-15/phu-nu-40-tuoi-da-gia-chua-05-tam-dung.webp" alt="Hai bàn tay cạnh sổ, nước và điện thoại úp, minh họa thời gian dành cho mình của phụ nữ tuổi 40" width="1672" height="941" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI.*
 

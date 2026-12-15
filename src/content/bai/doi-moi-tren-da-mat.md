@@ -56,7 +56,7 @@ Nếu nhận thấy một đốm, chị có thể nhớ lại lần đầu nhìn
 
 Có chị lo ngay rằng những đốm này nghĩa là mình đã “già hẳn”. Giang muốn mình tách chuyện sức khoẻ da khỏi cách đánh giá con người. Một đặc điểm trên mặt cần được hiểu đúng; nó không phải bản nhận xét về tuổi tác hay việc chị chăm mình có đủ tốt không.
 
-![Tay ghi sổ cạnh gương cầm tay và tách trà](../../assets/anh/doi-moi-tren-da-mat-01-so-va-guong.webp)
+<img src="/anh/bai-seo-2026-12-15/doi-moi-tren-da-mat-01-so-va-guong.webp" alt="Tay ghi sổ cạnh gương, minh họa theo dõi thay đổi trong bài về đồi mồi trên da mặt" width="1536" height="1024" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI. Không phải ảnh biểu hiện hay tổn thương da.*
 
@@ -86,7 +86,7 @@ Vì mức phơi nắng tích lũy cũng liên quan, không chỉ con số tuổi
 
 Ví dụ minh hoạ, chị có thể ít đi du lịch nhưng thường xuyên chờ đón con ở khu vực không có mái che. Một lịch chống nắng chỉ áp dụng ngày đi biển sẽ bỏ qua tình huống ấy. Chị nên chuẩn bị theo hoạt động thật, thay vì theo cảm giác hôm nay có phải ngày “đi chơi nắng” không.
 
-![Mũ vải rộng vành và ô gấp trên ghế cạnh cửa](../../assets/anh/doi-moi-tren-da-mat-02-mu-va-o.webp)
+<img src="/anh/bai-seo-2026-12-15/doi-moi-tren-da-mat-02-mu-va-o.webp" alt="Mũ rộng vành và ô gấp trên ghế, minh họa che nắng khi có đồi mồi trên da mặt" width="1536" height="1024" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI. Không phải ảnh biểu hiện hay tổn thương da.*
 
@@ -105,7 +105,7 @@ Chị nên ưu tiên bảo vệ da trước nắng và xác định đúng đố
 
 Bài [bôi kem chống nắng đúng lượng](/bai/cach-boi-kem-chong-nang/) hướng dẫn phần thao tác.
 
-![Tuýp trắng và hũ kem không nhãn bên cửa sổ](../../assets/anh/doi-moi-tren-da-mat-04-co-ban.webp)
+<img src="/anh/bai-seo-2026-12-15/doi-moi-tren-da-mat-03-co-ban.webp" alt="Tuýp trắng và hũ không nhãn bên cửa sổ, minh họa chăm da cơ bản khi lo đồi mồi trên da mặt" width="1672" height="940" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI. Không phải ảnh biểu hiện hay tổn thương da.*
 
@@ -113,7 +113,7 @@ Khi xem lại [chăm sóc da tuổi 40](/bai/cham-soc-da-tuoi-40/), chị cũng 
 
 Giang không đưa công thức tẩy đốm tại nhà ở đây. Khi chưa biết mình đang tác động vào tổn thương gì, việc cố làm nó bong hoặc đổi màu không giúp chị hiểu da hơn. Chị nên hỏi bác sĩ da liễu về kết quả khám xác định đốm, rủi ro và cách theo dõi trước khi quyết định.
 
-![Hai tay cầm tờ hướng dẫn cạnh tuýp trắng không nhãn](../../assets/anh/doi-moi-tren-da-mat-03-doc-huong-dan.webp)
+<img src="/anh/bai-seo-2026-12-15/doi-moi-tren-da-mat-04-doc-huong-dan.webp" alt="Hai tay cầm tờ hướng dẫn, minh họa tìm hiểu sản phẩm khi có đồi mồi trên da mặt" width="1536" height="1024" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI. Không phải ảnh biểu hiện hay tổn thương da.*
 
@@ -133,7 +133,7 @@ Trước buổi khám, chị có thể mang ảnh cũ nếu tình cờ có, danh
 
 Giang muốn câu hỏi đầu tiên của mình đổi từ “bôi gì cho mất” sang “đây là gì”. Khi đã hiểu đúng, chị mới có nền để cân nhắc chăm sóc, theo dõi hay thẩm mỹ mà không bị cuốn theo lời hứa.
 
-![Bàn tay đánh dấu một ô trong cuốn lịch trống](../../assets/anh/doi-moi-tren-da-mat-05-ghi-lich.webp)
+<img src="/anh/bai-seo-2026-12-15/doi-moi-tren-da-mat-05-ghi-lich.webp" alt="Tay đánh dấu ô lịch, minh họa duy trì nếp chăm sóc khi có đồi mồi trên da mặt" width="1672" height="941" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI. Không phải ảnh biểu hiện hay tổn thương da.*
 

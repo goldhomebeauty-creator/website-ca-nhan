@@ -56,7 +56,7 @@ Một cách sắp xếp dễ làm là đặt kem cạnh nơi chị chuẩn bị 
 
 Nếu chị đang chăm nám, phần chọn cách bảo vệ theo vấn đề sắc tố có trong bài [chống nắng cho da nám](/bai/chong-nang-cho-da-nam/). Bài này tập trung vào lượng và thao tác bôi, để chị không phải đọc lại toàn bộ câu chuyện về nám.
 
-![Hai tay cầm tờ hướng dẫn cạnh tuýp trắng không nhãn](../../assets/anh/cach-boi-kem-chong-nang-dung-cach-01-doc-huong-dan.webp)
+<img src="/anh/bai-seo-2026-12-15/cach-boi-kem-chong-nang-dung-cach-01-doc-huong-dan.webp" alt="Hai tay cầm tờ hướng dẫn cạnh tuýp trắng, minh họa tìm hiểu cách bôi kem chống nắng" width="1536" height="1024" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI.*
 
@@ -70,7 +70,7 @@ Chị có thể đặt tuýp kem trước gương, đọc lại mục cách dùn
 
 Với ngày bận, việc cần rút ngắn có thể là một bước trang điểm không thiết yếu. Giang không chọn cắt bớt lượng chống nắng chỉ để kịp ra cửa. Nếu kết cấu hiện tại khó dùng đúng lượng, đó là thông tin để chị cân nhắc một kết cấu khác, không phải bằng chứng da chị “không hợp chống nắng”.
 
-![Tuýp trắng và hũ kem không nhãn bên cửa sổ](../../assets/anh/cach-boi-kem-chong-nang-dung-cach-02-co-ban.webp)
+<img src="/anh/bai-seo-2026-12-15/cach-boi-kem-chong-nang-dung-cach-02-co-ban.webp" alt="Tuýp trắng và hũ không nhãn bên cửa sổ, minh họa chuẩn bị trước khi bôi kem chống nắng" width="1672" height="940" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI.*
 
@@ -89,7 +89,7 @@ Ví dụ, chị có thể bôi trước khi chuẩn bị túi và kiểm lại �
 
 Phần cổ dễ bị quên vì nằm ngoài vùng trang điểm. Bài [chăm sóc da cổ tại nhà](/bai/cham-soc-da-co-tai-nha/) giúp chị nối bước này với chăm da hằng ngày. Nếu đang xây lại cả chu trình, chị xem thêm [chăm sóc da tuổi 40](/bai/cham-soc-da-tuoi-40/).
 
-![Mũ cói treo trên kệ có kính râm và tuýp trắng](../../assets/anh/cach-boi-kem-chong-nang-dung-cach-03-ke-chong-nang.webp)
+<img src="/anh/bai-seo-2026-12-15/cach-boi-kem-chong-nang-dung-cach-03-ke-chong-nang.webp" alt="Mũ treo trên kệ có kính râm và tuýp trắng, minh họa che chắn kết hợp bôi kem chống nắng" width="1536" height="864" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI.*
 
@@ -105,7 +105,7 @@ Nếu da đang rát hoặc đỏ khi bôi, hãy xem đó là tín hiệu cần d
 
 Chị cũng đừng lấy độ sáng của da ngay sau bôi làm điểm chấm hiệu quả. Lớp màu trên bề mặt và tình trạng [da sạm xỉn màu](/bai/da-sam-xin-mau/) là hai chuyện khác nhau. Một ảnh chụp dưới ánh sáng đẹp không cho biết mức bảo vệ chị đang nhận được.
 
-![Mũ vải rộng vành và ô gấp trên ghế cạnh cửa](../../assets/anh/cach-boi-kem-chong-nang-dung-cach-04-mu-va-o.webp)
+<img src="/anh/bai-seo-2026-12-15/cach-boi-kem-chong-nang-dung-cach-04-mu-va-o.webp" alt="Mũ rộng vành và ô gấp trên ghế, minh họa che chắn kết hợp bôi kem chống nắng" width="1536" height="1024" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI.*
 
@@ -117,7 +117,7 @@ Trong ngày làm việc, chị có thể nhìn lịch để biết lúc nào ph�
 
 Đến tối, mình chuyển sang câu hỏi làm sạch. Chị không cần suy ra rằng bôi càng nhiều lớp trong ngày thì càng phải chà mạnh. Bài [bôi kem chống nắng có cần tẩy trang không](/bai/kem-chong-nang-co-can-tay-trang/) giải thích cách lựa chọn bước làm sạch theo lớp sản phẩm thực tế.
 
-![Hai bàn tay cầm khăn bông bên chậu rửa](../../assets/anh/cach-boi-kem-chong-nang-dung-cach-05-tham-khan.webp)
+<img src="/anh/bai-seo-2026-12-15/cach-boi-kem-chong-nang-dung-cach-05-tham-khan.webp" alt="Hai tay thấm khăn bên chậu rửa, minh họa làm sạch da sau ngày bôi kem chống nắng" width="1536" height="1024" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI.*
 

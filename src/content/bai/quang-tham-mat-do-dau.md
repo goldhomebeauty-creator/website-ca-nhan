@@ -57,7 +57,7 @@ Giang muốn chị nghĩ tới sự khác nhau giữa màu của một vật và
 
 Nếu chị đang lo cả khuôn mặt nhìn mệt, bài [da sạm xỉn màu](/bai/da-sam-xin-mau/) nói về vấn đề rộng hơn. Với vùng mắt, mình cần thận trọng hơn vì cảm giác “tối” chưa cho biết đó là thay đổi sắc tố, bóng hay một biểu hiện khác.
 
-![Tay ghi sổ cạnh gương cầm tay và tách trà](../../assets/anh/quang-tham-mat-do-dau-01-so-va-guong.webp)
+<img src="/anh/bai-seo-2026-12-15/quang-tham-mat-do-dau-01-so-va-guong.webp" alt="Tay ghi sổ cạnh gương, minh họa theo dõi thói quen khi tìm hiểu quầng thâm mắt do đâu" width="1536" height="1024" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI. Không phải ảnh biểu hiện hay tổn thương da.*
 
@@ -73,7 +73,7 @@ Nếu cần xem lại lịch sinh hoạt, chị có thể đọc [giấc ngủ v
 
 Vùng mắt cũng có thể thay đổi theo tuổi. Điều đó không đủ để kết luận chị đang có [dấu hiệu lão hóa da sớm](/bai/lao-hoa-da-som/). Muốn đánh giá cần nhìn diễn biến tổng thể, không dùng một chi tiết để chấm điểm tuổi của cả khuôn mặt.
 
-![Đèn vàng, cuốn sách và cốc nước ở đầu giường](../../assets/anh/quang-tham-mat-do-dau-02-dau-giuong.webp)
+<img src="/anh/bai-seo-2026-12-15/quang-tham-mat-do-dau-02-dau-giuong.webp" alt="Đèn vàng, sách và cốc nước đầu giường, minh họa nếp ngủ trong bài về quầng thâm mắt" width="1672" height="941" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI. Không phải ảnh biểu hiện hay tổn thương da.*
 
@@ -83,7 +83,7 @@ Chị có thể bắt đầu bằng nghỉ ngơi phù hợp, hạn chế dụi m
 
 Với bọng nhẹ, chườm mát có thể giúp vùng mắt bớt sưng và vẻ thâm bớt rõ trong một số trường hợp; đây không phải cách xóa sắc tố lâu năm. Kính râm cũng là một phần bảo vệ vùng mắt khi ra ngoài. [Cleveland Clinic về chăm tại nhà](https://my.clevelandclinic.org/health/diseases/23128-dark-circles-under-eyes). Nếu có đau, thay đổi thị lực hoặc sưng mới chỉ một bên, chị ưu tiên đi khám như hướng dẫn cuối bài.
 
-![Khăn trắng gấp gọn cạnh cốc nước và chậu cây](../../assets/anh/quang-tham-mat-do-dau-04-khan-sach.webp)
+<img src="/anh/bai-seo-2026-12-15/quang-tham-mat-do-dau-03-khan-sach.webp" alt="Khăn trắng gấp cạnh cốc nước và cây xanh, minh họa đồ dùng chăm da vùng quầng thâm mắt" width="1536" height="1024" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI. Không phải ảnh biểu hiện hay tổn thương da.*
 
@@ -100,7 +100,7 @@ Một ghi chép đơn giản về các sản phẩm quanh mắt có ích khi đi
 
 Nếu đang xây lại [chu trình chăm da tuổi 40](/bai/cham-soc-da-tuoi-40/), vùng mắt nên được đặt trong cùng cách chăm phù hợp, không trở thành một danh sách mua sắm riêng ngày càng dài.
 
-![Mũ vải rộng vành và ô gấp trên ghế cạnh cửa](../../assets/anh/quang-tham-mat-do-dau-03-mu-va-o.webp)
+<img src="/anh/bai-seo-2026-12-15/quang-tham-mat-do-dau-04-mu-va-o.webp" alt="Mũ rộng vành và ô gấp cạnh cửa, minh họa che nắng trong bài về quầng thâm mắt" width="1536" height="1024" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI. Không phải ảnh biểu hiện hay tổn thương da.*
 
@@ -128,7 +128,7 @@ Trước buổi khám, một ảnh nguyên trạng và câu mô tả rõ “mớ
 
 Với vùng mắt, hiểu đúng quan trọng hơn việc bôi nhiều. Chị có thể chăm những thói quen trong khả năng, đồng thời cho mình quyền nhờ đánh giá khi điều đang thấy không còn là một lo lắng thẩm mỹ đơn thuần.
 
-![Bàn tay tách một hũ khỏi nhóm chai lọ không nhãn](../../assets/anh/quang-tham-mat-do-dau-05-bot-san-pham.webp)
+<img src="/anh/bai-seo-2026-12-15/quang-tham-mat-do-dau-05-bot-san-pham.webp" alt="Tay tách một hũ khỏi nhóm chai lọ, minh họa chọn lọc mỹ phẩm khi chăm vùng quầng thâm mắt" width="1536" height="1024" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI. Không phải ảnh biểu hiện hay tổn thương da.*
 

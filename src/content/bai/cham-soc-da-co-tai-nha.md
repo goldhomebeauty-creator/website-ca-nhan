@@ -53,7 +53,7 @@ Nếu đang xây lại [chăm sóc da mặt tuổi 40](/bai/cham-soc-da-tuoi-40/
 
 Một ví dụ sắp xếp: trước khi ra cửa, chị kiểm phần da hở theo bộ quần áo hôm đó, thay vì bôi theo bộ đồ ngày hôm qua. Áo kín cổ và áo cổ rộng tạo ra vùng cần che khác nhau. Việc chú ý thực tế này hữu ích hơn cảm giác “đã bôi quanh mặt nên chắc là đủ”.
 
-![Mũ cói, kính râm, ô gấp và tuýp không nhãn trên ghế](../../assets/anh/cach-cham-soc-da-co-tai-nha-01-che-nang.webp)
+<img src="/anh/bai-seo-2026-12-15/cach-cham-soc-da-co-tai-nha-01-che-nang.webp" alt="Mũ cói, kính râm và ô gấp trên ghế, minh họa che nắng khi chăm sóc da cổ tại nhà" width="1536" height="1024" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI.*
 
@@ -82,7 +82,7 @@ Giang gợi ý một cách quyết định đơn giản:
 
 Không cần mua một món chỉ vì trên hộp có chữ “cổ”. Tên gọi theo vùng dùng không tự chứng minh nó sẽ phù hợp hơn với chị.
 
-![Bàn tay tách một hũ khỏi nhóm chai lọ không nhãn](../../assets/anh/cach-cham-soc-da-co-tai-nha-04-bot-san-pham.webp)
+<img src="/anh/bai-seo-2026-12-15/cach-cham-soc-da-co-tai-nha-02-bot-san-pham.webp" alt="Tay tách một hũ khỏi nhóm chai lọ, minh họa chọn ít sản phẩm khi chăm sóc da cổ tại nhà" width="1536" height="1024" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI.*
 
@@ -90,7 +90,7 @@ Mình vẫn cần hỏi món đó nhằm giải quyết điều gì, dùng thế
 
 Nếu khó chịu chính là khô, bài [da khô phải làm sao](/bai/da-kho-phai-lam-sao/) giúp chị hiểu nền chăm dưỡng ẩm.
 
-![Hũ kem mở nắp cạnh khăn bông và bát nước](../../assets/anh/cach-cham-soc-da-co-tai-nha-02-duong-am.webp)
+<img src="/anh/bai-seo-2026-12-15/cach-cham-soc-da-co-tai-nha-03-duong-am.webp" alt="Hũ kem mở nắp cạnh khăn bông, minh họa bước dưỡng ẩm khi chăm sóc da cổ tại nhà" width="1672" height="940" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI.*
 
@@ -98,7 +98,7 @@ Giang không đặt công thức nồng độ hay lịch tăng hoạt chất cho
 
 Chị có thể nối chăm cổ vào bước dưỡng đang có, rồi quan sát phản ứng riêng của vùng này. Chậm lại để biết da đang phản ứng với điều gì sẽ dễ theo dõi hơn.
 
-![Hai tay cầm tờ hướng dẫn cạnh tuýp trắng không nhãn](../../assets/anh/cach-cham-soc-da-co-tai-nha-03-doc-huong-dan.webp)
+<img src="/anh/bai-seo-2026-12-15/cach-cham-soc-da-co-tai-nha-04-doc-huong-dan.webp" alt="Hai tay cầm tờ hướng dẫn cạnh tuýp trắng, minh họa đọc cách dùng khi chăm sóc da cổ tại nhà" width="1536" height="1024" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI.*
 
@@ -126,7 +126,7 @@ Nếu cổ ngứa rát kéo dài, tái diễn hoặc có phát ban, hãy đi kh�
 
 Điều chị có thể bắt đầu hôm nay là xem cổ như một phần của làn da mình đang chăm, với cùng sự nhẹ nhàng và chú ý. Không cần một lời hứa xoá hết nếp mới thấy việc đó có ý nghĩa.
 
-![Bàn tay đánh dấu một ô trong cuốn lịch trống](../../assets/anh/cach-cham-soc-da-co-tai-nha-05-ghi-lich.webp)
+<img src="/anh/bai-seo-2026-12-15/cach-cham-soc-da-co-tai-nha-05-ghi-lich.webp" alt="Tay đánh dấu lịch trống, minh họa duy trì thói quen chăm sóc da cổ tại nhà" width="1672" height="941" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI.*
 
