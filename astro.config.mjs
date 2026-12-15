@@ -15,6 +15,7 @@ export default defineConfig({
     '/bai/kien-nhan-voi-lan-da/': { status: 301, destination: '/bai/kien-nhan-khi-cham-da/' },
     '/bai/sai-lam-khien-nam-dam-hon/': { status: 301, destination: '/bai/sai-lam-khi-cham-da-nam/' },
     '/bai/chong-nang-cho-da-bi-nam/': { status: 301, destination: '/bai/chong-nang-cho-da-nam/' },
+    '/bai/kiem-tra-thuong-hieu-mien-phi/': { status: 301, destination: '/bai/tra-cuu-nhan-hieu/' },
   },
   // Ảnh được Astro nén và chia cỡ ngay lúc build bằng sharp (miễn phí),
   // không gọi dịch vụ Cloudflare Images lúc chạy.
