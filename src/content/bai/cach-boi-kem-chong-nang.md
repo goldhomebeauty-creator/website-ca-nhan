@@ -89,7 +89,7 @@ Ví dụ, chị có thể bôi trước khi chuẩn bị túi và kiểm lại �
 
 Phần cổ dễ bị quên vì nằm ngoài vùng trang điểm. Bài [chăm sóc da cổ tại nhà](/bai/cham-soc-da-co-tai-nha/) giúp chị nối bước này với chăm da hằng ngày. Nếu đang xây lại cả chu trình, chị xem thêm [chăm sóc da tuổi 40](/bai/cham-soc-da-tuoi-40/).
 
-<img src="/anh/bai-seo-2026-12-15/cach-boi-kem-chong-nang-dung-cach-03-ke-chong-nang.webp" alt="Mũ treo trên kệ có kính râm và tuýp trắng, minh họa che chắn kết hợp bôi kem chống nắng" width="1536" height="864" loading="lazy" decoding="async" />
+<img src="/anh/bai-seo-2026-12-15/cach-boi-kem-chong-nang-dung-cach-03-ke-chong-nang.webp" alt="Mũ cói treo tường phía trên kệ có kính râm và tuýp trắng, minh họa che chắn kết hợp bôi kem chống nắng" width="1536" height="864" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI.*
 
