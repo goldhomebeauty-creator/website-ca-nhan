@@ -23,8 +23,6 @@ lienQuan:
 
 Mất điện có dùng được wifi không? Thường là không, kể cả khi laptop của chị còn đầy pin. Cục phát wifi trong nhà chạy bằng điện ổ cắm, nên mất điện là nó tắt theo. Với người bán hàng online, đó là lúc cả cửa hàng đóng lại.
 
-*Bài viết theo lời mời trao đổi bài viết với anh Thẩm Đức Tâm, người sáng lập Daikon, công ty bán bộ lưu điện (boluudienonline.com). Anh Tâm cũng đã viết một bài về Giang. Hai người học cùng khóa IPS 17.*
-
 ## Nghề của Giang mà mất điện thì kẹt ở đâu?
 
 Giang làm nghề chăm da và bán mỹ phẩm. Nghe thì chẳng liên quan gì tới điện đóm, vậy mà ngồi kể ra mới thấy gần như việc nào cũng cắm vào ổ điện.
@@ -97,3 +95,5 @@ Anh hay nói: "Vốn không phải là tiền. Vốn là chuyên môn và chữ 
 Chuyện da hay chuyện điện, Giang thấy giống nhau ở một điểm: chuẩn bị lúc bình thường thì nhẹ, lo lúc đã có chuyện thì mệt. Chị dành mười phút tối nay sao lưu sổ khách, nhớ đặt mật khẩu nhé.
 
 Nếu chị cũng đang gây dựng một cái tên riêng để bán hàng, đọc thêm bài [tra cứu nhãn hiệu](/bai/tra-cuu-nhan-hieu/) của Giang. Còn nghề của chị, mất điện thì kẹt ở đâu trước? Kể Giang nghe với.
+
+*Bài viết hợp tác cùng Daikon (boluudienonline.com).*
