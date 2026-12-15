@@ -1,6 +1,6 @@
 ---
-tieuDe: "Kiểm tra thương hiệu miễn phí: trải nghiệm thật của Giang"
-moTa: "Kiểm tra thương hiệu trước khi in bao bì có khó không? Giang kể lần tự tra tên BA12DAYS trên nhanhieu.vn, cách đọc bảng màu và mẹo cho chị mới bán hàng."
+tieuDe: "Tra cứu nhãn hiệu miễn phí: trải nghiệm thật của Giang"
+moTa: "Tra cứu nhãn hiệu trước khi in bao bì có khó không? Giang kể lần tự tra tên BA12DAYS trên nhanhieu.vn, cách đọc bảng màu và mẹo cho chị mới bán hàng."
 ngay: 2026-12-15
 chuDe: goc-tam-su
 anh: ../../assets/anh/tro-chuyen-laptop.webp
@@ -11,7 +11,7 @@ tomTat:
   - "Nhãn đã đăng ký đó chính là nhãn của bên Giang."
   - "Chị sắp bán hàng thì nên tra tên trước khi in bao bì."
 hoiDap:
-  - hoi: "Kiểm tra thương hiệu trên nhanhieu.vn có mất phí không?"
+  - hoi: "Tra cứu nhãn hiệu trên nhanhieu.vn có mất phí không?"
     dap: "Không mất phí, tính đến ngày 15/12/2026. Giang tra được ngay mà không cần tạo tài khoản. Trang có giới hạn số lượt tra mỗi ngày."
   - hoi: "Thương hiệu và nhãn hiệu có khác nhau không?"
     dap: "Trong thủ tục đăng ký thì không, theo phần hỏi đáp của trang (nguồn: nhanhieu.vn/huong-dan). Thứ chị nộp đơn gọi là nhãn hiệu, ví dụ cái tên hoặc logo. Còn ngoài đời, \"thương hiệu\" thường được hiểu rộng hơn, gồm cả uy tín và cảm nhận của khách."
@@ -23,15 +23,15 @@ lienQuan:
   - cach-doc-bang-thanh-phan-my-pham
 ---
 
-Kiểm tra thương hiệu là việc tra xem cái tên chị định dùng đã có ai đăng ký nhãn hiệu cho mặt hàng đó chưa. Giang vừa tự làm việc này với BA12DAYS, thương hiệu mỹ phẩm của nhà mình. Giang chỉ gõ tên vào một ô, rồi đọc một bảng màu.
+Tra cứu nhãn hiệu là việc kiểm tra xem cái tên chị định dùng đã có ai đăng ký nhãn hiệu cho mặt hàng đó chưa. Giang vừa tự làm việc này với BA12DAYS, thương hiệu mỹ phẩm của nhà mình. Giang chỉ gõ tên vào một ô, rồi đọc một bảng màu.
 
-## Vì sao Giang đi kiểm tra thương hiệu của chính mình?
+## Vì sao Giang đi tra cứu nhãn hiệu của chính mình?
 
 Trang này bình thường Giang viết về da. Nhưng Giang cũng là người bán mỹ phẩm, và với người bán hàng, cái tên nằm ở khắp nơi: trên hộp, trên tuýp kem, trên trang bán hàng, trong lời khách giới thiệu cho nhau.
 
 Lần này Giang tra trên [nhanhieu.vn](https://nhanhieu.vn/), và chọn luôn BA12DAYS. Nhãn này bên Giang đã đăng ký từ trước, nên Giang biết sẵn đáp án. Đem ra thử xem công cụ có tìm đúng không là hợp nhất.
 
-## Giang tra cứu nhãn hiệu như thế nào?
+## Giang đã tra như thế nào?
 
 Giang gõ đúng một chữ: BA12DAYS. Không chọn nhóm, không khai bán gì, rồi bấm "Tra cứu".
 
@@ -43,7 +43,7 @@ Trang trả về bảng 45 nhóm, tô ba màu:
 | Vàng | 2 | Khả năng bảo hộ trung bình | Nhóm 5 chế phẩm dược, nhóm 10 thiết bị phẫu thuật |
 | Đỏ | 2 | Đã bị chặn hoặc khó bảo hộ | Nhóm 3 mỹ phẩm, nhóm 44 dịch vụ y tế |
 
-![Kết quả kiểm tra thương hiệu BA12DAYS theo 45 nhóm trên nhanhieu.vn](../../assets/anh/tra-cuu-nhan-hieu-ba12days-45-nhom.webp)
+![Kết quả tra cứu nhãn hiệu BA12DAYS theo 45 nhóm trên nhanhieu.vn](../../assets/anh/tra-cuu-nhan-hieu-ba12days-45-nhom.webp)
 
 Ngay dưới ô đỏ của nhóm mỹ phẩm có dòng chữ nhỏ: "đã có nhãn rất giống cùng nhóm: BA 12DAYS" (nguồn: nhanhieu.vn, tra ngày 15/12/2026).
 
@@ -74,7 +74,7 @@ Còn nếu chị tra một cái tên mới mà gặp ô đỏ, đó là lời nh
 
 **Nên tính sớm, vì chờ khá lâu.** Một nửa số văn bằng đã cấp cho đơn nộp năm 2024 mất hơn 18,2 tháng, và mới 69 trên 100 đơn của năm đó có văn bằng (nguồn: [báo cáo thời gian ra văn bằng](https://nhanhieu.vn/bao-cao/thoi-gian-ra-bang), dữ liệu đến 12/12/2026).
 
-## Chị mới bán hàng nên kiểm tra thương hiệu ra sao?
+## Chị mới bán hàng nên tra cứu nhãn hiệu ra sao?
 
 1. Viết ra vài cái tên chị thích, đừng chỉ giữ một.
 2. Gõ từng tên vào ô tra. Muốn kỹ hơn thì gõ kèm sản phẩm, ví dụ "nến thơm tên ...".
