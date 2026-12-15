@@ -58,7 +58,7 @@ Nếu vùng quanh miệng đỏ rát, nổi nhiều nốt nhỏ khác với nh�
 
 Giang không muốn chị đọc xong lại có thêm một nhãn để tự lo. Điều cần giữ là quyền được hỏi cho rõ: mình có đúng là mụn không, mức độ nào, và nên làm gì tiếp? Một câu hỏi đúng thường hữu ích hơn tên gọi nghe rất chắc chắn nhưng chưa được kiểm tra.
 
-![Bàn tay đánh dấu một ô trong cuốn lịch trống](../../assets/anh/mun-noi-tiet-o-cam-01-ghi-lich.webp)
+<img src="/anh/bai-seo-2026-12-15/mun-noi-tiet-o-cam-01-ghi-lich.webp" alt="Tay đánh dấu lịch trống, minh họa theo dõi thời điểm xuất hiện mụn nội tiết ở cằm" width="1672" height="941" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI. Không phải ảnh biểu hiện hay tổn thương da.*
 
@@ -74,7 +74,7 @@ Ví dụ minh hoạ, một tháng chị vừa đổi kem nền vừa thấy mụ
 
 Nếu chị băn khoăn về căng thẳng, bài [stress có gây mụn không](/bai/stress-co-gay-mun-khong/) giải thích riêng mối liên quan. Giang giữ phần đó ở bài riêng để ở đây mình tập trung vào cách đánh giá mụn vùng cằm.
 
-![Hai bàn tay cạnh sổ mở, cốc nước và điện thoại úp](../../assets/anh/mun-noi-tiet-o-cam-02-tam-dung.webp)
+<img src="/anh/bai-seo-2026-12-15/mun-noi-tiet-o-cam-02-tam-dung.webp" alt="Hai bàn tay cạnh sổ, nước và điện thoại úp, minh họa ghi nhận thói quen khi có mụn ở cằm" width="1672" height="941" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI. Không phải ảnh biểu hiện hay tổn thương da.*
 
@@ -97,7 +97,7 @@ Phần [chăm sóc da mụn tại nhà](/bai/cham-da-mun-tai-nha/) trình bày n
 
 Nếu chị vừa có mụn vừa khô rát, hãy đọc thêm về [hàng rào bảo vệ da](/bai/hang-rao-bao-ve-da-bi-ton-thuong/). Cố làm vùng cằm khô hơn không phải cách xác minh rằng mụn đã được xử lý tận gốc.
 
-![Hai bàn tay cầm khăn bông bên chậu rửa](../../assets/anh/mun-noi-tiet-o-cam-03-tham-khan.webp)
+<img src="/anh/bai-seo-2026-12-15/mun-noi-tiet-o-cam-03-tham-khan.webp" alt="Tay thấm khăn bên chậu rửa, minh họa làm sạch nhẹ nhàng khi chăm da có mụn ở cằm" width="1536" height="1024" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI. Không phải ảnh biểu hiện hay tổn thương da.*
 
@@ -113,7 +113,7 @@ Với một nốt cứng chưa thấy nhân, chị không cần tìm cách ép n
 
 Nếu đang quan tâm cả mụn lẫn thay đổi theo tuổi, chị có thể đọc [chăm sóc da mặt tuổi 40](/bai/cham-soc-da-tuoi-40/). Mụn không bắt chị phải bỏ toàn bộ nhu cầu dưỡng ẩm, cũng không có nghĩa chị cần dùng ngay nhiều hoạt chất cùng lúc.
 
-![Hũ kem mở nắp cạnh khăn bông và bát nước](../../assets/anh/mun-noi-tiet-o-cam-04-duong-am.webp)
+<img src="/anh/bai-seo-2026-12-15/mun-noi-tiet-o-cam-04-duong-am.webp" alt="Hũ kem mở nắp cạnh khăn bông, minh họa dưỡng ẩm trong bài về mụn nội tiết ở cằm" width="1672" height="940" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI. Không phải ảnh biểu hiện hay tổn thương da.*
 
@@ -129,7 +129,7 @@ Sau buổi khám, chị nên có cách dùng rõ ràng và biết khi nào đán
 
 Giang biết việc thấy mụn lặp lại có thể rất nản. Nhưng chị không cần tự gánh cả việc chẩn đoán và chọn thuốc. Điều chị làm được hôm nay là chăm nhẹ hơn, ghi nhận đúng hơn và tìm hỗ trợ khi cần, thay vì cố giải quyết tất cả bằng một nhãn “mụn nội tiết”.
 
-![Hai tay cầm tờ hướng dẫn cạnh tuýp trắng không nhãn](../../assets/anh/mun-noi-tiet-o-cam-05-doc-huong-dan.webp)
+<img src="/anh/bai-seo-2026-12-15/mun-noi-tiet-o-cam-05-doc-huong-dan.webp" alt="Tay cầm tờ hướng dẫn cạnh tuýp trắng, minh họa đọc cách dùng khi chăm da có mụn ở cằm" width="1536" height="1024" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI. Không phải ảnh biểu hiện hay tổn thương da.*
 

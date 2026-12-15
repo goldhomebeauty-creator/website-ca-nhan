@@ -66,7 +66,7 @@ Cảm giác rát không chứng minh sản phẩm đang “hoạt động sâu�
 
 Với trường hợp [rửa mặt xong thấy căng](/bai/rua-mat-xong-da-cang/), mình có thể bắt đầu xem lại ngay bước rửa. Nếu vấn đề chỉ xuất hiện sau một sản phẩm bôi mới, hãy ghi rõ điều đó để không bỏ sót đầu mối.
 
-![Hai bàn tay cầm khăn bông bên chậu rửa](../../assets/anh/hang-rao-bao-ve-da-bi-ton-thuong-02-tham-khan.webp)
+<img src="/anh/bai-seo-2026-12-15/hang-rao-bao-ve-da-bi-ton-thuong-01-tham-khan.webp" alt="Hai tay thấm khăn bên chậu rửa, minh họa thao tác dịu nhẹ khi hàng rào bảo vệ da bị tổn thương" width="1536" height="1024" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI. Không phải ảnh biểu hiện hay tổn thương da.*
 
@@ -85,7 +85,7 @@ Về thao tác, AAD, Viện Da liễu Hoa Kỳ, hướng dẫn rửa bằng nư�
 
 Chị có thể chuẩn bị một góc chăm da chỉ gồm các món đang thực sự dùng.
 
-![Khăn trắng gấp gọn cạnh cốc nước và chậu cây](../../assets/anh/hang-rao-bao-ve-da-bi-ton-thuong-01-khan-sach.webp)
+<img src="/anh/bai-seo-2026-12-15/hang-rao-bao-ve-da-bi-ton-thuong-02-khan-sach.webp" alt="Khăn trắng gấp cạnh cốc nước và cây xanh, minh họa đồ dùng chăm hàng rào bảo vệ da" width="1536" height="1024" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI. Không phải ảnh biểu hiện hay tổn thương da.*
 
@@ -93,7 +93,7 @@ Những chai tạm ngưng để riêng sẽ giúp mình tránh bôi theo quán t
 
 Nếu lo chống nắng khó rửa, bài [làm sạch kem chống nắng nhẹ nhàng](/bai/kem-chong-nang-co-can-tay-trang/) giúp chị lựa chọn theo lớp sản phẩm. Không cần vừa lo da chưa sạch vừa tăng thêm nhiều lượt lau trong một tối.
 
-![Bàn tay tách một hũ khỏi nhóm chai lọ không nhãn](../../assets/anh/hang-rao-bao-ve-da-bi-ton-thuong-03-bot-san-pham.webp)
+<img src="/anh/bai-seo-2026-12-15/hang-rao-bao-ve-da-bi-ton-thuong-03-bot-san-pham.webp" alt="Tay tách một hũ khỏi nhóm chai lọ, minh họa giảm số sản phẩm khi hàng rào bảo vệ da bị tổn thương" width="1536" height="1024" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI. Không phải ảnh biểu hiện hay tổn thương da.*
 
@@ -109,7 +109,7 @@ Nếu da vừa mụn vừa rát, hãy tách hai câu hỏi: làm sao đánh giá
 
 Với chị đang điều chỉnh [chăm sóc da sau tuổi 40](/bai/cham-soc-da-tuoi-40/), đây cũng là lúc ưu tiên sự phù hợp. Không có yêu cầu rằng đến một tuổi nào đó phải chịu được sản phẩm mạnh hơn. Bài [da khô phải làm sao](/bai/da-kho-phai-lam-sao/) có thêm hướng chăm nếu khô là khó chịu chính của chị.
 
-![Tuýp trắng và hũ kem không nhãn bên cửa sổ](../../assets/anh/hang-rao-bao-ve-da-bi-ton-thuong-04-co-ban.webp)
+<img src="/anh/bai-seo-2026-12-15/hang-rao-bao-ve-da-bi-ton-thuong-04-co-ban.webp" alt="Tuýp trắng và hũ không nhãn bên cửa sổ, minh họa chăm sóc đơn giản cho hàng rào bảo vệ da" width="1672" height="940" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI. Không phải ảnh biểu hiện hay tổn thương da.*
 
@@ -125,7 +125,7 @@ Nếu có sưng môi, lưỡi, họng hoặc khó thở, cần cấp cứu ngay.
 
 Giang muốn chị nhớ một điều bình tĩnh: giảm bớt tác động khi da khó chịu vẫn là chăm da. Hãy nhìn khả năng dung nạp của da và dấu hiệu cần khám để quyết định bước tiếp theo.
 
-![Tay ghi sổ cạnh gương cầm tay và tách trà](../../assets/anh/hang-rao-bao-ve-da-bi-ton-thuong-05-so-va-guong.webp)
+<img src="/anh/bai-seo-2026-12-15/hang-rao-bao-ve-da-bi-ton-thuong-05-so-va-guong.webp" alt="Tay ghi sổ cạnh gương và tách trà, minh họa theo dõi khi hàng rào bảo vệ da bị tổn thương" width="1536" height="1024" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI. Không phải ảnh biểu hiện hay tổn thương da.*
 

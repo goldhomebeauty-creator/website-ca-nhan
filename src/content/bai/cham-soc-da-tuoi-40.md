@@ -62,7 +62,7 @@ Nếu chị đang lo mình già đi nhanh, bài [dấu hiệu lão hóa da sớm
 
 Một lưu ý nữa là tuổi không thay cho chẩn đoán. Không nên gọi mụn, phát ban hoặc đốm mới là “do tuổi” rồi tự bỏ qua. Mình có thể chấp nhận da thay đổi tự nhiên và vẫn tìm đánh giá y tế khi có dấu hiệu khác thường.
 
-![Tay ghi sổ cạnh gương cầm tay và tách trà](../../assets/anh/cham-soc-da-tuoi-40-01-so-va-guong.webp)
+<img src="/anh/bai-seo-2026-12-15/cham-soc-da-tuoi-40-01-so-va-guong.webp" alt="Tay ghi sổ cạnh gương và tách trà, minh họa việc theo dõi khi chăm sóc da tuổi 40" width="1536" height="1024" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI.*
 
@@ -86,7 +86,7 @@ Phần [bôi kem chống nắng đúng cách và đủ lượng](/bai/cach-boi-k
 
 Nếu bữa sáng thường rất gấp, Giang gợi ý chuẩn bị đồ từ tối trước và bớt một bước không thiết yếu. Mình không cần bỏ ăn hoặc thiếu ngủ để chứng minh đã ưu tiên chăm da. Cách chăm nên vừa với cuộc sống, không tạo thêm một cuộc chạy đua trước giờ ra cửa.
 
-![Mũ cói, kính râm, ô gấp và tuýp không nhãn trên ghế](../../assets/anh/cham-soc-da-tuoi-40-02-che-nang.webp)
+<img src="/anh/bai-seo-2026-12-15/cham-soc-da-tuoi-40-02-che-nang.webp" alt="Mũ cói, kính râm và ô gấp bên tuýp trắng, minh họa che nắng khi chăm sóc da tuổi 40" width="1536" height="1024" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI.*
 
@@ -114,7 +114,7 @@ Khi quá mệt, việc chuẩn bị trước khu vực rửa mặt cũng hữu �
 
 Bài [quy trình chăm da ba bước tối giản](/bai/quy-trinh-cham-da-3-buoc-toi-gian/) có thể làm điểm tham khảo cho nền chăm. Tuổi 40 không khiến nền ấy mất giá trị; điều thay đổi là chị quan sát nhu cầu hiện tại kỹ hơn để thêm hoặc bớt đúng lý do.
 
-![Hai bàn tay cầm khăn bông bên chậu rửa](../../assets/anh/cham-soc-da-tuoi-40-03-tham-khan.webp)
+<img src="/anh/bai-seo-2026-12-15/cham-soc-da-tuoi-40-03-tham-khan.webp" alt="Tay thấm khăn bên chậu rửa, minh họa thao tác nhẹ nhàng trong chăm sóc da tuổi 40" width="1536" height="1024" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI.*
 
@@ -136,7 +136,7 @@ Chị cũng có thể viết câu hỏi trước buổi tư vấn: đây là tì
 
 Nếu đã có chẩn đoán hoặc thuốc dùng riêng, hãy giữ thông tin ấy trong mọi quyết định thêm sản phẩm. Một bài tổng quan không thể thay kế hoạch được xây sau thăm khám, và việc thêm mỹ phẩm không nên làm chị quên hỏi cách dùng cùng thuốc.
 
-![Hũ kem mở nắp cạnh khăn bông và bát nước](../../assets/anh/cham-soc-da-tuoi-40-04-duong-am.webp)
+<img src="/anh/bai-seo-2026-12-15/cham-soc-da-tuoi-40-04-duong-am.webp" alt="Hũ kem mở nắp cạnh khăn bông, minh họa bước dưỡng ẩm khi chăm sóc da tuổi 40" width="1672" height="940" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI.*
 
@@ -170,7 +170,7 @@ Câu hỏi [phụ nữ 40 tuổi đã già chưa](/bai/phu-nu-40-tuoi-da-gia-chu
 
 Hiểu da, chọn đúng và làm đủ không có nghĩa phải làm nhiều. Với Giang, đó là biết mình đang chăm điều gì, vì sao giữ bước ấy và khi nào cần nhờ người có chuyên môn giúp thêm.
 
-![Bàn tay đánh dấu một ô trong cuốn lịch trống](../../assets/anh/cham-soc-da-tuoi-40-05-ghi-lich.webp)
+<img src="/anh/bai-seo-2026-12-15/cham-soc-da-tuoi-40-05-ghi-lich.webp" alt="Tay đánh dấu lịch trống, minh họa cách duy trì nếp chăm sóc da tuổi 40" width="1672" height="941" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI.*
 

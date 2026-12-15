@@ -65,7 +65,7 @@ Giang không muốn chị biến việc chăm da thành cuộc soi từng milim�
 
 Với vùng cổ, chị có thể đọc riêng [nếp nhăn và cách chăm da cổ](/bai/cham-soc-da-co-tai-nha/). Với đốm nâu, bài [đồi mồi trên da mặt](/bai/doi-moi-tren-da-mat/) nhắc rõ điều nào cần khám. Không nên gọi mọi thay đổi này bằng cùng một nhãn rồi chọn chung một cách xử lý.
 
-![Tay ghi sổ cạnh gương cầm tay và tách trà](../../assets/anh/dau-hieu-lao-hoa-da-som-01-so-va-guong.webp)
+<img src="/anh/bai-seo-2026-12-15/dau-hieu-lao-hoa-da-som-01-so-va-guong.webp" alt="Tay ghi sổ cạnh gương, minh họa việc theo dõi dấu hiệu lão hóa da sớm" width="1536" height="1024" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI. Không phải ảnh biểu hiện hay tổn thương da.*
 
@@ -79,7 +79,7 @@ Nếu đã có kem nhưng chưa chắc thao tác, chị đọc [bôi kem chống
 
 Chị vẫn có thể chuẩn bị cách bảo vệ da phù hợp với hoạt động ngoài trời mình yêu thích. Một chiếc mũ đặt sẵn gần cửa hoặc chọn chỗ chờ có mái che là những thay đổi rất cụ thể để cân nhắc.
 
-![Mũ vải rộng vành và ô gấp trên ghế cạnh cửa](../../assets/anh/dau-hieu-lao-hoa-da-som-02-mu-va-o.webp)
+<img src="/anh/bai-seo-2026-12-15/dau-hieu-lao-hoa-da-som-02-mu-va-o.webp" alt="Mũ rộng vành và ô gấp cạnh cửa, minh họa che nắng trong bài về lão hóa da sớm" width="1536" height="1024" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI. Không phải ảnh biểu hiện hay tổn thương da.*
 
@@ -97,7 +97,7 @@ Giang gợi ý chọn một tình huống thường lặp lại để sắp xế
 
 Sau một thời gian thử, câu hỏi để nhìn lại là: việc ấy có dễ duy trì hơn chưa, còn vướng ở đâu và cần ai hỗ trợ? Chị đang kiểm cách sắp xếp, chứ không lấy từng thay đổi trên gương mặt làm bằng chứng rằng thói quen đã thành công hay thất bại.
 
-![Đèn, đồng hồ và sách trên bàn đầu giường lúc tối](../../assets/anh/dau-hieu-lao-hoa-da-som-03-gio-ngu.webp)
+<img src="/anh/bai-seo-2026-12-15/dau-hieu-lao-hoa-da-som-03-gio-ngu.webp" alt="Đèn, đồng hồ và sách đầu giường, minh họa nếp ngủ trong bài về lão hóa da sớm" width="1672" height="940" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI. Không phải ảnh biểu hiện hay tổn thương da.*
 
@@ -118,7 +118,7 @@ Bài [chu trình chăm sóc da tuổi 40](/bai/cham-soc-da-tuoi-40/) giúp chị
 
 Chị cũng có thể cho phép mình chưa mua ngay. Viết ra câu hỏi cần được trả lời, đọc nguồn hoặc mang sản phẩm đang dùng đi tư vấn là những bước có ích. Chúng không kém “chăm da” chỉ vì chưa có một món mới trên bàn.
 
-![Bàn tay tách một hũ khỏi nhóm chai lọ không nhãn](../../assets/anh/dau-hieu-lao-hoa-da-som-04-bot-san-pham.webp)
+<img src="/anh/bai-seo-2026-12-15/dau-hieu-lao-hoa-da-som-04-bot-san-pham.webp" alt="Tay tách một hũ khỏi nhóm chai lọ, minh họa chọn lọc mỹ phẩm khi lo lão hóa da sớm" width="1536" height="1024" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI. Không phải ảnh biểu hiện hay tổn thương da.*
 
@@ -132,7 +132,7 @@ Nếu chị mất quá nhiều thời gian kiểm tra ngoại hình, né gặp n
 
 Giang dành riêng một bài cho câu hỏi [phụ nữ 40 tuổi đã già chưa](/bai/phu-nu-40-tuoi-da-gia-chua/), vì nỗi lo đôi khi lớn hơn điều mình đang thấy trên da. Ở bài này, chị có thể giữ một việc vừa sức: hiểu đúng thay đổi, chăm phần có thể chăm và đi khám khi cần. Không phải thắng một cuộc đua với tuổi tác.
 
-![Hai bàn tay cạnh sổ mở, cốc nước và điện thoại úp](../../assets/anh/dau-hieu-lao-hoa-da-som-05-tam-dung.webp)
+<img src="/anh/bai-seo-2026-12-15/dau-hieu-lao-hoa-da-som-05-tam-dung.webp" alt="Sổ mở cạnh cốc nước và điện thoại úp, minh họa khoảng nghỉ khi lo lão hóa da sớm" width="1672" height="941" loading="lazy" decoding="async" />
 
 *Ảnh minh hoạ tạo bằng AI. Không phải ảnh biểu hiện hay tổn thương da.*
 
