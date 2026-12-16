@@ -44,13 +44,13 @@ Giang muốn chia sẻ điều nghiên cứu cho thấy và điều nghiên cứ
 
 Trước hết, da là cơ quan lớn nhất cơ thể và cần dinh dưỡng để hoạt động. Thiếu dinh dưỡng nghiêm trọng (thiếu vitamin C gây scurvy, thiếu zinc, thiếu protein) ảnh hưởng rõ đến da.
 
-Nhưng với người ăn uống bình thường, không thiếu dưỡng chất, thì chế độ ăn là một trong nhiều yếu tố - không phải yếu tố quyết định duy nhất. Cũng có: di truyền, môi trường, căng thẳng, hormone, chăm sóc da bên ngoài, giấc ngủ.
+Nhưng với người ăn uống bình thường, không thiếu dưỡng chất, thì chế độ ăn là một trong nhiều yếu tố - không phải yếu tố quyết định duy nhất. Cũng có: di truyền, môi trường, [căng thẳng](/bai/stress-anh-huong-den-da/), hormone, chăm sóc da bên ngoài, [giấc ngủ](/bai/giac-ngu-va-lan-da/).
 
 Điều này nghĩa là thay đổi chế độ ăn một mình không đủ để "đẹp da", và da đẹp không nhất thiết do ăn uống đặc biệt.
 
 ## Những gì có bằng chứng vừa phải
 
-**Thực phẩm chỉ số đường huyết cao và mụn.** Có một số nghiên cứu (mức bằng chứng vừa phải) cho thấy chế độ ăn nhiều thực phẩm chỉ số đường huyết cao (đường tinh luyện, bánh mì trắng, nước ngọt) liên quan đến mụn trứng cá nặng hơn ở một số người. Cơ chế: insulin tăng cao kích hoạt IGF-1, từ đó tăng sản xuất bã nhờn và tăng sinh tế bào da bít lỗ chân lông.
+**Thực phẩm chỉ số đường huyết cao và mụn.** Có một số nghiên cứu (mức bằng chứng vừa phải) cho thấy chế độ ăn nhiều thực phẩm chỉ số đường huyết cao ([đường tinh luyện](/bai/bo-duong-va-lan-da/), bánh mì trắng, nước ngọt) liên quan đến mụn trứng cá nặng hơn ở một số người. Cơ chế: insulin tăng cao kích hoạt IGF-1, từ đó tăng sản xuất bã nhờn và tăng sinh tế bào da bít lỗ chân lông.
 
 Tuy nhiên, đây không phải là mối quan hệ nhân quả rõ ràng và không áp cho tất cả mọi người.
 
@@ -64,7 +64,7 @@ Tuy nhiên, đây không phải là mối quan hệ nhân quả rõ ràng và kh
 
 **Vitamin C liều cao uống làm da sáng hơn.** Vitamin C là chất chống oxy hoá có hỗ trợ tổng hợp collagen, nhưng liều cao uống không được chứng minh làm da sáng hoặc mờ nám - khác với vitamin C thoa ngoài da có cơ chế tiếp cận melanocyte trực tiếp.
 
-**Nước detox, trà thảo mộc "làm đẹp da".** Hầu hết các sản phẩm này không có thử nghiệm lâm sàng kiểm chứng hiệu quả.
+**Nước detox, trà thảo mộc "làm đẹp da".** Hầu hết các sản phẩm này không có thử nghiệm lâm sàng kiểm chứng hiệu quả. Riêng chuyện nước lọc, chị đọc bài [uống nhiều nước có đẹp da không](/bai/uong-nhieu-nuoc-co-dep-da-khong/).
 
 ## Điều có thể thực sự giúp
 

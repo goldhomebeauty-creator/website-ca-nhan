@@ -75,7 +75,7 @@ Người bán trả lời "để em kiểm tra lại" vẫn đáng tin hơn ngư
 
 Với mỹ phẩm, Giang hay nhắc chị [đọc bảng thành phần](/bai/cach-doc-bang-thanh-phan-my-pham/) trước khi tin lời quảng cáo. Với bát đĩa, "bảng thành phần" chính là cỡ, dung tích và cách dùng của từng mã.
 
-Và cũng như khi [mua thêm mỹ phẩm](/bai/truoc-khi-mua-them-my-pham/), chị không cần thay cả tủ bát một lúc. Một món vừa tay, ngày nào cũng được bày ra mâm, đã đáng hơn một bộ đẹp nằm yên trong tủ.
+Và cũng như khi [mua thêm mỹ phẩm](/bai/truoc-khi-mua-them-my-pham/), chị không cần thay cả tủ bát một lúc. Một món vừa tay, ngày nào cũng được bày ra mâm, đã đáng hơn một bộ đẹp nằm yên trong tủ. Chị mê đồ làm bằng tay thì đọc thêm chuyện [anh Hồ Văn Quý bền bỉ với nghề thủ công Việt](/bai/ho-van-quy-ben-bi-giu-nghe-thu-cong-viet/).
 
 Nhà chị có chiếc bát nào dùng mãi không chán không? Kể Giang nghe nhé.
 

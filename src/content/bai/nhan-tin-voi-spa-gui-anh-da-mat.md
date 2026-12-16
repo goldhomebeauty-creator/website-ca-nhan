@@ -33,7 +33,7 @@ Cả hai đều có thể. Và chuyện đó không đáng ngại, miễn chị 
 
 Chị mới hỏi giá mà tiệm xin bốn thứ. Để báo giá, chưa cần thứ nào cả.
 
-Chị cứ trả lời nhẹ: "Em báo giá giúp chị trước nhé, chị hợp thì mình đặt lịch." Tới lúc đặt lịch, tên gọi và số điện thoại là đủ. Ngày sinh đầy đủ thì để lại, tiệm muốn tặng quà sinh nhật chỉ cần biết tháng.
+Chị cứ trả lời nhẹ: "Em báo giá giúp chị trước nhé, chị hợp thì mình đặt lịch." Tới lúc đặt lịch, tên gọi và số điện thoại là đủ. Ngày sinh đầy đủ thì để lại, tiệm muốn tặng quà sinh nhật chỉ cần biết tháng. Nếu chị hẹn làm móng, Giang có sẵn [danh sách kiểm ngắn để đi làm móng an toàn](/bai/di-lam-mong-an-toan/).
 
 ## "Em là người hay máy vậy?"
 

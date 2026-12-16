@@ -85,7 +85,7 @@ Giang cũng muốn bỏ yêu cầu phải tận dụng mọi phút nghỉ để 
 
 Nếu chị chọn chăm lại giấc ngủ, hướng dẫn của NHLBI nhấn mạnh nếp sinh hoạt và môi trường phù hợp. Mình có thể lấy đó làm điểm tham khảo, rồi điều chỉnh theo gia đình và công việc, thay vì ép một lịch mẫu lên tất cả. [NHLBI: Thói quen ngủ lành mạnh](https://www.nhlbi.nih.gov/health/sleep-deprivation/healthy-sleep-habits)
 
-Hãy thử tự hỏi sau một khoảng thời gian: lựa chọn này có hợp mình không? Nếu không, đổi cách. Không cần cố duy trì một thói quen chỉ vì nó trông rất hợp với người khác.
+Hãy thử tự hỏi sau một khoảng thời gian: lựa chọn này có hợp mình không? Nếu không, đổi cách. Không cần cố duy trì một thói quen chỉ vì nó trông rất hợp với người khác. Có khi việc chăm mình lại là một lịch khám cứ hoãn mãi, như chuyện [đi khám phụ khoa định kỳ](/bai/kham-phu-khoa-dinh-ky-do-ngai/).
 
 ## Khi nào nghỉ ngơi thôi vẫn chưa đủ?
 

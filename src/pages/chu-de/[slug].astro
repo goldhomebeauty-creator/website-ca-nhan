@@ -3,7 +3,7 @@
 import { getCollection } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 import TheBai from '../../components/TheBai.astro';
-import { CHU_DE, chiBaiDang, type MaChuDe } from '../../lib/bai';
+import { CHU_DE, chiBaiDang, duongDan, type MaChuDe } from '../../lib/bai';
 
 export async function getStaticPaths() {
   const ds = chiBaiDang(await getCollection('bai'));
@@ -15,9 +15,18 @@ export async function getStaticPaths() {
 
 const { ma, ds } = Astro.props;
 const c = CHU_DE[ma as MaChuDe];
+const jsonLd = {
+  '@context': 'https://schema.org',
+  ...duongDan(Astro.site ?? Astro.url, [
+    { ten: 'Trang chủ', href: '/' },
+    { ten: 'Bài viết', href: '/bai/' },
+    { ten: c.ten, href: `/chu-de/${ma}/` },
+  ]),
+};
 ---
 
 <Layout title={`${c.tenDai} - Lê Thu Giang`} description={c.gioiThieu} current={ma}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   <main id="main">
     <div class="wrap trang-dau">
       <nav class="crumb" aria-label="Đường dẫn"><a href="/">Trang chủ</a><span aria-hidden="true">/</span><a href="/bai/">Bài viết</a><span aria-hidden="true">/</span><span>{c.ten}</span></nav>

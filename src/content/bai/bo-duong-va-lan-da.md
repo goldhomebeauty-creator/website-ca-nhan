@@ -45,7 +45,7 @@ Có hai cơ chế được nghiên cứu nhiều nhất.
 
 **Cơ chế thứ nhất: đường - insulin - bã nhờn - mụn.** Khi chị ăn thực phẩm có chỉ số đường huyết cao, đường huyết tăng nhanh, kéo theo insulin tăng. Insulin kích thích tuyến bã nhờn hoạt động mạnh hơn. Một số nghiên cứu - trong đó có nghiên cứu của Fabbrocini và cộng sự (2010) - cho thấy mối liên hệ giữa chế độ ăn nhiều carbohydrate chỉ số đường huyết cao và mụn.
 
-**Cơ chế thứ hai: glycation.** Glycation là quá trình đường trong máu kết hợp với protein collagen và elastin trong da. Kết quả là sợi collagen bị "cứng hoá", mất đàn hồi và dễ gãy hơn. Đây là cơ chế liên quan đến da mất sự mịn màng theo tuổi tác, và mức đường huyết cao mạn tính có thể đẩy nhanh quá trình này theo nghiên cứu của Schagen và cộng sự (2012).
+**Cơ chế thứ hai: glycation.** Glycation là quá trình đường trong máu kết hợp với protein collagen và elastin trong da. Kết quả là sợi collagen bị "cứng hoá", mất đàn hồi và dễ gãy hơn. Đây là cơ chế liên quan đến [da mất sự mịn màng theo tuổi tác](/bai/lao-hoa-da-som/), và mức đường huyết cao mạn tính có thể đẩy nhanh quá trình này theo nghiên cứu của Schagen và cộng sự (2012).
 
 ## Điều gì thực sự thay đổi khi giảm đường?
 
@@ -59,13 +59,13 @@ Những thay đổi này có thể hỗ trợ da - nhưng "hỗ trợ" không ph
 
 Không có bằng chứng khoa học nào cho thấy bỏ đường sẽ làm da trắng lên, hết nám hoàn toàn hay đảo ngược lão hoá.
 
-Điều hợp lý hơn để kỳ vọng: giảm tần suất mụn ở người nhạy cảm với chế độ ăn nhiều đường; da ít nhờn hơn ở một số người; cảm giác khoẻ hơn tổng thể khi ăn uống cân bằng hơn.
+Điều hợp lý hơn để kỳ vọng: [giảm tần suất mụn](/bai/cham-da-mun-tai-nha/) ở người nhạy cảm với chế độ ăn nhiều đường; da ít nhờn hơn ở một số người; cảm giác khoẻ hơn tổng thể khi ăn uống cân bằng hơn.
 
 ## Trái cây và đường tự nhiên có cần cắt không?
 
 Trái cây tươi chứa đường tự nhiên, nhưng kèm theo chất xơ làm chậm hấp thụ, vitamin và chất chống oxy hoá. Hầu hết khuyến nghị dinh dưỡng không yêu cầu cắt trái cây tươi để bảo vệ da.
 
-Nếu chị lo lắng về đường, nhóm nên giảm trước là đồ uống có đường, bánh kẹo, thực phẩm chế biến sẵn - không phải trái cây.
+Nếu chị lo lắng về đường, nhóm nên giảm trước là đồ uống có đường, bánh kẹo, thực phẩm chế biến sẵn - không phải trái cây. Bức tranh rộng hơn về ăn uống nằm ở bài [ăn gì để đẹp da](/bai/an-gi-de-dep-da/).
 
 ## Nguồn tham khảo
 - [Fabbrocini et al. (2010) - Diet and acne](https://pubmed.ncbi.nlm.nih.gov/20361171/)

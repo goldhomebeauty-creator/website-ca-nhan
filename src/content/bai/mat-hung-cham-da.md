@@ -44,9 +44,9 @@ Chăm da là một thói quen, và mọi thói quen đều có chu kỳ lên xu�
 
 Mất hứng không có nghĩa là chị thiếu kỷ luật hay không quan tâm đến bản thân. Thường nó xảy ra vì một trong những lý do sau:
 
-**Cuộc sống thay đổi đột ngột.** Công việc bận hơn, nhà có việc, đi xa, bệnh tật. Những lúc đó, chăm da bị đẩy xuống cuối danh sách hoàn toàn hợp lý.
+**Cuộc sống thay đổi đột ngột.** [Công việc bận hơn](/bai/cham-da-khi-ban-ron/), nhà có việc, đi xa, bệnh tật. Những lúc đó, chăm da bị đẩy xuống cuối danh sách hoàn toàn hợp lý.
 
-**Kết quả không như kỳ vọng.** Chị kiên trì nhiều tháng mà da không có chuyển biến rõ, hoặc tệ hơn - mụn nhiều hơn, nám không mờ. Mất động lực là phản ứng bình thường.
+**Kết quả không như kỳ vọng.** [Chị kiên trì nhiều tháng](/bai/kien-nhan-khi-cham-da/) mà da không có chuyển biến rõ, hoặc tệ hơn - mụn nhiều hơn, nám không mờ. Mất động lực là phản ứng bình thường.
 
 **Quy trình quá phức tạp.** Nếu "chăm da đúng cách" trong đầu chị nghĩa là 6-7 bước và 20 phút, thì những lúc mệt hay bận chị sẽ có xu hướng bỏ hoàn toàn thay vì làm ít lại.
 
@@ -64,9 +64,9 @@ Những bước này không làm da đẹp lên nhanh, nhưng giữ da không b�
 
 Nghiên cứu về hành vi cho thấy thói quen không được lưu trữ dưới dạng "làm X mỗi ngày" mà dưới dạng "chuỗi hành động gắn với bối cảnh cụ thể". Khi bối cảnh thay đổi (đi du lịch, dọn nhà, bệnh) hoặc thói quen bị ngắt quãng đủ lâu, chuỗi đó cần được xây dựng lại.
 
-Điều đó nghĩa là bắt đầu lại từ nhỏ không phải là thất bại - đó là cách thực tế nhất. Chỉ cần 1 bước hôm nay, 2 bước ngày mai, và dần dần quy trình sẽ ổn định trở lại.
+Điều đó nghĩa là [bắt đầu lại từ nhỏ](/bai/bat-dau-lai-tu-mot-viec-nho/) không phải là thất bại - đó là cách thực tế nhất. Chỉ cần 1 bước hôm nay, 2 bước ngày mai, và dần dần quy trình sẽ ổn định trở lại.
 
-Tự trách bản thân vì đã bỏ bê thường làm cho việc bắt đầu lại khó hơn, không dễ hơn. Giang thấy cách tiếp cận bình tĩnh hơn - nhìn nhận là đã có giai đoạn không làm, và bây giờ bắt đầu lại từ nhỏ - thường hiệu quả hơn.
+Tự trách bản thân vì đã bỏ bê thường làm cho việc bắt đầu lại khó hơn, không dễ hơn. Giang thấy cách tiếp cận bình tĩnh hơn - nhìn nhận là đã có giai đoạn không làm, và bây giờ bắt đầu lại từ nhỏ - thường hiệu quả hơn. Nếu muốn nhìn lại cả chặng đường, chị đọc thêm bài [nhìn lại một năm chăm da](/bai/cuoi-nam-nhin-lai-cham-da/).
 
 ## Gắn bước chăm da vào việc đã có
 

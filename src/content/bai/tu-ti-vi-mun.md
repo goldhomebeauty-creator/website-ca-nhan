@@ -43,7 +43,7 @@ lienQuan:
 nhap: false
 ---
 
-Tự ti vì mụn có thể bắt đầu từ một việc rất nhỏ: chị nhìn gương lâu hơn trước cuộc họp, hoặc ngập ngừng khi có người rủ chụp ảnh. Giang muốn dành bài này cho cả phần khó nói ấy, bên cạnh việc chăm da. Chị không cần có một làn da khác rồi mới được thấy mình có chỗ trong cuộc sống của mình.
+Tự ti vì mụn có thể bắt đầu từ một việc rất nhỏ: chị nhìn gương lâu hơn trước cuộc họp, hoặc ngập ngừng khi có người rủ chụp ảnh. Giang muốn dành bài này cho cả phần khó nói ấy, bên cạnh việc chăm da. Chị không cần có một làn da khác rồi mới được thấy mình có chỗ trong cuộc sống của mình. Nếu điều chị ngại nhất là ống kính, Giang có một lá thư riêng cho chị [ngại lên hình vì thấy mình chưa đẹp](/bai/ngai-len-hinh-vi-thay-minh-chua-dep/).
 
 ## Tự ti vì mụn dù mụn không nhiều có phải là làm quá?
 

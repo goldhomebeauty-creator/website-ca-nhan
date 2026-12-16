@@ -51,7 +51,7 @@ Vị trí thường gặp nhất là trán, má và mũi - những nơi da tiế
 
 ## Tại sao không nên tự nặn?
 
-Lý do chính là mụn ẩn không có lối thoát tự nhiên. Khi chị ép lên, nhân thường phun ngược vào trong da thay vì ra ngoài. Điều này gây viêm, và viêm là con đường dẫn đến vết thâm hoặc sẹo.
+Lý do chính là mụn ẩn không có lối thoát tự nhiên. Khi chị ép lên, nhân thường phun ngược vào trong da thay vì ra ngoài. Điều này gây viêm, và viêm là con đường dẫn đến [vết thâm](/bai/nam-hay-tham-sau-mun/) hoặc sẹo.
 
 Ngay cả khi nặn được, lỗ chân lông không tự "đóng lại" sau đó. Nó dễ bị tắc trở lại nếu nguyên nhân gốc - bã nhờn tiết nhiều, tế bào chết tích tụ - không được xử lý.
 
@@ -61,7 +61,7 @@ Dụng cụ lấy nhân bán sẵn (extractor) dùng sai cũng gây tổn thươ
 
 ## Vậy thì làm gì?
 
-Mục tiêu với mụn ẩn là làm thông lỗ chân lông dần, không phải lấy nhân bằng lực. Có hai thành phần được nghiên cứu nhiều nhất cho mục tiêu này.
+Mục tiêu với mụn ẩn là làm thông lỗ chân lông dần, không phải lấy nhân bằng lực. Có hai thành phần được nghiên cứu nhiều nhất cho mục tiêu này. Nền chăm chung cho da có mụn Giang để ở bài [chăm sóc da mụn tại nhà](/bai/cham-da-mun-tai-nha/).
 
 **BHA - salicylic acid.** Đây là axit tan trong dầu, có thể thẩm thấu vào bên trong lỗ chân lông và giúp làm lỏng bã nhờn tích tụ. Nồng độ 0.5-2% dùng được không kê đơn. Dùng 2-3 lần mỗi tuần là đủ để bắt đầu - không cần dùng hằng ngày ngay từ đầu.
 
@@ -69,13 +69,13 @@ Theo Hiệp hội Da liễu Mỹ (AAD), salicylic acid là một trong những t
 
 **Retinol và retinoid.** Nhóm vitamin A này giúp đẩy nhanh chu kỳ luân chuyển tế bào da, giảm tắc nghẽn ở lỗ chân lông theo thời gian. Retinol dạng không kê đơn (0.025-0.05%) phù hợp để bắt đầu - tăng dần sau khi da đã quen. Retinoid mạnh hơn (tretinoin) cần đơn bác sĩ.
 
-Retinol hiệu quả nhất khi dùng buổi tối vì phân huỷ trong ánh sáng. Luôn dùng kem chống nắng ban ngày khi đang dùng retinol vì da sẽ nhạy hơn với nắng.
+Retinol hiệu quả nhất khi dùng buổi tối vì phân huỷ trong ánh sáng. Luôn [dùng kem chống nắng](/bai/cach-boi-kem-chong-nang/) ban ngày khi đang dùng retinol vì da sẽ nhạy hơn với nắng.
 
 **AHA** (glycolic acid, lactic acid) giúp bong tế bào chết trên bề mặt, hỗ trợ BHA. Nhưng không cần cả ba active cùng lúc - bắt đầu từ BHA hoặc retinol là đủ.
 
 ## Mất bao lâu để thấy kết quả?
 
-Đây là điều nhiều người bỏ cuộc quá sớm. BHA và retinol không cho kết quả sau vài ngày - da cần thời gian để thay đổi chu kỳ tế bào và làm thông lỗ chân lông dần.
+Đây là điều [nhiều người bỏ cuộc quá sớm](/bai/kien-nhan-khi-cham-da/). BHA và retinol không cho kết quả sau vài ngày - da cần thời gian để thay đổi chu kỳ tế bào và làm thông lỗ chân lông dần.
 
 Thường cần 8-12 tuần dùng đều đặn để thấy sự khác biệt rõ ràng. Trong vài tuần đầu, da có thể "purge" - một số mụn ẩn nổi lên trông tệ hơn trước khi tốt lên. Đây là phản ứng bình thường nếu xảy ra trong 4-6 tuần đầu dùng retinoid.
 

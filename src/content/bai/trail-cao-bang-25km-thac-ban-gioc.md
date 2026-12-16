@@ -63,7 +63,7 @@ Bộ ảnh chuyến đi còn có những điểm dừng ở Lạng Sơn: ải Ch
 
 *Điểm dừng ở ải Chi Lăng, Lạng Sơn.*
 
-Những điểm dừng ấy giúp chị hình dung chuyến đi có cả phần tham quan. Nhưng để sắp lịch của mình, chị còn cần biết thời gian di chuyển, nhận race kit và nghỉ ngơi. Chỉ nhìn ảnh thì chưa thể ghép thành lịch trình một hay hai ngày cho chị làm theo.
+Những điểm dừng ấy giúp chị hình dung chuyến đi có cả phần tham quan. Nhưng để sắp lịch của mình, chị còn cần biết thời gian di chuyển, nhận race kit và nghỉ ngơi. Chỉ nhìn ảnh thì chưa thể ghép thành lịch trình một hay hai ngày cho chị làm theo. Chuyến đi nào có chặng bay, chị xem trước bài [đi máy bay bị ù tai](/bai/di-may-bay-bi-u-tai/).
 
 ## Chạy trail cần chuẩn bị gì ngoài đôi giày?
 

@@ -27,7 +27,7 @@ Tra cứu nhãn hiệu là việc kiểm tra xem cái tên chị định dùng �
 
 ## Vì sao Giang đi tra cứu nhãn hiệu của chính mình?
 
-Trang này bình thường Giang viết về da. Nhưng Giang cũng là người bán mỹ phẩm, và với người bán hàng, cái tên nằm ở khắp nơi: trên hộp, trên tuýp kem, trên trang bán hàng, trong lời khách giới thiệu cho nhau.
+Trang này bình thường Giang viết về da. Nhưng Giang cũng là người bán mỹ phẩm, và với người bán hàng, cái tên nằm ở khắp nơi: trên hộp, trên tuýp kem, trên trang bán hàng, trong lời khách giới thiệu cho nhau. Chị cũng bán hàng online thì có thể cần thêm bài [mất điện có dùng được wifi không](/bai/mat-dien-co-dung-duoc-wifi-khong/).
 
 Lần này Giang tra trên [nhanhieu.vn](https://nhanhieu.vn/), và chọn luôn BA12DAYS. Nhãn này bên Giang đã đăng ký từ trước, nên Giang biết sẵn đáp án. Đem ra thử xem công cụ có tìm đúng không là hợp nhất.
 

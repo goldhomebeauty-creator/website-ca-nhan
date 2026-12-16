@@ -105,7 +105,7 @@ Giang gợi ý chị ghi tên món dùng ổn và món từng gây khó chịu. 
 
 ### Bước 3: Cân nhắc món mới có mục đích
 
-Trước khi thêm, chị thử trả lời ba câu: [thêm để làm gì](/bai/hoat-chat-lam-sang-nam/), hướng dẫn ra sao, dấu hiệu nào cần hỏi lại? Nếu chưa rõ, chưa vội thêm cũng là một lựa chọn.
+Trước khi thêm, chị thử trả lời ba câu: [thêm để làm gì](/bai/hoat-chat-lam-sang-nam/), hướng dẫn ra sao, dấu hiệu nào cần hỏi lại? Nếu chưa rõ, chưa vội thêm cũng là một lựa chọn. Bài [chăm sóc da nám tại nhà](/bai/cham-soc-da-nam-tai-nha/) giúp chị sắp thứ tự ưu tiên.
 
 Với mỹ phẩm mới, AAD hướng dẫn thử vùng nhỏ trong 7-10 ngày và ngừng nếu có phản ứng. Đây là theo dõi khả năng dung nạp, không phải phép bảo đảm hiệu quả trị nám hay hướng dẫn dùng mọi loại thuốc. [AAD: Thử sản phẩm chăm da](https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products)
 
@@ -117,7 +117,7 @@ Các thuốc kê đơn và thủ thuật cần bác sĩ đánh giá. Bài này k
 
 ## Đặt kỳ vọng thế nào, và khi nào nên gặp bác sĩ?
 
-Nám có thể kéo dài và tái phát. AAD mô tả điều trị có thể cần nhiều tháng; [không có một thời hạn chung](/bai/kien-nhan-khi-cham-da/) để kết luận mọi sản phẩm đều hiệu quả hoặc thất bại. [AAD: Chẩn đoán và điều trị nám](https://www.aad.org/public/diseases/a-z/melasma-treatment)
+Nám có thể kéo dài và [tái phát](/bai/nam-tai-phat-sau-tri/). AAD mô tả điều trị có thể cần nhiều tháng; [không có một thời hạn chung](/bai/kien-nhan-khi-cham-da/) để kết luận mọi sản phẩm đều hiệu quả hoặc thất bại. [AAD: Chẩn đoán và điều trị nám](https://www.aad.org/public/diseases/a-z/melasma-treatment)
 
 Thay vì đợi đủ một con số trên mạng, chị có thể hẹn thời điểm đánh giá với người đang điều trị cho mình. Nếu chưa được khám, chưa rõ chẩn đoán hoặc thấy thay đổi bất thường, không cần chờ lâu mới hỏi.
 

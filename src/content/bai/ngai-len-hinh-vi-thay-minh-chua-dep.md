@@ -36,7 +36,7 @@ Trong cộng đồng IPS với Giang có Lê Thị Lan Anh, nhiều người bi�
 
 Nhìn công việc ấy, chắc chị nghĩ bạn này sinh ra đã dạn máy. Vậy mà Lan Anh kể mình hướng nội, chụp ảnh cưới cũng đơ. Có lần trong lớp học, bạn bật camera trước lên mà không nói nổi câu chào kèm tên mình. Video đầu tiên trên TikTok được 256 lượt xem. Bạn chọn quay nấu ăn vì ngày nào cũng nấu, máy đặt trên cái chân đỡ mua 20.000 đồng.
 
-Điều Giang thích nhất trong bài của Lan Anh là một chi tiết không hào nhoáng: đến giờ, đứng trước hội trường đông, bạn vẫn run. Run mà vẫn nói. Chị đọc thêm ở bài Lan Anh kể chuyện [xây dựng thương hiệu cá nhân từ lúc còn sợ camera](https://lananhdaily.com/xay-dung-thuong-hieu-ca-nhan/), có cả đoạn bạn bỏ kênh ba tháng rồi mới quay lại.
+Điều Giang thích nhất trong bài của Lan Anh là một chi tiết không hào nhoáng: đến giờ, đứng trước hội trường đông, bạn vẫn run. Run mà vẫn nói. Chị nào hay [run khi phát biểu](/bai/run-khi-phat-bieu/) thì Giang có bài riêng. Chị đọc thêm ở bài Lan Anh kể chuyện [xây dựng thương hiệu cá nhân từ lúc còn sợ camera](https://lananhdaily.com/xay-dung-thuong-hieu-ca-nhan/), có cả đoạn bạn bỏ kênh ba tháng rồi mới quay lại.
 
 ## Chị chưa cần quay mặt đâu
 

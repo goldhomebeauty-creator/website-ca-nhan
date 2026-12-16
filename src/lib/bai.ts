@@ -72,3 +72,20 @@ export function thoiLuongISO(moc: string): string {
   const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), r = s % 60;
   return `PT${h ? h + 'H' : ''}${m ? m + 'M' : ''}${r}S`;
 }
+
+/**
+ * Tiêu đề trang cho Google: thêm đuôi " - Lê Thu Giang" khi còn chỗ.
+ * Dài quá 60 ký tự thì bỏ đuôi để tên bài không bị cắt (Google vẫn hiện tên trang riêng).
+ */
+export function tieuDeTrang(ten: string): string {
+  const du = `${ten} - Lê Thu Giang`;
+  return du.length <= 60 ? du : ten;
+}
+
+/** Đường dẫn (breadcrumb) cho Google, theo đúng thứ tự hiện trên trang. */
+export function duongDan(goc: URL, muc: { ten: string; href: string }[]) {
+  return {
+    '@type': 'BreadcrumbList',
+    itemListElement: muc.map((m, i) => ({ '@type': 'ListItem', position: i + 1, name: m.ten, item: new URL(m.href, goc).href })),
+  };
+}

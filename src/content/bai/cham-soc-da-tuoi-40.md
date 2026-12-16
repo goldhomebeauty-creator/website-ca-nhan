@@ -108,7 +108,7 @@ Ví dụ minh hoạ: chị đang có kem dưỡng phù hợp nhưng thấy một
 2. Rửa nhẹ, thấm khô rồi chăm tiếp theo hướng dẫn của những món đang dùng. Với da khô hoặc ngứa, AAD gợi ý dưỡng ẩm; nếu khó chịu kéo dài, chị cần tìm nguyên nhân thay vì cứ tăng lượng kem. [AAD về làm sạch và dưỡng](https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101).
 3. Đặt lại đồ cho sáng mai và ghi một thay đổi đáng chú ý nếu có. Chẳng hạn, ghi tên món vừa thêm và lúc bắt đầu châm chích sẽ rõ hơn câu “cả bộ đều không hợp”.
 
-Ví dụ sắp xếp cho một tối bận: chị để riêng những món đã biết cách dùng, cất các món đang cân nhắc sang một chỗ khác. Việc này giúp mình đi theo nhu cầu đã chọn lúc tỉnh táo, thay vì vừa mệt vừa quyết định thêm một lớp vì thấy chai còn đầy. Nếu cần hỏi về sản phẩm, chụp nhãn và giữ câu hỏi cho lần tư vấn.
+Ví dụ sắp xếp cho một tối bận: chị để riêng những món đã biết cách dùng, cất các món đang cân nhắc sang một chỗ khác. Việc này giúp mình đi theo nhu cầu đã chọn lúc tỉnh táo, thay vì vừa mệt vừa quyết định thêm một lớp vì thấy chai còn đầy. Nếu cần hỏi về sản phẩm, chụp nhãn và giữ câu hỏi cho lần tư vấn. Cần gửi ảnh da cho spa thì chị xem trước bài [nhắn tin với spa: gửi ảnh tới đâu là vừa](/bai/nhan-tin-voi-spa-gui-anh-da-mat/).
 
 Khi quá mệt, việc chuẩn bị trước khu vực rửa mặt cũng hữu ích. Để những món đang dùng ở nơi dễ lấy, các món tạm ngưng để riêng, tránh bôi theo quán tính. Nếu có thuốc, chị giữ hướng dẫn cạnh đó và hỏi nơi điều trị khi cần điều chỉnh.
 

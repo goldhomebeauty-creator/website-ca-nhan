@@ -7,7 +7,7 @@ import nhanMinhHoa from '../../assets/anh/cach-doc-bang-thanh-phan-my-pham-vi-du
 import anhTacGia from '../../assets/anh/giang-chan-dung.webp';
 import VideoYoutube from '../../components/VideoYoutube.astro';
 import TheBai from '../../components/TheBai.astro';
-import { CHU_DE, KENH, phutDocBai, ngayVN, chiBaiDang, thoiLuongISO } from '../../lib/bai';
+import { CHU_DE, KENH, phutDocBai, ngayVN, chiBaiDang, thoiLuongISO, tieuDeTrang, duongDan } from '../../lib/bai';
 
 export async function getStaticPaths() {
   const ds = chiBaiDang(await getCollection('bai'));
@@ -69,6 +69,14 @@ const jsonLd: Record<string, unknown> = {
 };
 // Ảnh bài cho Google (cùng ảnh chia sẻ 1200x630).
 if (anhChiaSe) jsonLd.image = [new URL(anhChiaSe, goc).href];
+const jsonLdDuongDan = {
+  '@context': 'https://schema.org',
+  ...duongDan(goc, [
+    { ten: 'Trang chủ', href: '/' },
+    { ten: chuDe.ten, href: `/chu-de/${d.chuDe}/` },
+    { ten: d.tieuDe, href: `/bai/${bai.id}/` },
+  ]),
+};
 if (d.video) {
   jsonLd.video = {
     '@type': 'VideoObject',
@@ -83,8 +91,9 @@ if (d.video) {
 }
 ---
 
-<Layout title={`${d.tieuDe} - Lê Thu Giang`} description={d.moTa} anhChiaSe={anhChiaSe} loai="article" current={d.chuDe}>
+<Layout title={tieuDeTrang(d.tieuDe)} description={d.moTa} anhChiaSe={anhChiaSe} loai="article" current={d.chuDe}>
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(jsonLdDuongDan)} />
 
   <div class="read-progress" aria-hidden="true"><span id="readBar"></span></div>
 

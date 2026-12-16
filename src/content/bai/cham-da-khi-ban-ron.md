@@ -47,7 +47,7 @@ Vậy trong giai đoạn bận, mục tiêu không phải là cải thiện - m�
 
 ## Ba bước không thể bỏ, dù bận đến đâu
 
-Rửa mặt, kem dưỡng ẩm, kem chống nắng (buổi sáng) - ba bước này có thể xong trong dưới 5 phút.
+Rửa mặt, kem dưỡng ẩm, kem chống nắng (buổi sáng) - [ba bước này](/bai/quy-trinh-cham-da-3-buoc-toi-gian/) có thể xong trong dưới 5 phút.
 
 Buổi tối: rửa mặt và kem dưỡng ẩm là đủ. Nếu có trang điểm hoặc chống nắng hoá học, cần tẩy trang trước.
 
@@ -65,7 +65,7 @@ Phần khó nhất không phải là thời gian - mà là cho phép mình có g
 
 Giai đoạn bận là giai đoạn duy trì. Da không tiến bộ nhưng cũng không lùi - đó là mục tiêu thực tế.
 
-Và khi cuộc sống bớt dồn dập, chị bắt đầu lại từ từ. Không cần "bù đắp" vì da không hoạt động theo kiểu đó. Chỉ cần trở về với thói quen, từng bước một.
+Và khi cuộc sống bớt dồn dập, chị bắt đầu lại từ từ. Không cần "bù đắp" vì da không hoạt động theo kiểu đó. Chỉ cần trở về với thói quen, từng bước một. Nếu chị đã bỏ hẳn một thời gian, bài [khi mất hứng chăm da](/bai/mat-hung-cham-da/) nói kỹ hơn về cách bắt đầu lại.
 
 [Giang bổ sung: trải nghiệm cá nhân của Giang trong giai đoạn bận nhất.]
 

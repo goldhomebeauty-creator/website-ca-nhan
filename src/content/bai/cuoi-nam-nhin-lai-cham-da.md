@@ -45,7 +45,7 @@ Thường khi nhìn kỹ hơn, những tháng da tệ hay trùng với giai đo�
 
 ## Những câu tự hỏi có ích
 
-Thay vì nhìn vào tủ đựng mỹ phẩm và tự hỏi "cần mua gì thêm", Giang thấy những câu này thực tế hơn:
+Thay vì nhìn vào tủ đựng mỹ phẩm và tự hỏi "[cần mua gì thêm](/bai/truoc-khi-mua-them-my-pham/)", Giang thấy những câu này thực tế hơn:
 
 **Da mình ổn nhất vào tháng nào?** Mùa gì, giai đoạn công việc như thế nào, ngủ có đủ không.
 
@@ -53,7 +53,7 @@ Thay vì nhìn vào tủ đựng mỹ phẩm và tự hỏi "cần mua gì thêm
 
 **Sản phẩm nào thực sự thấy khác biệt?** Không phải "nghe hay" hay "đắt tiền" - mà là thực sự thấy da mình phản ứng tốt khi dùng.
 
-**Sản phẩm nào dùng vì nghe mọi người nói nhưng không thấy gì?** Những thứ này có thể bỏ hoặc không cần mua thêm.
+**Sản phẩm nào dùng vì nghe mọi người nói nhưng không thấy gì?** Những thứ này có thể bỏ hoặc không cần mua thêm. Muốn tính luôn phần chi phí, chị xem bài [tiền làm đẹp nằm ở đâu trong chi tiêu gia đình](/bai/tien-lam-dep-trong-chi-tieu-gia-dinh/).
 
 **Bước nào hay bị bỏ nhất?** Và da mình có phản ứng gì không khi bỏ bước đó?
 
@@ -71,7 +71,7 @@ Nếu chị muốn đặt mục tiêu chăm da cho năm tới, Giang nghĩ nhữ
 
 Không phải "da sạch bóng như ảnh editorial" hay "xóa hết nám". Mà là: "duy trì chống nắng mỗi ngày kể cả ngày bận" hay "không tự nặn mụn khi stress" hay "ngủ đủ ít nhất 5 ngày mỗi tuần".
 
-Những mục tiêu đo được, trong tầm tay, và duy trì được ngay cả khi cuộc sống bận.
+Những mục tiêu đo được, trong tầm tay, và duy trì được ngay cả [khi cuộc sống bận](/bai/cham-da-khi-ban-ron/).
 
 Giang chúc chị một cuối năm nhẹ nhàng, và một năm mới với làn da mình có thể sống cùng thoải mái, không phải một làn da hoàn hảo theo tiêu chuẩn của người khác.
 

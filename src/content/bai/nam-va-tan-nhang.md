@@ -45,7 +45,7 @@ Nám và tàn nhang khác nhau thế nào là câu hỏi đáng hiểu trước 
 
 ## Nám là gì?
 
-Nám (melasma) là tình trạng da sản xuất melanin quá mức ở một số vùng, thường tạo thành mảng màu nâu hoặc nâu xám. Mảng nám hay xuất hiện đối xứng - hai bên má, trán, môi trên - và thường có viền không đều.
+[Nám (melasma)](/bai/nam-da-la-gi/) là tình trạng da sản xuất melanin quá mức ở một số vùng, thường tạo thành mảng màu nâu hoặc nâu xám. Mảng nám hay xuất hiện đối xứng - hai bên má, trán, môi trên - và thường có viền không đều.
 
 Nguyên nhân chính của nám liên quan đến hai yếu tố: tia UV từ ánh nắng mặt trời và thay đổi nội tiết tố. Đó là lý do nám hay gặp ở phụ nữ trong độ tuổi sinh sản, nặng hơn khi mang thai, uống thuốc tránh thai hoặc sau thời kỳ mãn kinh. Theo AAD, nám ảnh hưởng đến khoảng 5-6 triệu người ở Mỹ, chủ yếu là phụ nữ.
 
@@ -64,15 +64,15 @@ Tàn nhang không phải bệnh và không gây hại.
 - **Thay đổi theo mùa**: Tàn nhang rõ hơn vào mùa hè, nhạt vào mùa đông. Nám ít thay đổi theo mùa rõ như vậy.
 - **Vị trí**: Nám hay đối xứng hai bên. Tàn nhang có thể xuất hiện bất đối xứng và cả ngoài vùng mặt.
 
-Lưu ý: hai loại có thể xuất hiện cùng lúc trên cùng một người.
+Lưu ý: hai loại có thể xuất hiện cùng lúc trên cùng một người. Còn nếu vết sẫm màu xuất hiện sau khi mụn lành, chị xem bài [nám và thâm mụn khác nhau thế nào](/bai/nam-hay-tham-sau-mun/).
 
 ## Cách chăm thực tế
 
 Điểm chung quan trọng nhất giữa nám và tàn nhang: cả hai đều cần chống nắng nghiêm túc. Tia UV kích hoạt melanin ở cả hai loại.
 
-SPF 50, bôi đủ lượng (khoảng nửa muỗng cà phê cho mặt và cổ), và bôi lại sau 2 giờ nếu ra ngoài - đây là thói quen không thể thiếu.
+SPF 50, [bôi đủ lượng](/bai/cach-boi-kem-chong-nang/) (khoảng nửa muỗng cà phê cho mặt và cổ), và bôi lại sau 2 giờ nếu ra ngoài - đây là thói quen không thể thiếu.
 
-Với nám, kiểm soát nội tiết (hỏi bác sĩ nếu đang dùng thuốc có thể ảnh hưởng) và tránh nhiệt cao cũng quan trọng.
+Với nám, kiểm soát nội tiết (hỏi bác sĩ nếu đang dùng thuốc có thể ảnh hưởng) và tránh nhiệt cao cũng quan trọng. Phần việc mỗi ngày Giang viết ở bài [chăm sóc da nám tại nhà](/bai/cham-soc-da-nam-tai-nha/).
 
 [Giang bổ sung: Giang hay nói với khách là chống nắng không phải để đẹp - mà là để không làm tệ hơn những gì đang có. Nám hay tàn nhang đều nhạy với nắng.]
 

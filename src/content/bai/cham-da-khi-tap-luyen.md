@@ -59,7 +59,7 @@ Giang gợi ý coi việc chăm da quanh buổi tập như chuẩn bị túi đi
 
 Vận động có lợi cho sức khỏe thể chất và tinh thần theo WHO. Giang giữ lợi ích đó ở đúng phạm vi, không xem tập thể dục là cách chữa nám hay bảo đảm có làn da đẹp. [WHO: Physical activity](https://www.who.int/news-room/fact-sheets/detail/physical-activity)
 
-Nếu chị có bệnh nền hoặc được hướng dẫn hạn chế một số hoạt động, lịch tập cần theo tư vấn riêng. Bài chăm da này không quyết định loại bài tập hay cường độ phù hợp với sức khỏe của chị.
+Nếu chị có bệnh nền hoặc được hướng dẫn hạn chế một số hoạt động, lịch tập cần theo tư vấn riêng. Bài chăm da này không quyết định loại bài tập hay cường độ phù hợp với sức khỏe của chị. Nếu đang phân vân cách tập, chị xem bài [tập với huấn luyện viên trực tiếp hay online](/bai/tap-voi-huan-luyen-vien-truc-tiep-hay-online/).
 
 ## Trước buổi tập, nên chuẩn bị những gì cho đỡ rối?
 

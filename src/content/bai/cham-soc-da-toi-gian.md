@@ -44,7 +44,7 @@ Nhiều chị Giang gặp đang dùng 7-10 sản phẩm mỗi ngày - nhưng h�
 
 Hầu hết hướng dẫn da liễu đều đồng thuận ở ba điểm: làm sạch, dưỡng ẩm và chống nắng. Đây không phải con số ngẫu nhiên.
 
-Làm sạch giúp da không tích tụ bã nhờn, tế bào chết và cặn ô nhiễm - những thứ có thể tắc lỗ chân lông hoặc gây viêm nếu để lại qua đêm. Dưỡng ẩm giúp hàng rào bảo vệ da (skin barrier) hoạt động tốt - khi da đủ ẩm, da ít kích ứng hơn với môi trường và sản phẩm bên ngoài. Chống nắng là bước ngăn tia UV - nguyên nhân hàng đầu của lão hoá sớm, nám và nhiều vấn đề da mạn tính.
+Làm sạch giúp da không tích tụ bã nhờn, tế bào chết và cặn ô nhiễm - những thứ có thể tắc lỗ chân lông hoặc gây viêm nếu để lại qua đêm. Dưỡng ẩm giúp [hàng rào bảo vệ da](/bai/hang-rao-bao-ve-da-bi-ton-thuong/) (skin barrier) hoạt động tốt - khi da đủ ẩm, da ít kích ứng hơn với môi trường và sản phẩm bên ngoài. Chống nắng là bước ngăn tia UV - nguyên nhân hàng đầu của lão hoá sớm, nám và nhiều vấn đề da mạn tính.
 
 Theo Học viện Da liễu Hoa Kỳ (AAD), ba bước này đủ để hỗ trợ da khoẻ ở người bình thường - không có vấn đề y khoa cụ thể cần điều trị.
 
@@ -52,7 +52,7 @@ Theo Học viện Da liễu Hoa Kỳ (AAD), ba bước này đủ để hỗ tr�
 
 Toner, essence, serum, mặt nạ - tất cả nằm trong nhóm bổ sung. Hữu ích khi chị có nhu cầu rõ ràng, nhưng không phải điều kiện bắt buộc.
 
-Ví dụ: serum vitamin C hữu ích nếu chị đang muốn hỗ trợ làm sáng da và bảo vệ chống oxy hoá. BHA hữu ích nếu chị hay bị mụn ẩn hoặc lỗ chân lông to.
+Ví dụ: serum vitamin C hữu ích nếu chị đang muốn hỗ trợ làm sáng da và bảo vệ chống oxy hoá. BHA hữu ích nếu chị hay bị [mụn ẩn](/bai/mun-an-co-phai-nan-khong/) hoặc lỗ chân lông to.
 
 [Giang bổ sung: Giang nhớ giai đoạn dùng 8 sản phẩm mỗi tối rồi không hiểu tại sao da lại nổi đỏ - bỏ dần ra từng thứ mới thấy nguyên nhân.]
 
@@ -65,7 +65,7 @@ Ví dụ: serum vitamin C hữu ích nếu chị đang muốn hỗ trợ làm s�
 
 ## Chọn sản phẩm tối giản thế nào?
 
-Với sữa rửa mặt: chọn loại không để da cảm giác căng hoặc rít sau rửa. Với kem dưỡng ẩm: texture nhẹ hay đặc tuỳ loại da. Với kem chống nắng: SPF 30 là tối thiểu cho sinh hoạt hàng ngày trong nhà, SPF 50 nếu ra ngoài nhiều.
+Với sữa rửa mặt: chọn loại không để da cảm giác căng hoặc rít sau rửa. Với kem dưỡng ẩm: texture nhẹ hay đặc tuỳ [loại da](/bai/da-thuoc-loai-nao/). Với kem chống nắng: SPF 30 là tối thiểu cho sinh hoạt hàng ngày trong nhà, SPF 50 nếu ra ngoài nhiều.
 
 Thành phần đọc được, mùi chị chịu được và giá trong tầm - ba yếu tố đó thường quan trọng hơn là sản phẩm đắt hay rẻ.
 

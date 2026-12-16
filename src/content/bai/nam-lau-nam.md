@@ -43,13 +43,13 @@ Câu hỏi "nám lâu năm có chữa được không" - Giang muốn trả lờ
 
 ## Nám lâu năm khác nám mới thế nào?
 
-Nám (melasma) là tình trạng da sản xuất quá nhiều melanin - sắc tố màu - ở một số vùng, tạo thành mảng hoặc đốm sạm. Nguyên nhân chính là tổ hợp của ba yếu tố: nắng, hormon và yếu tố di truyền.
+[Nám (melasma)](/bai/nam-da-la-gi/) là tình trạng da sản xuất quá nhiều melanin - sắc tố màu - ở một số vùng, tạo thành mảng hoặc đốm sạm. Nguyên nhân chính là tổ hợp của ba yếu tố: nắng, hormon và yếu tố di truyền.
 
 Với nám mới (vài tháng đến 1-2 năm), phần lớn melanin nằm ở lớp thượng bì - lớp ngoài cùng của da. Lớp này luân chuyển tế bào tương đối nhanh, nên hoạt chất bôi ngoài có thể tiếp cận được.
 
 Nám lâu năm thường đã có thành phần ở lớp bì (dermal melasma) - lớp sâu hơn, nơi chu kỳ tế bào chậm hơn và hoạt chất bôi ngoài khó tiếp cận hơn nhiều. Điều này không có nghĩa là không thể cải thiện, nhưng kết quả thường chậm hơn và ít rõ hơn.
 
-Theo AAD (Hiệp hội Da liễu Mỹ), melasma là tình trạng mãn tính với tỷ lệ tái phát cao - đặc biệt khi các tác nhân kích hoạt (nắng, hormon) không được kiểm soát.
+Theo AAD (Hiệp hội Da liễu Mỹ), melasma là tình trạng mãn tính với [tỷ lệ tái phát cao](/bai/nam-tai-phat-sau-tri/) - đặc biệt khi các tác nhân kích hoạt (nắng, hormon) không được kiểm soát.
 
 ## Chống nắng quan trọng hơn chị nghĩ
 
@@ -57,7 +57,7 @@ Nếu chỉ có một điều cần nhấn mạnh về điều trị nám, Giang
 
 Lý do: tia UV (cả UVA và UVB) là tác nhân kích hoạt melanin mạnh nhất. Dùng hoạt chất làm sáng mà không bảo vệ nắng đều đặn thì nám sẽ liên tục được "nạp lại" trong khi đang cố gắng làm mờ nó đi.
 
-SPF 30 trở lên, bôi đủ lượng (khoảng 1/4 thìa cà phê cho mặt và cổ), bôi lại sau mỗi 2 tiếng nếu ra ngoài. Ngay cả những ngày mây hoặc ngồi gần cửa sổ - UVA xuyên qua mây và kính.
+SPF 30 trở lên, [bôi đủ lượng](/bai/cach-boi-kem-chong-nang/) (khoảng 1/4 thìa cà phê cho mặt và cổ), bôi lại sau mỗi 2 tiếng nếu ra ngoài. Ngay cả những ngày mây hoặc ngồi gần cửa sổ - UVA xuyên qua mây và kính.
 
 Nhiệt cũng là tác nhân. Một số nghiên cứu cho thấy nhiệt (infrared) kích hoạt melanin độc lập với UV. Vì vậy, tránh nhiệt cao (bếp, ánh nắng trực tiếp) cũng có ích.
 
@@ -67,7 +67,7 @@ Ngoài chống nắng, một số hoạt chất được nghiên cứu hỗ tr�
 
 **Vitamin C** (dạng ascorbic acid hoặc dẫn xuất bền hơn như ascorbyl glucoside) giúp trung hoà gốc tự do và ức chế enzyme tyrosinase - men tham gia sản xuất melanin. Dùng buổi sáng trước chống nắng.
 
-**Niacinamide** (vitamin B3) ức chế chuyển melanin từ tế bào melanocyte sang tế bào da. Nồng độ 4-10% dùng được không kê đơn, dùng cả sáng lẫn tối đều được.
+**[Niacinamide](/bai/niacinamide-la-gi-cong-dung/)** (vitamin B3) ức chế chuyển melanin từ tế bào melanocyte sang tế bào da. Nồng độ 4-10% dùng được không kê đơn, dùng cả sáng lẫn tối đều được.
 
 **Azelaic acid** (10-20%) có tác dụng làm sáng da và chống viêm, an toàn hơn hydroquinone để dùng lâu dài.
 
@@ -81,7 +81,7 @@ Ngoài chống nắng, một số hoạt chất được nghiên cứu hỗ tr�
 
 Điều này không phải để nản lòng. Mà để chị không tốn tiền vào sản phẩm hứa hẹn "xóa nám hoàn toàn trong 2 tuần" - những sản phẩm đó không tồn tại, hoặc nếu có thì chứa thành phần nguy hiểm.
 
-Mục tiêu thực tế là quản lý nám: giảm rõ độ đậm, duy trì kết quả với chống nắng đều đặn, và điều chỉnh hoạt chất theo mùa hoặc theo thay đổi của da.
+Mục tiêu thực tế là quản lý nám: giảm rõ độ đậm, duy trì kết quả với chống nắng đều đặn, và điều chỉnh hoạt chất theo mùa hoặc theo thay đổi của da. Những việc ưu tiên mỗi ngày nằm ở bài [chăm sóc da nám tại nhà](/bai/cham-soc-da-nam-tai-nha/).
 
 ## Nguồn tham khảo
 

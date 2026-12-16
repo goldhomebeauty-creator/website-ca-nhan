@@ -37,7 +37,7 @@ hoiDap:
 nhap: false
 ---
 
-Trị nám bằng chanh là một mẹo truyền miệng rất phổ biến. Chị có thể đã nghe hoặc đọc ở đâu đó rằng vitamin C trong chanh giúp làm sáng vết nám. Nhưng liệu điều đó có đúng về mặt khoa học - và quan trọng hơn, liệu có an toàn không?
+Trị nám bằng chanh là một mẹo truyền miệng rất phổ biến. Chị có thể đã nghe hoặc đọc ở đâu đó rằng vitamin C trong chanh giúp làm sáng vết [nám](/bai/nam-da-la-gi/). Nhưng liệu điều đó có đúng về mặt khoa học - và quan trọng hơn, liệu có an toàn không?
 
 Giang tìm hiểu kỹ về điều này và muốn chia sẻ những gì Giang học được.
 
@@ -71,9 +71,9 @@ Bệnh này được ghi nhận qua nhiều nghiên cứu và báo cáo ca lâm 
 
 ## Vậy có gì thực sự được nghiên cứu cho nám?
 
-Có một số hoạt chất và biện pháp được nghiên cứu nhiều hơn:
+Có [một số hoạt chất](/bai/hoat-chat-lam-sang-nam/) và biện pháp được nghiên cứu nhiều hơn:
 
-**Chống nắng** là biện pháp có bằng chứng mạnh nhất để ngăn nám tiến triển. Ánh sáng UV kích thích melanocyte sản sinh thêm sắc tố - không che nắng thì mọi biện pháp làm sáng khác đều khó giữ được kết quả.
+**[Chống nắng](/bai/chong-nang-cho-da-nam/)** là biện pháp có bằng chứng mạnh nhất để ngăn nám tiến triển. Ánh sáng UV kích thích melanocyte sản sinh thêm sắc tố - không che nắng thì mọi biện pháp làm sáng khác đều khó giữ được kết quả.
 
 **Niacinamide** (vitamin B3) ở nồng độ 4-5% trong một số nghiên cứu cho thấy khả năng làm giảm lượng melanin chuyển vào tế bào da.
 

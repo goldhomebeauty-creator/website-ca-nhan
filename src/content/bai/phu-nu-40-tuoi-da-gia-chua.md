@@ -62,7 +62,7 @@ Nếu điều chị đang lo chủ yếu là vài thay đổi trên da, chị c�
 
 ## Chị có thể bắt đầu thay đổi thói quen từ đâu?
 
-Chị có thể bắt đầu từ một việc mình đang cần và có khả năng sắp xếp, thay vì chọn một lịch sinh hoạt chỉ vì người khác làm được. Giang gợi ý nhìn lại một ngày gần đây: lúc nào chị có khoảng riêng, lúc nào thường quá mệt, việc gì có thể nhờ người khác chia sẻ?
+Chị có thể bắt đầu từ một việc mình đang cần và có khả năng sắp xếp, thay vì chọn một lịch sinh hoạt chỉ vì người khác làm được. Giang gợi ý nhìn lại một ngày gần đây: lúc nào chị có khoảng riêng, lúc nào thường quá mệt, việc gì có thể nhờ người khác chia sẻ? Cần ý cụ thể hơn, chị đọc bài [thói quen sống khỏe tuổi 40](/bai/thoi-quen-song-khoe-tuoi-40/).
 
 Chẳng hạn, chị muốn có thời gian nghỉ nhưng tối nào cũng còn nhiều việc nhà. Câu hỏi đầu tiên có thể là việc nào cần làm ngay, việc nào để hôm sau và việc nào có thể chia lại. Đây là tình huống minh hoạ để chị cân nhắc, không phải câu chuyện của một khách hàng hay một công thức phù hợp mọi gia đình.
 

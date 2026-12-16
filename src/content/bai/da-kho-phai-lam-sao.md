@@ -59,7 +59,7 @@ Nếu điều chị chưa rõ là loại da thường ngày, bài [da thuộc lo
 
 ## Đã bôi dưỡng mà vẫn khô, nên xem lại bước rửa thế nào?
 
-Hãy hình dung một buổi tối giả định: chị tắm khá lâu bằng nước nóng, rửa mặt đến khi thật ráo rồi mới đi làm việc khác. Tới lúc nhớ bôi dưỡng, da đã căng. Trước khi thêm serum, Giang sẽ đề nghị chị xem lại chính đoạn chuyển từ làm sạch sang dưỡng.
+Hãy hình dung một buổi tối giả định: chị tắm khá lâu bằng nước nóng, rửa mặt đến khi thật ráo rồi mới đi làm việc khác. Tới lúc nhớ bôi dưỡng, da đã căng. Trước khi thêm serum, Giang sẽ đề nghị chị xem lại chính đoạn chuyển từ làm sạch sang dưỡng. Còn chuyện uống thêm nước, Giang viết riêng ở bài [uống nhiều nước có đẹp da không](/bai/uong-nhieu-nuoc-co-dep-da-khong/).
 
 AAD gợi ý tắm 5-10 phút bằng nước ấm, thấm nhẹ rồi dưỡng khi da còn ẩm. Kem hoặc thuốc mỡ dưỡng phù hợp hơn lotion; ưu tiên nhãn “fragrance-free”. Chữ “unscented” vẫn có thể chỉ sản phẩm chứa chất che mùi gây kích ứng. [Hướng dẫn chăm da khô của AAD](https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin).
 

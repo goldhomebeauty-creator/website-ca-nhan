@@ -63,7 +63,7 @@ Lớp da ngoài cùng (stratum corneum) giữ độ ẩm bằng cơ chế riêng
 - Lớp lipid (ceramide, axit béo, cholesterol) giữ hơi nước không thoát ra ngoài
 - Kem dưỡng ẩm bổ sung từ bên ngoài khi lớp lipid bị suy yếu
 
-Khi da khô và bong tróc, nguyên nhân thường là hàng rào bảo vệ này bị tổn thương hoặc suy yếu - không phải chỉ thiếu nước uống vào. Dưỡng ẩm đúng cách can thiệp trực tiếp vào lớp này; uống thêm nước không.
+Khi [da khô và bong tróc](/bai/da-kho-phai-lam-sao/), nguyên nhân thường là [hàng rào bảo vệ này bị tổn thương](/bai/hang-rao-bao-ve-da-bi-ton-thuong/) hoặc suy yếu - không phải chỉ thiếu nước uống vào. Dưỡng ẩm đúng cách can thiệp trực tiếp vào lớp này; uống thêm nước không.
 
 [Giang bổ sung: trải nghiệm cá nhân của Giang về việc dưỡng ẩm vs uống nước]
 
@@ -73,7 +73,7 @@ Rất nhiều thứ - chỉ là không hoàn toàn theo cách chị nghĩ.
 
 Uống đủ nước duy trì chức năng bình thường của toàn thân, bao gồm tuần hoàn máu, loại bỏ chất thải qua thận, điều hoà nhiệt độ. Khi cơ thể mất nước mãn tính, da có thể trông kém sức sống hơn, thiếu đàn hồi và xỉn hơn - vì toàn thân không hoạt động tốt, không phải vì thiếu nước chỉ riêng da.
 
-Nhưng "không mất nước" khác với "uống càng nhiều càng đẹp da". Cơ thể có cơ chế tự điều tiết: thận sẽ loại bỏ lượng nước thừa, không phải tích lại trong da.
+Nhưng "không mất nước" khác với "uống càng nhiều càng đẹp da". Cơ thể có cơ chế tự điều tiết: thận sẽ loại bỏ lượng nước thừa, không phải tích lại trong da. Chuyện ăn uống nói chung, chị đọc tiếp bài [ăn gì để đẹp da](/bai/an-gi-de-dep-da/).
 
 ## Dấu hiệu uống đủ nước
 

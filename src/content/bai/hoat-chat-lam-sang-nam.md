@@ -65,7 +65,7 @@ Vì vậy, Giang không dùng nghiên cứu này để xếp niacinamide thành 
 
 ## Vitamin C, tranexamic acid và arbutin nên hiểu thế nào?
 
-AAD đề cập vitamin C như một lựa chọn bôi dịu hơn mà bác sĩ có thể cân nhắc trong kế hoạch điều trị; điều đó không chứng nhận mọi serum vitamin C đều làm mờ nám. Tranexamic acid cũng được đề cập, nhưng dạng uống là thuốc do bác sĩ kê. Người từng bị cục máu đông phải báo bác sĩ trước khi được cân nhắc thuốc này. Không suy từ tên chung rằng dạng bôi và dạng uống có thể thay thế nhau. [AAD: Chẩn đoán và điều trị nám](https://www.aad.org/public/diseases/a-z/melasma-treatment)
+AAD đề cập vitamin C như một lựa chọn bôi dịu hơn mà bác sĩ có thể cân nhắc trong kế hoạch điều trị; điều đó không chứng nhận mọi serum vitamin C đều làm mờ nám. Còn mẹo bôi chanh, Giang viết riêng ở bài [trị nám bằng chanh có hiệu quả không](/bai/tri-nam-bang-chanh/). Tranexamic acid cũng được đề cập, nhưng dạng uống là thuốc do bác sĩ kê. Người từng bị cục máu đông phải báo bác sĩ trước khi được cân nhắc thuốc này. Không suy từ tên chung rằng dạng bôi và dạng uống có thể thay thế nhau. [AAD: Chẩn đoán và điều trị nám](https://www.aad.org/public/diseases/a-z/melasma-treatment)
 
 Để dễ đọc, chị có thể dùng bảng sau như bản đồ câu hỏi, không phải bảng xếp hạng mua sắm:
 

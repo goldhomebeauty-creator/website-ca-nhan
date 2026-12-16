@@ -59,13 +59,13 @@ Lớp ngoài cùng của da (stratum corneum) hoạt động như một bức t�
 
 Khi lớp "xi măng" này bị phá vỡ - do rửa mặt quá nhiều, dùng sản phẩm có pH sai, hoặc thiếu dưỡng ẩm - hơi nước thoát ra dễ hơn và tác nhân gây kích ứng xâm nhập vào sâu hơn. Kết quả là da đỏ, rát và phản ứng mạnh với những thứ trước đây không gây vấn đề.
 
-Giữ hàng rào này ổn định là mục tiêu chính khi chăm sóc da dễ kích ứng.
+Giữ [hàng rào này](/bai/hang-rao-bao-ve-da-bi-ton-thuong/) ổn định là mục tiêu chính khi chăm sóc da dễ kích ứng.
 
 ## Những tác nhân phổ biến nhất
 
 Trước khi thay đổi cả quy trình, chị có thể kiểm tra những tác nhân thường gặp nhất:
 
-**Sữa rửa mặt có độ tẩy mạnh.** Sulfate dạng SLS (sodium lauryl sulfate) hay SLES tẩy sạch hiệu quả nhưng cũng loại bỏ lipid tự nhiên của da. Da vừa rửa xong mà cảm thấy căng kéo, đó là dấu hiệu sữa rửa mặt đang làm quá mạnh. Chuyển sang dạng gel loãng hoặc dạng sữa nhẹ hơn thường cải thiện rõ.
+**Sữa rửa mặt có độ tẩy mạnh.** Sulfate dạng SLS (sodium lauryl sulfate) hay SLES tẩy sạch hiệu quả nhưng cũng loại bỏ lipid tự nhiên của da. [Da vừa rửa xong mà cảm thấy căng kéo](/bai/rua-mat-xong-da-cang/), đó là dấu hiệu sữa rửa mặt đang làm quá mạnh. Chuyển sang dạng gel loãng hoặc dạng sữa nhẹ hơn thường cải thiện rõ.
 
 **Nhiều sản phẩm mới cùng lúc.** Nếu chị vừa thêm 3-4 sản phẩm vào quy trình trong cùng một tuần và da bắt đầu kích ứng, không thể xác định được đâu là tác nhân. Quy tắc đơn giản: thêm từng sản phẩm một, cách ít nhất 7-10 ngày.
 
@@ -75,11 +75,11 @@ Trước khi thay đổi cả quy trình, chị có thể kiểm tra những tá
 
 ## Cách xem lại quy trình
 
-Nếu da đang kích ứng, Giang hay đề nghị: rút quy trình về đúng 3 bước - rửa mặt, dưỡng ẩm, chống nắng (sáng) hoặc rửa mặt, dưỡng ẩm (tối). Tạm ngưng tất cả active (AHA, BHA, retinol, vitamin C) ít nhất 2-4 tuần.
+Nếu da đang kích ứng, Giang hay đề nghị: [rút quy trình về đúng 3 bước](/bai/cham-soc-da-toi-gian/) - rửa mặt, dưỡng ẩm, chống nắng (sáng) hoặc rửa mặt, dưỡng ẩm (tối). Tạm ngưng tất cả active (AHA, BHA, retinol, vitamin C) ít nhất 2-4 tuần.
 
 Sau khi da ổn định, thêm lại từng sản phẩm một. Mỗi sản phẩm mới cho da làm quen 7-10 ngày trước khi thêm tiếp.
 
-Khi chọn sản phẩm mới, kiểm tra thành phần trên Skincarisma hoặc COSDNA. Hai công cụ này không thay thế bác sĩ, nhưng giúp nhận ra những thành phần phổ biến gây kích ứng như fragrance, cồn cao, hoặc một số chất bảo quản.
+Khi chọn sản phẩm mới, [kiểm tra thành phần](/bai/cach-doc-bang-thanh-phan-my-pham/) trên Skincarisma hoặc COSDNA. Hai công cụ này không thay thế bác sĩ, nhưng giúp nhận ra những thành phần phổ biến gây kích ứng như fragrance, cồn cao, hoặc một số chất bảo quản.
 
 ## Viêm da tiếp xúc - khi nào cần phân biệt?
 

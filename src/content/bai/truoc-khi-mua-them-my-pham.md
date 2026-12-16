@@ -69,7 +69,7 @@ Giang đề nghị chị nhìn lại bàn chăm da bằng ba câu hỏi.
 
 1. **Mỗi món đang giữ vai trò gì?** Nếu chưa rõ, chị có thể đọc lại nhãn và hướng dẫn, không cần tự suy công dụng từ tên thành phần.
 2. **Món định mua sẽ nằm ở đâu?** Thay một món, bổ sung điều còn thiếu hay đơn giản là một lựa chọn chị muốn thử?
-3. **Nếu chưa mua hôm nay, câu hỏi nào vẫn còn đó?** Có thể chị cần thêm thông tin về da, cần hỏi người kê đơn hoặc cần xem lại mức chi.
+3. **Nếu chưa mua hôm nay, câu hỏi nào vẫn còn đó?** Có thể chị cần thêm thông tin về da, cần hỏi người kê đơn hoặc cần [xem lại mức chi](/bai/tien-lam-dep-trong-chi-tieu-gia-dinh/).
 
 Nếu vướng ở thuật ngữ trên bao bì, chị có thể đọc [cách đọc bảng thành phần mỹ phẩm](/bai/cach-doc-bang-thanh-phan-my-pham/). Nếu đang băn khoăn vì chưa thấy kết quả, bài [kiên nhẫn khi chăm da](/bai/kien-nhan-khi-cham-da/) nói riêng về việc chờ và đánh giá. Ở đây, chị chỉ cần hiểu vì sao mình muốn quyết định mua thêm vào lúc này.
 

@@ -52,7 +52,7 @@ Phần hay bị quên là đạm và rau. Gói xôi trắng hay ổ bánh mì kh
 
 **Thứ Bảy: bún riêu, đĩa rau sống đầy.** Cuối tuần có thời gian ngồi quán. Đạm đã có ở riêu cua, đậu phụ. Phần rau sống chị chọn chỗ rửa sạch, ngại thì xin chần qua.
 
-**Chủ Nhật: cháo đậu xanh thịt băm, rau cải thái nhỏ.** Nấu dư một phần, để nguội bớt rồi cất tủ lạnh, sáng thứ Hai hâm sôi lại là ăn được. Muốn để tới giữa tuần thì chị cho vào ngăn đá.
+**Chủ Nhật: cháo đậu xanh thịt băm, rau cải thái nhỏ.** Nấu dư một phần, để nguội bớt rồi cất tủ lạnh, sáng thứ Hai hâm sôi lại là ăn được. Muốn để tới giữa tuần thì chị cho vào ngăn đá. Cùng kiểu nấu một lần dùng nhiều bữa, chị xem bài [nước dashi cho cả nhà](/bai/nuoc-dashi-nau-mot-lan-ca-nha-cung-an/).
 
 ## Tỉnh táo tới trưa còn nhờ mấy chuyện khác
 
