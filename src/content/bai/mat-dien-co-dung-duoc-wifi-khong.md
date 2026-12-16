@@ -1,99 +1,89 @@
 ---
-tieuDe: "Mất điện có dùng được wifi không? Chuyện nghề bán online"
-moTa: "Mất điện có dùng được wifi không? Thường là không, dù laptop còn pin. Giang kể nghề bán hàng online mất điện thì kẹt ở đâu và nên chuẩn bị trước những gì."
+tieuDe: "Mất điện có dùng được wifi không? Cách giữ mạng bán hàng"
+moTa: "Mất điện có dùng được wifi không? Thường là không, dù laptop còn pin. Xem bộ lưu điện giữ mạng, giữ máy ra sao và tính năng nào đáng tiền với người bán online."
 ngay: 2026-12-16
 chuDe: goc-tam-su
 anh: ../../assets/anh/giang-cafe.webp
 anhMoTa: "Lê Thu Giang ngồi bên bàn trong quán cà phê"
 tomTat:
-  - "Mất điện thì wifi trong nhà thường mất theo, vì cục phát wifi không có điện."
-  - "Mạng di động trên điện thoại có thể vẫn dùng được, tùy trạm sóng và nhà mạng."
-  - "Muốn giữ wifi, chị cần cấp điện dự phòng cho mọi thiết bị nằm trên đường mạng."
-  - "Bộ lưu điện nhỏ chỉ giữ điện trong thời gian có hạn, lâu hay mau tùy chị cắm những gì. Nó không thay được máy phát điện."
+  - "Laptop có pin, còn cục wifi thì không, nên mất điện là mất mạng."
+  - "Bộ lưu điện giữ điện cho wifi và máy tính trong lúc điện lưới tắt."
+  - "Với người bán online, đáng xem nhất là ổn áp, tốc độ chuyển sang bình và thời gian giữ điện."
+  - "Máy càng phải nuôi nhiều thiết bị thì giữ được càng ngắn."
 hoiDap:
   - hoi: "Mất điện có dùng được mạng di động không?"
-    dap: "Có thể được. Điện thoại có pin, nên còn tùy trạm sóng gần nhà có hoạt động hay không. Chị đừng dựa hẳn vào mạng di động cho buổi phát trực tiếp quan trọng."
-  - hoi: "Muốn giữ wifi khi mất điện thì cấp điện cho thiết bị nào?"
-    dap: "Cho cả hộp nhận cáp quang và cục phát wifi. Chỉ giữ một trong hai thì vẫn mất mạng. Nhiều nhà dùng loại gộp chung một hộp thì chỉ cần giữ hộp đó. Nếu dùng loại lưu điện mini thay cục nguồn của wifi, điện áp và đầu cắm phải khớp nhãn. Không chắc thì chị hỏi kỹ thuật trước khi cắm. Có điện rồi mà mạng vẫn mất thì có thể do đường truyền bên ngoài."
-  - hoi: "Bộ lưu điện nhỏ có chạy được cả ngày không?"
-    dap: "Chị đừng trông vào điều đó. Nếu cắm máy tính, theo anh Tâm, máy nhỏ chỉ giữ được vài phút, đủ để lưu việc và tắt máy. Nếu chỉ cắm cục wifi thì thời gian có thể khác, chị nhờ bên bán tính theo đúng thiết bị nhà mình."
+    dap: "Có thể được, tùy trạm sóng gần nhà còn hoạt động hay không. Chị thử phát mạng từ điện thoại lúc còn điện để biết sóng chỗ mình có đủ khỏe."
+  - hoi: "Chỉ bán hàng bằng laptop thì có cần bộ lưu điện không?"
+    dap: "Laptop có pin nên chị chỉ cần lo cho wifi. Một máy nhỏ giữ hộp cáp quang và cục wifi là đủ, không cần mua cỡ lớn. Nếu chọn loại mini cắm thay cục nguồn, điện áp và đầu cắm phải khớp nhãn."
+  - hoi: "Có cắm máy in, điều hòa vào bộ lưu điện được không?"
+    dap: "Tùy loại. Daikon khuyên không cắm máy in laser, ấm siêu tốc và điều hòa vào bộ lưu điện nhỏ, vì các món này kéo điện lớn (nguồn: boluudienonline.com, xem ngày 16/12/2026). Máy in khác thì chị đọc số W trên nhãn rồi hỏi bên bán."
 lienQuan:
   - tra-cuu-nhan-hieu
 ---
 
+*Bài hợp tác với Daikon, bên bán bộ lưu điện được giới thiệu trong bài.*
+
 Mất điện có dùng được wifi không? Thường là không, kể cả khi laptop của chị còn đầy pin. Cục phát wifi trong nhà chạy bằng điện ổ cắm, nên mất điện là nó tắt theo. Với người bán hàng online, đó là lúc cả cửa hàng đóng lại.
 
-## Nghề của Giang mà mất điện thì kẹt ở đâu?
+## Đang chốt đơn mà mất điện thì chuyện gì xảy ra?
 
-Giang làm nghề chăm da và bán mỹ phẩm. Nghe thì chẳng liên quan gì tới điện đóm, vậy mà ngồi kể ra mới thấy gần như việc nào cũng cắm vào ổ điện.
+Chị thử hình dung. Khách vừa gửi ảnh da, chị đang gõ dở câu trả lời thì đèn tắt. Laptop vẫn sáng, nhưng góc màn hình báo mất mạng. Nếu chị ngồi máy bàn thì tắt luôn cả máy, phần chưa lưu có thể mất.
 
-Khách hỏi da qua tin nhắn. Ảnh da khách gửi phải mở ra xem cho rõ. Đơn hàng nằm trong máy. Bài viết, hình ảnh, sổ sách cũng nằm trong máy. Mất điện, từng thứ một dừng lại:
+Nghề của Giang là chăm da và bán mỹ phẩm, nên Giang hiểu cái sốt ruột ấy. Khách hỏi lúc nào là lúc họ đang cần. Mình im lặng nửa tiếng, họ đâu biết bên này mất điện, họ chỉ thấy mình không trả lời.
 
-| Việc đang làm | Mất điện thì sao | Cái gì dừng trước |
-|---|---|---|
-| Trả lời tin nhắn khách | Chuyển sang điện thoại, dùng mạng di động nếu có sóng | Wifi |
-| Phát trực tiếp bán hàng | Hình đứng, khách thoát ra | Wifi và đèn |
-| Viết bài, làm ảnh trên máy bàn | Máy tắt, phần chưa lưu có thể mất | Máy tính |
-| Tư vấn cho khách tại chỗ | Thiếu sáng, khó nhìn màu da thật | Đèn |
+Có khi điện chỉ chớp một cái, chưa tới 1 giây, mà wifi và camera đều tự khởi động lại. Chuyện này anh Thẩm Đức Tâm, người sáng lập Daikon, gặp ở khách của anh (nguồn: anh Tâm cung cấp).
 
-Trong bảng này, thứ dừng trước không phải cái máy tính đắt tiền, mà là cục wifi nhỏ nằm ở góc tường.
+## Bộ lưu điện là gì, giữ wifi bằng cách nào?
 
-## Vì sao laptop còn pin mà vẫn mất mạng?
+Bộ lưu điện (UPS) là chiếc máy có bình ắc quy bên trong, tự cấp điện cho thiết bị khi điện lưới tắt. Chị cắm wifi và máy tính vào nó, rồi cắm nó vào ổ điện.
 
-Mạng trong nhà đi qua một chuỗi thiết bị. Dây cáp quang vào một hộp nhỏ, từ hộp đó sang cục phát wifi, rồi mới tới laptop của chị. Trang của anh Tâm ví nó như dây đèn Tết, đứt một bóng là cả dây tắt (nguồn: boluudienonline.com, xem ngày 16/12/2026).
+Muốn còn mạng thì phải giữ điện cho mọi hộp nằm trên đường mạng, cả hộp nhận cáp quang lẫn cục phát wifi. Sót một hộp là vẫn mất mạng. Daikon có bài chỉ từng thiết bị cần cắm, chị xem ở đây: <a href="https://boluudienonline.com/mat-dien-co-dung-duoc-wifi-khong/" rel="sponsored">mất điện có dùng được wifi không</a>.
 
-Laptop có pin, điện thoại có pin, nhưng hai cái hộp kia thì không. Chị đọc kỹ hơn ở bài <a href="https://boluudienonline.com/mat-dien-co-dung-duoc-wifi-khong/" rel="sponsored">mất điện có dùng được wifi không</a> của anh, có chỉ từng thiết bị cần giữ điện.
+Còn đường truyền bên ngoài có hoạt động hay không thì tùy nhà mạng.
 
-Còn đường mạng bên ngoài có hoạt động hay không thì tùy nhà mạng, mình không kiểm soát được.
+## Tính năng nào đáng tiền với người bán online?
 
-## Hai chuyện mất điện có thật
+Bộ lưu điện Giang đang dùng là Valita V2000 của Daikon, cỡ vừa cho một bàn làm việc. Tờ thông số của máy toàn chữ kỹ thuật, nên Giang dịch ra chuyện bán hàng hằng ngày cho chị dễ chọn:
 
-Trong tư liệu anh Tâm gửi có mấy chuyện thật của khách, đã giấu tên. Giang kể lại hai chuyện.
+| Tính năng của máy | Chị được gì |
+|---|---|
+| Chuyển sang bình thường mất 4–8 phần nghìn giây, tối đa 13 | Điện tắt mà máy tính thường không kịp tắt theo, bài đang gõ vẫn còn |
+| Ổn áp tự động, nhận điện từ 140 đến 300V | Giờ cao điểm điện yếu, máy vẫn nhận nguồn ổn hơn |
+| Công suất 1200W | Đủ cho một máy tính mạnh, màn hình và cục wifi cùng lúc |
+| Chống sét lan truyền, chống quá tải | Thêm một lớp che chắn cho máy móc |
+| Đèn màu và tiếng kêu báo hiệu | Nghe nhịp kêu nhanh hơn là biết bình đang yếu, chị kịp lưu việc |
 
-Một chị chủ phòng khám bị mất điện đột ngột, mất luôn dữ liệu. Chị ngồi nhập lại sổ sách suốt 2 ngày (nguồn: tư liệu anh Tâm cung cấp).
+(nguồn: trang sản phẩm Valita V2000 và bài về UPS line interactive trên boluudienonline.com, xem ngày 16/12/2026)
 
-Chuyện kia ngắn hơn. Điện chớp một cái, chưa tới 1 giây. Vậy mà wifi, ổ lưu dữ liệu và camera đều tự khởi động lại (nguồn: tư liệu anh Tâm cung cấp).
+Nếu máy tính của chị là loại cấu hình mạnh, hỏi bên bán xem bộ nguồn có hợp không, vì khi chạy bình, V2000 cho ra sóng điện mô phỏng, không giống hẳn điện lưới.
 
-Nghề chăm da cũng có sổ khách. Trong sổ đâu chỉ có tên và số điện thoại, mà có khi còn ghi khách từng dùng món nào, dặn nhau điều gì. Cái máy hỏng thì mua lại được. Những dòng ghi chép ấy thì không mua ở đâu cả.
+Trong năm dòng đó, dòng đầu đáng xem trước. Điện vừa tắt, những món cắm vào máy thường vẫn chạy tiếp khi bình còn điện. Chị có thêm thời gian lưu bài và báo khách một câu.
 
-## Bộ lưu điện giúp được gì, và không giúp được gì?
+## Giữ được bao lâu thì đủ?
 
-Bộ lưu điện (UPS) là cái máy giữ điện cho máy tính và thiết bị trong lúc mất điện, để mình kịp lưu việc rồi tắt máy cho tử tế.
+Câu này nên hỏi trước khi mua. Theo hãng, Valita V2000 giữ khoảng 50 phút nếu chỉ nuôi 100W. Cắm càng nhiều thì càng ngắn (nguồn: trang sản phẩm Valita V2000, xem ngày 16/12/2026).
 
-Trong tư liệu gửi Giang, anh Tâm nói luôn phần máy không làm được. Có khách mong một bộ lưu điện nhỏ giữ được 8 tiếng. Anh nói thật là với máy tính, máy nhỏ chỉ giữ được vài phút, đủ để lưu việc và tắt máy (nguồn: tư liệu anh Tâm cung cấp).
+- **Chỉ giữ wifi:** cục wifi ăn ít điện, nên máy nhỏ cũng giữ mạng được khá lâu (nguồn: bài về UPS line interactive trên boluudienonline.com).
+- **Giữ máy tính bàn và màn hình:** thường đủ để lưu việc, nhắn khách một câu rồi tắt máy cho tử tế.
+- **Giữ cả buổi, có thêm quạt, điều hòa:** máy cỡ này không làm được. Lúc đó chị cần giải pháp khác.
 
-Bán hàng mà nói câu đó là chấp nhận có khi mất đơn. Nghề của Giang cũng có những lúc như vậy. Khách hỏi kem này bôi mấy hôm thì da đẹp, câu dễ nghe thì ai cũng biết, nhưng câu thật mới giữ được người ta lâu.
-
-Giữ điện được bao lâu còn tùy chị cắm bao nhiêu thiết bị và bình ắc quy lớn hay nhỏ. Vì vậy nên hỏi người có chuyên môn trước khi mua, đừng đoán.
-
-## Chị bán online nên chuẩn bị gì trước khi mất điện?
-
-Có những việc chị làm được ngay hôm nay mà chưa cần mua gì:
-
-1. **Lưu bài tự động.** Bật chế độ tự lưu, hoặc làm việc trên công cụ lưu trực tuyến.
-2. **Giữ hai bản sổ khách.** Một bản trong máy, một bản ở nơi khác, cả hai đều đặt mật khẩu. Sổ có thông tin riêng của khách, nên chị đừng gửi vào nhóm chat hay để ở thư mục ai có link cũng mở được.
-3. **Thử phát mạng từ điện thoại.** Thử lúc còn điện để biết sóng chỗ mình ngồi có đủ khỏe không.
-4. **Sạc đầy pin dự phòng** trước buổi phát trực tiếp.
-5. **Soạn sẵn một câu nhắn khách.** Ví dụ: "Bên em đang mất điện, em trả lời chị chậm một chút nhé."
-
-Sau đó nếu chị thấy công việc không được phép đứt mạng, lúc ấy hãy tính tới bộ lưu điện. Chị viết ra những thiết bị cần giữ, đưa danh sách đó cho bên bán tư vấn. Phần đấu nối điện thì để thợ làm.
-
-## Anh Thẩm Đức Tâm là ai?
+Có khách từng mong một máy nhỏ giữ được 8 tiếng, anh Tâm nói thẳng là không được (nguồn: anh Tâm cung cấp). Giang thích người bán nói như vậy. Mình mua đúng thứ mình cần thì mới thấy đáng tiền.
 
 ![Anh Thẩm Đức Tâm thao tác trên màn hình của một bộ lưu điện](../../assets/anh/tham-duc-tam-dang-lam-viec.webp)
 
-*Anh Tâm đang làm việc bên một bộ lưu điện. Ảnh: anh Tâm cung cấp.*
+*Anh Thẩm Đức Tâm bên một bộ lưu điện cỡ lớn, không phải mẫu V2000 nói trong bài. Ảnh: Daikon.*
 
-Anh Tâm học kỹ sư điện, lập công ty Daikon năm 2017, chuyên bán, lắp và bảo trì bộ lưu điện (nguồn: tư liệu anh Tâm cung cấp). Trước đó anh từng làm bảo vệ, thợ điện nước, thợ điện nhà máy gạch.
+## Chọn máy thế nào cho khỏi mua thừa?
 
-Năm 2014 anh được giao chạy một cỗ máy nhập ngoại, sách hướng dẫn toàn tiếng Anh trong khi anh không giỏi tiếng Anh. Anh ngồi dịch từng chữ, ngày này qua ngày khác, tới khi máy chạy (nguồn: tư liệu anh Tâm cung cấp).
+1. **Viết ra những thứ phải sống khi mất điện.** Thường chỉ là wifi, máy tính, màn hình.
+2. **Cộng số W, không phải VA.** Vỏ máy hay in số VA to, nhưng số W mới cho biết máy nuôi nổi bao nhiêu.
+3. **Chừa dư khoảng một phần tư.** Đừng để máy lúc nào cũng chạy sát mức (nguồn: bài về UPS line interactive trên boluudienonline.com).
+4. **Đưa danh sách cho bên bán tính giúp.** Phần đấu nối điện để thợ làm.
 
-Anh hay nói: "Vốn không phải là tiền. Vốn là chuyên môn và chữ tín." Giang để câu này ở đây, vì nghề nào cũng đúng.
+Máy mới về thì chị sạc đầy trước khi dùng, với V2000 là khoảng 6 đến 8 giờ (nguồn: trang sản phẩm Valita V2000, xem ngày 16/12/2026).
 
 ## Lời nhắn của Giang
 
-Chuyện da hay chuyện điện, Giang thấy giống nhau ở một điểm: chuẩn bị lúc bình thường thì nhẹ, lo lúc đã có chuyện thì mệt. Chị dành mười phút tối nay sao lưu sổ khách, nhớ đặt mật khẩu nhé.
+Chọn đồ nghề cũng như chọn đồ chăm da: hiểu mình cần gì rồi hãy mua. Tối nay chị thử đi một vòng quanh bàn làm việc, đếm xem mất điện thì món nào tắt trước. Đếm xong là biết mình cần giữ cái gì.
 
-Nếu chị cũng đang gây dựng một cái tên riêng để bán hàng, đọc thêm bài [tra cứu nhãn hiệu](/bai/tra-cuu-nhan-hieu/) của Giang. Còn nghề của chị, mất điện thì kẹt ở đâu trước? Kể Giang nghe với.
-
-*Bài viết hợp tác cùng Daikon (boluudienonline.com).*
+Chị đang gây dựng tên riêng để bán hàng, đọc thêm bài [tra cứu nhãn hiệu](/bai/tra-cuu-nhan-hieu/) của Giang nhé.
