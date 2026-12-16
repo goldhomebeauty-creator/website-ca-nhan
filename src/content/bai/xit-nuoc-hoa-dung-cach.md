@@ -3,6 +3,10 @@ tieuDe: "Xịt nước hoa đúng cách: 6 thói quen nên xem lại"
 moTa: "Xịt nước hoa đúng cách không khó, chỉ là vài thói quen quen tay nên xem lại: chà cổ tay, xịt lên da vừa cạo, xịt trước khi ra nắng và khi da dễ kích ứng."
 ngay: 2026-12-16
 chuDe: cham-da
+anh: ../../assets/anh/xit-nuoc-hoa-dung-cach-hong-nhung-lapari.webp
+anhMoTa: "Nguyễn Hồng Nhung bên những chai nước hoa, bài xịt nước hoa đúng cách"
+anhChuThich: "Nguyễn Hồng Nhung, người sáng lập Lapari. Ảnh: Nguyễn Hồng Nhung"
+anhViTri: "50% 50%"
 tomTat:
   - "Xịt lên da lành, để tự khô, một hai lần xịt là đủ cho ngày thường."
   - "Da vừa cạo, đang trầy hoặc đang đỏ ngứa thì để dành hôm khác."

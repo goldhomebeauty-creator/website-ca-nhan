@@ -3,6 +3,10 @@ tieuDe: "Bữa tối gia đình bớt màn hình: thử trong một tuần"
 moTa: "Bữa tối gia đình mà mỗi người một màn hình thì bắt đầu sửa từ đâu? Giang xếp bảy tối từ dễ đến khó, từ tắt tiếng tivi đến cất điện thoại, để nhà chị thử dần."
 ngay: 2026-12-16
 chuDe: loi-song
+anh: ../../assets/anh/bua-toi-gia-dinh-co-linh-dinh-duong.webp
+anhMoTa: "Cô Linh Dinh Dưỡng mặc áo dài đỏ, người gợi ra bài bữa tối gia đình bớt màn hình"
+anhChuThich: "Cô Linh Dinh Dưỡng. Ảnh: colinhdinhduong.com"
+anhViTri: "50% 12%"
 tomTat:
   - "Đi từ việc dễ: tắt tiếng tivi trước, cất điện thoại sau."
   - "Người lớn cất điện thoại trước rồi mới nhắc con."

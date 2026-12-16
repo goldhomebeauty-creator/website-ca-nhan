@@ -3,6 +3,10 @@ tieuDe: "Bắt đầu lại sau quãng khó, từ một việc nhỏ hôm nay"
 moTa: "Muốn bắt đầu lại sau một quãng khó mà chưa biết làm gì trước? Từ chuyện Diễm Thúy lùi xe cho khung hình rộng ra, Giang gợi ý cách chọn một việc vừa sức."
 ngay: 2026-12-16
 chuDe: goc-tam-su
+anh: ../../assets/anh/bat-dau-lai-diem-thuy.webp
+anhMoTa: "Chân dung Diễm Thúy mỉm cười, người có câu chuyện bắt đầu lại từ một việc nhỏ"
+anhChuThich: "Chị Diễm Thúy. Ảnh: diemthuy.vn"
+anhViTri: "50% 30%"
 tomTat:
   - "Đừng đợi đến lúc thấy sẵn sàng mới bắt đầu lại, có khi làm rồi mới thấy đỡ ngại."
   - "Việc đầu tiên nên xong trong một lần ngồi, không phải chờ ai, và làm xong thì nhìn thấy được."

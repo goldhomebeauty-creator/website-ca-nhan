@@ -3,6 +3,10 @@ tieuDe: "Đi máy bay bị ù tai, đau tai: cả nhà cần để ý gì?"
 moTa: "Đi máy bay bị ù tai, đau tai thường rõ nhất lúc hạ cánh. Giang gom việc cần làm theo từng chặng bay về Tết, cho cả người lớn, em bé và người đang nghẹt mũi."
 ngay: 2026-12-16
 chuDe: song-khoe
+anh: ../../assets/anh/di-may-bay-bi-u-tai-bac-si-phung-tien-hieu.webp
+anhMoTa: "Bác sĩ tai mũi họng Phùng Tiến Hiệu, người viết về chuyện đi máy bay bị ù tai"
+anhChuThich: "Bác sĩ Phùng Tiến Hiệu. Ảnh: taimuihonglongbien.com"
+anhViTri: "50% 22%"
 tomTat:
   - "Tai ù vì áp suất trong tai giữa chưa kịp cân bằng với bên ngoài."
   - "Nuốt, ngáp, ngậm kẹo giúp tai thông hơi. Lúc máy bay sắp hạ cánh thì nên thức."

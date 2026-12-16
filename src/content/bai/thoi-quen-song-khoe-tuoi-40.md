@@ -3,6 +3,10 @@ tieuDe: "Thói quen sống khỏe tuổi 40: đi bộ, ngủ, ăn, giữ cơ"
 moTa: "Thói quen sống khỏe tuổi 40 nên bắt đầu từ đâu? Giang hỏi đáp về đi bộ, giấc ngủ, bữa ăn và cơ bắp theo WHO và các cơ quan y tế, quy ra việc làm ở nhà."
 ngay: 2026-12-16
 chuDe: song-khoe
+anh: ../../assets/anh/thoi-quen-song-khoe-tuoi-40-bac-si-chuc.webp
+anhMoTa: "Bác sĩ Nguyễn Xuân Chúc ngồi đọc sách, người viết về thói quen sống khỏe tuổi 40"
+anhChuThich: "Bác sĩ Nguyễn Xuân Chúc. Ảnh: drchuc.com"
+anhViTri: "50% 0%"
 tomTat:
   - "Đi bộ nhanh: gom đủ ít nhất 150 phút mỗi tuần, chia nhỏ cũng được."
   - "Giữ cơ: ít nhất hai ngày mỗi tuần có bài dùng sức."

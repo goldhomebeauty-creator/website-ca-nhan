@@ -3,6 +3,10 @@ tieuDe: "Trang điểm nhanh buổi sáng: 10 phút cho da đã có tuổi"
 moTa: "Trang điểm nhanh buổi sáng cho da đã có tuổi: Giang chia 10 phút thành từng chặng, bắt đầu từ dưỡng ẩm, kem chống nắng rồi mới tới nền, mày, má và son."
 ngay: 2026-12-16
 chuDe: cham-da
+anh: ../../assets/anh/trang-diem-nhanh-buoi-sang-phuong-ly.webp
+anhMoTa: "Phương Ly dùng cọ đánh má hồng, minh hoạ trang điểm nhanh buổi sáng"
+anhChuThich: "Phương Ly. Ảnh: PLITA Makeup Academy"
+anhViTri: "50% 35%"
 tomTat:
   - "Dưỡng ẩm và kem chống nắng đi trước, đồ trang điểm đi sau cùng."
   - "Da có nếp nhăn hợp với lớp nền mỏng. Dặm thêm lên vạch phấn thường làm vạch rõ hơn."

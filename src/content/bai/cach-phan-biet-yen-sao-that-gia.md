@@ -3,6 +3,10 @@ tieuDe: "Cách phân biệt yến sào thật giả khi mua biếu bố mẹ d�
 moTa: "Cách phân biệt yến sào thật giả khi mua quà Tết cho bố mẹ: nhìn sợi, đọc nhãn, hỏi người bán câu gì, ngâm thử ra sao và lưu ý dị ứng trước khi gói quà."
 ngay: 2026-12-17
 chuDe: loi-song
+anh: ../../assets/anh/cach-phan-biet-yen-sao-to-yen-tho.webp
+anhMoTa: "Tổ yến thô còn lông nhìn gần, hình minh hoạ cách phân biệt yến sào thật giả"
+anhChuThich: "Tổ yến thô. Ảnh: Yến Sào Minh Tâm Nha Trang"
+anhViTri: "50% 50%"
 tomTat:
   - "Nhìn bằng mắt chỉ gợi ý được một phần. Nhãn đầy đủ và người bán chịu trả lời mới là chỗ dựa chính."
   - "Sợi đều tăm tắp, trắng tinh, mùi thơm nồng là những điểm nên hỏi lại."

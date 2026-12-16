@@ -3,6 +3,10 @@ tieuDe: "Bỏ tập gym lâu ngày tập lại: hỏi đáp cho người bận"
 moTa: "Bỏ tập gym lâu ngày tập lại thì tuần đầu nên tập mấy buổi, nặng bao nhiêu, đau cỡ nào phải dừng? Giang gom bảy câu hỏi cho chị từng nghỉ vì con, vì việc."
 ngay: 2026-12-17
 chuDe: song-khoe
+anh: ../../assets/anh/bo-tap-gym-lau-ngay-tap-lai-tu-the-gian-co.webp
+anhMoTa: "Một người tập tư thế giãn cơ trên thảm, động tác nhẹ khi bỏ tập gym lâu ngày tập lại"
+anhChuThich: "Một buổi tập ở FitHouse24. Ảnh: Cao Minh Thắng"
+anhViTri: "40% 45%"
 tomTat:
   - "Hai buổi ngắn mỗi tuần là đủ để bắt đầu lại."
   - "Tập xong mà thấy còn làm thêm được là đúng mức."

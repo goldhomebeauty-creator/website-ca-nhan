@@ -3,6 +3,10 @@ tieuDe: "Khám phụ khoa định kỳ: gỡ từng nỗi ngại trước khi đ
 moTa: "Khám phụ khoa định kỳ là việc nhiều chị cứ hẹn rồi hoãn vì ngại. Giang gỡ từng nỗi ngại một, kèm những thứ nên chuẩn bị để buổi khám nhẹ nhàng hơn."
 ngay: 2026-12-16
 chuDe: song-khoe
+anh: ../../assets/anh/kham-phu-khoa-dinh-ky-bac-si-mai-phuong.webp
+anhMoTa: "Bác sĩ Mai Phương mặc áo blouse trắng, bài viết về khám phụ khoa định kỳ"
+anhChuThich: "Bác sĩ Mai Phương. Ảnh: Phòng khám Sản Phụ khoa Mai Phương"
+anhViTri: "50% 50%"
 tomTat:
   - "Ngại là chuyện thường. Chị được nói ra, được hỏi và được yêu cầu dừng."
   - "Mặc váy hoặc đồ hai mảnh, rủ một người đi cùng, xin người khám là nữ nếu muốn."

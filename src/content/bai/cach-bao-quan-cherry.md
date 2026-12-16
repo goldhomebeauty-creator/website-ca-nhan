@@ -3,6 +3,10 @@ tieuDe: "Cách bảo quản cherry ăn cả tuần: chọn, cất rồi mới r�
 moTa: "Cách bảo quản cherry tại nhà để ăn dần trong tuần: chọn quả căng, cất lạnh ngay khi còn khô, rửa phần sắp ăn. Giang xếp việc theo từng ngày cho chị."
 ngay: 2026-12-17
 chuDe: loi-song
+anh: ../../assets/anh/cach-bao-quan-cherry-thung-cherry-tuoi.webp
+anhMoTa: "Thùng cherry tươi còn cuống xanh, loại trái cần biết cách bảo quản cherry đúng"
+anhChuThich: "Cherry ở cửa hàng Cô Chang Trái Cây. Ảnh: cochangtraicay.com"
+anhViTri: "50% 75%"
 tomTat:
   - "Mua về thì nhặt riêng quả dập, cất phần còn lại vào tủ lạnh ngay."
   - "Chưa ăn thì chưa rửa, vì nước đọng làm quả nhanh hỏng."
