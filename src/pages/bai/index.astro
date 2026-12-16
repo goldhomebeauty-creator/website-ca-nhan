@@ -27,30 +27,87 @@ const ds = chiBaiDang(await getCollection('bai'));
       <div class="grid-3" id="dsBai">
         {ds.map((b) => <TheBai bai={b} />)}
       </div>
+      <button type="button" class="btn btn-ghost xem-them" id="xemThem" hidden>Xem thêm bài</button>
       <p class="trong" id="khongThay" hidden>Chưa có bài khớp với từ khoá này. Chị thử từ khác, hoặc <a href="/#hoi-dap">gửi câu hỏi cho Giang</a> nhé.</p>
     </section>
   </main>
 
   <script is:inline>
   (function () {
+    var MOI_LAN = 12;
     var o = document.getElementById('oTim');
-    var the = document.querySelectorAll('#dsBai [data-tim]');
+    var khung = document.getElementById('dsBai');
+    var nut = document.getElementById('xemThem');
     var trong = document.getElementById('khongThay');
-    function boDau(s) { return s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd'); }
-    function loc() {
-      var q = boDau(o.value.trim().toLowerCase());
-      var con = 0;
-      the.forEach(function (t) {
-        var hien = !q || boDau(t.getAttribute('data-tim')).indexOf(q) !== -1;
-        t.hidden = !hien;
-        if (hien) con++;
-      });
-      trong.hidden = con > 0;
+    function chuan(s) { return s.toLowerCase().normalize('NFC'); }
+    function boDau(s) { return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd'); }
+    function tach(s) { return s.split(/[^\p{L}\p{N}]+/u).filter(Boolean); }
+    function taoBai(s) { return { chu: tach(s), cau: ' ' + tach(s).join(' ') + ' ' }; }
+
+    // Không có JavaScript thì trang vẫn hiện đủ bài; có thì hiện dần từng 12 bài.
+    var ds = Array.prototype.map.call(khung.children, function (el) {
+      var tieuDe = chuan(el.querySelector('h3').textContent);
+      var het = chuan(el.getAttribute('data-tim'));
+      return { el: el, coDau: [taoBai(tieuDe), taoBai(het)], khongDau: [taoBai(boDau(tieuDe)), taoBai(boDau(het))] };
+    });
+
+    // Khớp trọn từ; riêng từ cuối chị đang gõ dở thì khớp phần đầu.
+    function coTu(chu, tu, goDo) {
+      return chu.some(function (c) { return c === tu || (goDo && c.indexOf(tu) === 0); });
     }
+    // Mọi từ phải có trong bài. Điểm cao hơn khi nằm ở tiêu đề hoặc đúng cả cụm.
+    function cham(cap, tu) {
+      var diem = 1, cum = ' ' + tu.join(' ');
+      for (var i = 0; i < tu.length; i++) {
+        var cuoi = i === tu.length - 1;
+        if (!coTu(cap[1].chu, tu[i], cuoi)) return 0;
+        if (coTu(cap[0].chu, tu[i], cuoi)) diem += 2;
+      }
+      if (cap[0].cau.indexOf(cum) !== -1) diem += 20;
+      else if (cap[1].cau.indexOf(cum) !== -1) diem += 5;
+      return diem;
+    }
+    function tim(khoa, tu) {
+      return ds.map(function (b, i) { return { b: b, i: i, d: cham(b[khoa], tu) }; })
+        .filter(function (x) { return x.d > 0; })
+        .sort(function (a, c) { return c.d - a.d || a.i - c.i; })
+        .map(function (x) { return x.b; });
+    }
+
+    var kq = ds, so = MOI_LAN;
+    function ve() {
+      ds.forEach(function (b) { b.el.hidden = true; });
+      kq.forEach(function (b, i) { khung.appendChild(b.el); b.el.hidden = i >= so; });
+      trong.hidden = kq.length > 0;
+      nut.hidden = kq.length <= so;
+      nut.textContent = 'Xem thêm bài (còn ' + (kq.length - so) + ')';
+    }
+    function loc() {
+      var chu = chuan(o.value), tu = tach(chu);
+      if (!tu.length) kq = ds;
+      else {
+        // Gõ có dấu thì ưu tiên đúng dấu ("nám" khác "năm"); không ra mới tìm không dấu.
+        kq = boDau(chu) !== chu ? tim('coDau', tu) : [];
+        if (!kq.length) kq = tim('khongDau', tu.map(boDau));
+      }
+      so = MOI_LAN;
+      ve();
+    }
+
     var p = new URLSearchParams(location.search).get('q');
     if (p) o.value = p;
     o.addEventListener('input', loc);
     loc();
+    // Đọc xong bấm quay lại thì vẫn thấy đủ số bài đã mở.
+    var cu = history.state && history.state.soBai;
+    if (cu > so) { so = cu; ve(); }
+    nut.addEventListener('click', function () {
+      var dau = kq[so];
+      so += MOI_LAN;
+      ve();
+      history.replaceState(Object.assign({}, history.state, { soBai: so }), '');
+      if (dau) dau.el.focus({ preventScroll: true });
+    });
     if (location.hash === '#tim') o.focus();
   })();
   </script>
