@@ -51,8 +51,6 @@ Da dễ kích ứng không phải một loại da riêng, mà là trạng thái 
 
 Theo Hiệp hội Da liễu Mỹ (AAD), "da nhạy cảm" (sensitive skin) thường biểu hiện qua: đỏ, ngứa, rát hoặc căng sau khi tiếp xúc với sản phẩm mà nhiều người dùng được bình thường. Đây không tự động là dị ứng - da chị có thể chỉ đang phản ứng với thành phần không phù hợp, hoặc hàng rào bảo vệ da đang yếu hơn bình thường.
 
-[Giang bổ sung: trải nghiệm thực tế của Giang khi da bị kích ứng lần đầu]
-
 ## Hàng rào bảo vệ da làm việc như thế nào?
 
 Lớp ngoài cùng của da (stratum corneum) hoạt động như một bức tường gạch: tế bào sừng là các viên gạch, còn lipid (ceramide, axit béo, cholesterol) là lớp xi măng giữ chúng lại.
@@ -100,14 +98,3 @@ Lưu ý: patch test tại nhà không thay thế được test dị ứng lâm s
 - [American Academy of Dermatology - Sensitive Skin](https://www.aad.org/public/diseases/eczema/living-with/treatments/moisturizers)
 - [American Academy of Dermatology - Contact Dermatitis](https://www.aad.org/public/diseases/rashes/contact-dermatitis)
 - Thyssen JP, Linneberg A, Menn T, Johansen JD. The epidemiology of contact allergy in the general population. Contact Dermatitis. 2007;57(5):287-299.
-
-<!--
-## Ghi chú biên tập (không đăng)
-- Trạng thái: cho-gop-y
-- Từ khoá chính: da dễ kích ứng
-- Từ khoá phụ: da nhạy cảm phải làm sao, da hay bị kích ứng mỹ phẩm, chăm sóc da nhạy cảm, da đỏ ửng sau rửa mặt
-- Liên kết nội bộ đề xuất: /bai/cach-doc-bang-thanh-phan-my-pham/ (kiểm thành phần), /bai/truoc-khi-mua-them-my-pham/ (đánh giá trước khi mua)
-- Chỗ cần Giang bổ sung trải nghiệm: đoạn [Giang bổ sung...] ở phần đầu
-- Nguồn: Thyssen et al 2007 đã được đọc tóm tắt - không tự bịa nội dung
-- 5 luật cứng: không bịa (có nguồn rõ), không hứa, không bán BA12DAYS, không em dash, không mượn danh bác sĩ
--->

@@ -54,8 +54,6 @@ Toner, essence, serum, mặt nạ - tất cả nằm trong nhóm bổ sung. Hữ
 
 Ví dụ: serum vitamin C hữu ích nếu chị đang muốn hỗ trợ làm sáng da và bảo vệ chống oxy hoá. BHA hữu ích nếu chị hay bị [mụn ẩn](/bai/mun-an-co-phai-nan-khong/) hoặc lỗ chân lông to.
 
-[Giang bổ sung: Giang nhớ giai đoạn dùng 8 sản phẩm mỗi tối rồi không hiểu tại sao da lại nổi đỏ - bỏ dần ra từng thứ mới thấy nguyên nhân.]
-
 ## Làm sao để rút gọn quy trình hiện tại?
 
 1. Giữ lại ba bước nền tảng: sữa rửa mặt, kem dưỡng ẩm, kem chống nắng.

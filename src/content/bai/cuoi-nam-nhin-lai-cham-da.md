@@ -74,14 +74,3 @@ Không phải "da sạch bóng như ảnh editorial" hay "xóa hết nám". Mà 
 Những mục tiêu đo được, trong tầm tay, và duy trì được ngay cả [khi cuộc sống bận](/bai/cham-da-khi-ban-ron/).
 
 Giang chúc chị một cuối năm nhẹ nhàng, và một năm mới với làn da mình có thể sống cùng thoải mái, không phải một làn da hoàn hảo theo tiêu chuẩn của người khác.
-
-<!--
-## Ghi chú biên tập (không đăng)
-- Trạng thái: cho-gop-y
-- Từ khoá chính: nhìn lại thói quen chăm da
-- Từ khoá phụ: cuối năm review skincare, đánh giá lại quy trình chăm da
-- Liên kết nội bộ đề xuất: /bai/mat-hung-cham-da/, /bai/kien-nhan-khi-cham-da/, /bai/da-chua-dep-nhu-ky-vong/
-- Chỗ cần Giang bổ sung: trải nghiệm thực tế về một điều nhìn lại năm nay Giang học được về da mình
-- Điểm mạnh: timely (12/2026), nhẹ nhàng, không áp lực - giọng Giang phù hợp nhất cho goc-tam-su
-- Luật cứng: không hứa kết quả, không BA12DAYS, không em dash, không phán xét người đọc
--->

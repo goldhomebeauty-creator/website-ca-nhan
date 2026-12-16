@@ -53,8 +53,6 @@ Khi chị giảm đường tinh luyện - nước ngọt, bánh kẹo, đồ ăn
 
 Những thay đổi này có thể hỗ trợ da - nhưng "hỗ trợ" không phải "đảm bảo kết quả".
 
-[Giang bổ sung: trải nghiệm thực tế khi quan sát khách thay đổi chế độ ăn.]
-
 ## Những kỳ vọng thực tế
 
 Không có bằng chứng khoa học nào cho thấy bỏ đường sẽ làm da trắng lên, hết nám hoàn toàn hay đảo ngược lão hoá.

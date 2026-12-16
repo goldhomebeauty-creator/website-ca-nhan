@@ -67,8 +67,6 @@ Giai đoạn bận là giai đoạn duy trì. Da không tiến bộ nhưng cũng
 
 Và khi cuộc sống bớt dồn dập, chị bắt đầu lại từ từ. Không cần "bù đắp" vì da không hoạt động theo kiểu đó. Chỉ cần trở về với thói quen, từng bước một. Nếu chị đã bỏ hẳn một thời gian, bài [khi mất hứng chăm da](/bai/mat-hung-cham-da/) nói kỹ hơn về cách bắt đầu lại.
 
-[Giang bổ sung: trải nghiệm cá nhân của Giang trong giai đoạn bận nhất.]
-
 ## Nguồn tham khảo
 - [AAD - Skin care tips dermatologists use](https://www.aad.org/public/everyday-care/skin-care-basics/routine/skin-care-tips)
 - [AAD - How to simplify your skin care routine](https://www.aad.org/public/everyday-care/skin-care-basics/routine/simplify-skin-care)

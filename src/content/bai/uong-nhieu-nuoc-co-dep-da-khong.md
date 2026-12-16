@@ -65,8 +65,6 @@ Lớp da ngoài cùng (stratum corneum) giữ độ ẩm bằng cơ chế riêng
 
 Khi [da khô và bong tróc](/bai/da-kho-phai-lam-sao/), nguyên nhân thường là [hàng rào bảo vệ này bị tổn thương](/bai/hang-rao-bao-ve-da-bi-ton-thuong/) hoặc suy yếu - không phải chỉ thiếu nước uống vào. Dưỡng ẩm đúng cách can thiệp trực tiếp vào lớp này; uống thêm nước không.
 
-[Giang bổ sung: trải nghiệm cá nhân của Giang về việc dưỡng ẩm vs uống nước]
-
 ## Thì uống nước có ích gì?
 
 Rất nhiều thứ - chỉ là không hoàn toàn theo cách chị nghĩ.
@@ -86,14 +84,3 @@ Khát là cơ chế cơ thể tự báo hiệu, và nhìn chung là đáng tin c
 - Palma L, Marques LT, Bujan J, Rodrigues LM. Dietary water affects human skin hydration and biomechanics. Clin Cosmet Investig Dermatol. 2015;8:413-421. PMID: 26345226, PMC4529263.
 - [American Academy of Dermatology - Healthy Skin Tips](https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-tips-dermatologists-use)
 - Institute of Medicine. Dietary Reference Intakes for Water, Potassium, Sodium, Chloride, and Sulfate. National Academies Press, 2005.
-
-<!--
-## Ghi chú biên tập (không đăng)
-- Trạng thái: cho-gop-y
-- Từ khoá chính: uống nhiều nước có đẹp da không
-- Từ khoá phụ: uống nước có đẹp da không, uống nước lọc có đẹp da không, thiếu nước ảnh hưởng da thế nào
-- Liên kết nội bộ đề xuất: /bai/da-kho-phai-lam-sao/ (da khô), /bai/an-gi-tot-cho-da/ (dinh dưỡng và da)
-- Chỗ cần Giang bổ sung: trải nghiệm cá nhân về uống nước và chăm da
-- Nguồn PMC4529263 - Palma et al 2015: có thật, Giang đã kiểm thực ID PubMed trước khi dùng
-- 5 luật cứng: không bịa (có nguồn rõ), không hứa, không bán BA12DAYS, không em dash, không mượn danh bác sĩ
--->

@@ -86,14 +86,3 @@ Trong trường hợp đó, chăm da không phải vấn đề ưu tiên. Nói c
 
 - Wood W, Neal DT. A new look at habits and the habit-goal interface. Psychol Rev. 2007;114(4):843-863.
 - Lally P, van Jaarsveld CHM, Potts HWW, Wardle J. How are habits formed: Modelling habit formation in the real world. Eur J Soc Psychol. 2010;40(6):998-1009. (nghiên cứu về thời gian hình thành thói quen)
-
-<!--
-## Ghi chú biên tập (không đăng)
-- Trạng thái: cho-gop-y
-- Từ khoá chính: mất hứng chăm da
-- Từ khoá phụ: chăm da mãi không duy trì được, bỏ bê da rồi không biết bắt đầu lại từ đâu, duy trì thói quen chăm da
-- Liên kết nội bộ đề xuất: /bai/kien-nhan-khi-cham-da/ (kiên nhẫn), /bai/da-chua-dep-nhu-ky-vong/ (kỳ vọng), /bai/cham-soc-ban-than-khong-ich-ky/
-- Chỗ cần Giang bổ sung: đoạn đầu về trải nghiệm thực tế của Giang (đã có nhưng cần Giang xác nhận giọng và chi tiết)
-- Nguồn tâm lý: Wood & Neal 2007, Lally et al 2010 - đây là nghiên cứu thật về habit formation
-- 5 luật cứng: không bịa (có nguồn rõ), không hứa, không bán BA12DAYS, không em dash, không mượn danh bác sĩ
--->

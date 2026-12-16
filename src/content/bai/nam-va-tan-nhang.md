@@ -74,8 +74,6 @@ SPF 50, [bôi đủ lượng](/bai/cach-boi-kem-chong-nang/) (khoảng nửa mu�
 
 Với nám, kiểm soát nội tiết (hỏi bác sĩ nếu đang dùng thuốc có thể ảnh hưởng) và tránh nhiệt cao cũng quan trọng. Phần việc mỗi ngày Giang viết ở bài [chăm sóc da nám tại nhà](/bai/cham-soc-da-nam-tai-nha/).
 
-[Giang bổ sung: Giang hay nói với khách là chống nắng không phải để đẹp - mà là để không làm tệ hơn những gì đang có. Nám hay tàn nhang đều nhạy với nắng.]
-
 ## Nguồn tham khảo
 - [AAD - Melasma overview](https://www.aad.org/public/diseases/a-z/melasma-overview)
 - [AAD - Freckles](https://www.aad.org/public/diseases/a-z/freckles)
