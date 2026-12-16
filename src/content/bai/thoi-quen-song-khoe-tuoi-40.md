@@ -79,4 +79,4 @@ Giang gợi ý dán lên tủ lạnh một tờ giấy có bốn dòng: đi, s�
 
 Tuổi 40 vẫn còn rất nhiều ngày để sửa dần. Hôm nào thấy chữ "tuổi" hơi nặng, chị ghé bài [phụ nữ 40 tuổi đã già chưa](/bai/phu-nu-40-tuoi-da-gia-chua/) ngồi một lát.
 
-*Bài do Giang viết theo lời nhờ của bác sĩ Nguyễn Xuân Chúc. Thông tin về bác sĩ do anh gửi và từ drchuc.com, xem ngày 16/12/2026; bài không thay cho lời khuyên của bác sĩ đang theo dõi chị.*
+*Bài không thay cho lời khuyên của bác sĩ đang theo dõi chị.*

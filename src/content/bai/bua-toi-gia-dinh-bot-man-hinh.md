@@ -73,5 +73,3 @@ Bài của Viện Nhi khoa Hoa Kỳ ở trên cho rằng ba bữa chung mỗi tu
 Chuyện ăn gì trong bữa ấy, chị đừng tự làm khó. Giang đã viết trong bài [ăn gì để đẹp da](/bai/an-gi-de-dep-da/) rằng ăn đa dạng, đủ rau, đủ đạm là nền chung, không có món nào làm thay tất cả. Và nếu điện thoại đã nằm yên trong rổ từ bữa tối, chị thử để nó ở đó lâu hơn chút nữa, biết đâu [buổi tối trước giờ ngủ](/bai/giac-ngu-va-lan-da/) cũng dịu theo.
 
 Sang tuần thứ hai, chị chỉ cần giữ một điều. Nếu phải chọn giúp, Giang chọn cái rổ.
-
-*Theo lời nhờ của Cô Linh; phần giới thiệu Linh dựa trên colinhdinhduong.com, xem ngày 16/12/2026.*

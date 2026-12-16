@@ -95,4 +95,4 @@ Nếu chị hay nổi mụn vùng cằm theo chu kỳ hoặc kinh nguyệt thấ
 
 Chọn một nơi có giấy phép, gần nhà, chị thấy dễ nói chuyện. Rồi mở lịch điện thoại, ghi một ngày cụ thể, như cách chị vẫn ghi lịch cho cả nhà. [Dành phần cho mình](/bai/cham-soc-ban-than-khong-ich-ky/) đôi khi chỉ là một dòng như thế.
 
-*Bài do phòng khám Mai Phương nhờ Giang viết, tư liệu do phòng khám gửi và đối chiếu trên drmaiphuong.com ngày 16/12/2026; đây là kiến thức chung, không thay việc đi khám.*
+*Đây là kiến thức chung, không thay việc đi khám.*

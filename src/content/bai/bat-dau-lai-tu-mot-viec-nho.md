@@ -57,5 +57,3 @@ Giang chỉ mong chị đừng làm một mình suốt. Kể cho một người 
 Cũng có lúc việc nhỏ không đủ. NHS khuyên nên gặp bác sĩ khi tâm trạng xuống thấp kéo dài hơn hai tuần, hoặc khi những cách mình tự thử không giúp được. Đi khám khi ấy cũng là một việc cụ thể, làm được trong hôm nay: gọi một cuộc, hẹn một giờ.
 
 Còn nếu hôm nay chị thấy mình ổn, chị chọn một việc trong danh sách ở trên, hoặc một việc của riêng chị. Lùi ra một chút cho khung hình rộng hơn thôi. Phần còn lại để mai.
-
-*Những điều kể về chị Diễm Thúy, Giang đọc trên diemthuy.vn, xem ngày 16/12/2026.*

@@ -89,5 +89,3 @@ Còn nếu nhà đang có nợ phải trả, hoặc việc chung đã ăn gần 
 5. Trong phần của chị, tiền làm đẹp: …
 
 Dòng số năm, chị cứ viết bằng bút mực, chữ to như dòng tiền điện.
-
-*Bài viết theo lời nhờ của Mai Diệu Huyền; thông tin về Huyền do Huyền gửi và lấy từ maidieuhuyen.com, xem ngày 16/12/2026.*

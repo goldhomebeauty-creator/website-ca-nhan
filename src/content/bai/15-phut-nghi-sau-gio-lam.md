@@ -83,5 +83,3 @@ Chị cũng có thể bớt một món trong bữa tối ngày thường. Rau lu
 Nếu nghỉ đều mà mấy tuần liền chị vẫn mệt, không rõ vì đâu, thì đừng gọi thêm món nữa. Trang sức khoẻ NHS của Anh khuyên nên đi khám trong trường hợp ấy ([NHS, về mệt mỏi](https://www.nhs.uk/symptoms/tiredness-and-fatigue/)). Và nếu đêm nào chị cũng ngủ muộn, bài [giấc ngủ và làn da](/bai/giac-ngu-va-lan-da/) có vài việc chuẩn bị buổi tối dễ làm.
 
 Chiều nay quán mở lúc chị dựng xe. Mời chị chọn món.
-
-*Bài viết theo lời nhờ của Phan Thị Hoan, phần giới thiệu dựa trên hồ sơ Hoan gửi và trang hoanvietnam.com, xem ngày 16/12/2026.*

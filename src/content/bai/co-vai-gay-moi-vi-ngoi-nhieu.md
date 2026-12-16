@@ -82,4 +82,4 @@ Giang để ý một dòng trên trang [giới thiệu Đặng Kim Ba và con đ
 
 Tập ra mồ hôi rồi thì chị xem thêm bài [chăm da khi tập luyện](/bai/cham-da-khi-tap-luyen/). Còn bây giờ, nếu đang đọc trên điện thoại, chị nâng máy lên ngang tầm mắt và thả hai vai xuống.
 
-*Anh Đặng Kim Ba nhờ Giang viết bài này; thông tin về anh do anh cung cấp và lấy từ kimbayoga.com, xem ngày 16/12/2026. Các động tác lấy từ NHS, không phải giáo án của anh.*
+*Các động tác trong bài lấy từ NHS.*

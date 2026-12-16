@@ -25,8 +25,6 @@ lienQuan:
 
 Bác sĩ Nguyễn Quang Hòa là bác sĩ chuyên khoa I ngành Y học cổ truyền, Giám đốc Trung tâm Dung Hòa và là người sáng lập phương pháp Thiên Ứng Đạo (nguồn: [thienungdao.vn](https://thienungdao.vn/bac-si-hoa-la-ai/), [trungtamdunghoa.vn](https://trungtamdunghoa.vn/)). Đọc về anh, Giang dừng lại khá lâu ở một điều: anh muốn người ta hiểu cơ thể mình trước, rồi mới bắt đầu tập.
 
-*Giang và bác sĩ Hòa học chung khóa IPS 17. Bài này Giang viết theo lời nhờ của anh, từ tư liệu anh gửi và trang web của anh. Giang viết giúp bạn học, không nhận tiền, quà hay bài viết đổi lại, và chưa dùng dịch vụ của Dung Hòa.*
-
 ## Bác sĩ Nguyễn Quang Hòa đến với nghề y từ đâu?
 
 Anh sinh năm 1990, trong một gia đình lao động. Ngày trước, anh thấy người thân lâm bệnh mà ở quê lại thiếu bác sĩ giỏi. Ý định theo nghề y bắt đầu từ đó (nguồn: trang giới thiệu bác sĩ Hòa trên thienungdao.vn, xem ngày 16/12/2026).

@@ -94,5 +94,3 @@ Nước dashi là nước nấu, không phải món bổ. Nó làm cháo thơm h
 Còn chuyện múc riêng phần bé, nhà nào có chiếc thố nắp kín thì tiện. Cách đo cỡ trước khi mua nằm ở bài [chọn bát đĩa gốm sứ](/bai/chon-bat-dia-gom-su/).
 
 Cuối tuần này chị thử một nồi rau củ 2 lít. Tối đầu nấu canh, tối sau nấu cháo, dư bao nhiêu thì vào khay đá.
-
-*Giang viết theo lời nhờ của Thiều Vân Anh. Chuyện về Vân Anh lấy từ tư liệu Vân Anh gửi và trang thieuvananh.com, xem ngày 16/12/2026.*

@@ -69,5 +69,3 @@ Cuối tuần, chị đánh dấu những buổi đã đi. Được hai trên ba
 Giang không biết chị đang bận vì điều gì: con nhỏ, cửa hàng, hay bố mẹ cần người đưa đi viện. Có những giai đoạn nằm nghỉ đúng là việc nên làm, và lúc ấy chị đừng lấy chuyện của ai ra để trách mình.
 
 Còn nếu chỉ vì chưa có tuần nào đủ đẹp để bắt đầu, thì tuần này cũng được rồi. Đôi dép đi bộ để sẵn ở cửa, tối nay chị xỏ vào. Khi đi bộ đã quen, chị muốn thử phòng tập thì đọc bài [lần đầu đi tập gym](/bai/lan-dau-di-tap-gym-cho-chi-ngai/).
-
-*Theo lời nhờ của anh Đức Tốt, Giang viết bài này từ hồ sơ anh gửi và những gì anh kể trên nguyenductot.com, xem ngày 16/12/2026.*

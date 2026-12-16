@@ -79,4 +79,4 @@ Chị chép lại, dán vào mặt trong va li cho cả nhà cùng nhớ:
 
 Về tới nhà, trời hanh thì da cũng cần để ý, chị xem thêm bài [da khô phải làm sao](/bai/da-kho-phai-lam-sao/). Còn giờ thì chị đi tìm gói kẹo bỏ vào túi trước đã.
 
-*Thông tin về bác sĩ Phùng Tiến Hiệu Giang lấy từ taimuihonglongbien.com, xem ngày 16/12/2026. Bài không thay cho lời khuyên khi đi khám.*
+*Bài không thay cho lời khuyên khi đi khám.*

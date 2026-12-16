@@ -67,5 +67,3 @@ Nhưng nếu trong bụng chị vẫn muốn, thì tối nay chị kê lại má
 Thương chị,
 
 Giang
-
-*Lá thư này Giang viết theo lời nhờ của Lan Anh; thông tin về Lan Anh lấy từ lananhdaily.com và tư liệu bạn gửi, xem ngày 16/12/2026.*

@@ -80,5 +80,3 @@ Có hôm chẳng có nổi mười phút. Khi đó chị bỏ từ dưới lên:
 Đồ mới mua thì đừng mở đúng sáng có hẹn. AAD khuyên [thử ở một vùng da nhỏ](https://www.aad.org/public/everyday-care/skin-care-secrets/prevent-skin-problems/test-skin-care-products) ngày hai lần, trong 7 đến 10 ngày. Còn da đang khô rát thì hôm ấy cứ để mặt mộc, chăm lại từ [chuyện da khô](/bai/da-kho-phai-lam-sao/) trước đã.
 
 Tối nay chị xếp sẵn năm món theo đúng thứ tự dùng lên khay. Sáng mai, tay cứ thế mà làm.
-
-*Phần giới thiệu Ly và các mẹo trang điểm, Giang tham khảo từ phuonglymakeupacademy.com, xem ngày 16/12/2026.*

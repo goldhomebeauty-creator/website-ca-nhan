@@ -75,5 +75,3 @@ Bận thì đừng trông vào buổi sáng. Tối Chủ nhật chị làm ba vi
 Không cần đủ bảy ngày ngay tuần đầu. Ba sáng ăn tử tế đã khác ba sáng ôm bụng đói, và tuần sau chị biết món nào hợp nhà mình.
 
 Mỗi người một sức, một lịch làm việc, nên thực đơn này là gợi ý chung. Người đang có bệnh hoặc đang uống thuốc nên hỏi bác sĩ trước khi đổi cách ăn.
-
-*Lương Thị Ninh nhờ Giang viết bài này. Thông tin về Ninh do Ninh gửi và lấy từ ninhdinhduong.com, xem ngày 16/12/2026.*

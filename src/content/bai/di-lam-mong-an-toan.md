@@ -74,5 +74,3 @@ Theo chị, có những nút "đặt hẹn" bấm vào chỉ ra một ô ghi ch�
 Đặt giờ trước. Hỏi về dụng cụ. Giữ lại lớp da quanh móng.
 
 Một tiếng ngồi yên cho người khác chăm đôi tay mình là khoảng nghỉ đáng quý, và [chăm mình như thế không có gì ích kỷ](/bai/cham-soc-ban-than-khong-ich-ky/). Chỉ mong chị đứng dậy với bộ móng ưng ý, và mười đầu ngón tay vẫn nguyên vẹn.
-
-*Bài này Mợ Dung nhờ Giang viết. Những gì nói về chị Dung và web đặt lịch lấy từ modung.vn, xem ngày 16/12/2026.*

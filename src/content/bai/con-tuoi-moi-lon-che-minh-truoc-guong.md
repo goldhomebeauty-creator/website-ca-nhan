@@ -86,5 +86,3 @@ Cặp này khó nhất. Mình hay buột miệng trước gương mà không đ�
 Thì tối về nói lại. "Sáng nay mẹ gạt đi nhanh quá. Con kể lại cho mẹ nghe được không?" Con có thể lắc đầu. Không sao, chị cứ để ngỏ: "Khi nào muốn kể thì mẹ ở đây."
 
 Chị đừng cố nhớ cả sáu cặp. Chọn một câu thôi, dán vào mặt trong tủ phòng tắm, ngang tầm mắt mẹ. Sáng mai, khi con kéo tóc mái lần thứ ba, chị liếc lên là có sẵn câu để nói.
-
-*Giang viết theo lời nhờ của Nguyễn Thị Ngọc Dung. Phần về Dung lấy từ hồ sơ Dung gửi và trang dungdiudang.com, xem ngày 16/12/2026.*

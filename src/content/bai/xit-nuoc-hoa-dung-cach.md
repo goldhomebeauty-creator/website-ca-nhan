@@ -77,5 +77,3 @@ Có một chi tiết đáng nghĩ trong câu chuyện của Nguyễn Hồng Nhun
 Trong bài kể về [chuyến đi Paris và lý do làm nước hoa](https://lapari.vn/pages/nguoi-sang-lap-hong-nhung), Nhung viết rằng mỗi sáng chị xịt một làn hương lên cổ tay trước khi bước ra cửa. Không cần ai ngửi thấy, chỉ để tự nhắc hôm nay mình có mặt cho chính mình. Nhung cũng nói thẳng là không tin nước hoa giúp gặp may.
 
 Giang thích cách nghĩ vừa phải đó. Một làn hương nhẹ, trên vùng da lành, để tự khô. Dễ chịu cho mình và cho cả người ngồi cạnh.
-
-*Hồng Nhung nhờ Giang viết bài này. Chi tiết về Nhung và Lapari theo tài liệu Nhung gửi và trang lapari.vn, xem ngày 16/12/2026.*

@@ -90,5 +90,3 @@ Chị có thể lấy đúng hai điểm đó làm thước đo. Tiệm nào là
 3. "Ảnh chị gửi chỉ để tư vấn, chị không đồng ý đăng hay dùng quảng cáo."
 
 Cũng như lúc [mua thêm mỹ phẩm](/bai/truoc-khi-mua-them-my-pham/), chậm lại một nhịp thường đỡ phải tiếc. Nhất là khi [da chị dễ kích ứng](/bai/da-de-kich-ung/), một cuộc hẹn gặp người thật đáng hơn mười tin nhắn trả lời nhanh.
-
-*Giang viết theo lời nhờ của Hải Phạm. Thông tin về anh do anh gửi và đăng trên haipham.vn, xem ngày 16/12/2026.*

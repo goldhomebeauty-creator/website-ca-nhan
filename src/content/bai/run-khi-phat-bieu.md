@@ -77,5 +77,3 @@ Phương Anh gợi ý một việc nhỏ cho người mới: lấy điện tho�
 Còn nếu chuyện phải đứng lên chỉ là một trong nhiều thứ đang dồn lại, chị đọc bài Giang viết về [stress và làn da](/bai/stress-anh-huong-den-da/). Trong đó Giang cũng nhắc mình đừng tự trách vì chưa bình tĩnh được.
 
 Phát biểu xong, về chỗ, chị uống một ngụm nước. Hôm nay mình đã nói được điều cần nói, câu chữ vấp một hai chỗ cũng chẳng sao.
-
-*Bài viết theo lời nhờ của Thái Phương Anh; thông tin về chị do chị cung cấp và lấy từ phuonganhamara.com, xem ngày 16/12/2026.*

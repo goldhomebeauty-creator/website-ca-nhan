@@ -78,5 +78,3 @@ Buổi tập tới, chị dựng điện thoại vào bình nước, quay một 
 - Chị không muốn bấm nút quay: câu trả lời là trực tiếp.
 
 Sau đó xin một buổi thử trước khi đóng trọn gói. Nơi nào giục chị chuyển tiền ngay trong hôm nay thì cứ để đến mai.
-
-*Bài viết theo lời nhờ của anh Nguyễn Bảo Bằng. Thông tin về anh lấy từ hồ sơ anh gửi và nbbgym.com, xem ngày 16/12/2026.*

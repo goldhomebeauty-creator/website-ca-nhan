@@ -73,5 +73,3 @@ Sáng muộn giờ, con ốm, mẹ vừa đi làm về đã rã rời: chị c�
 Lúc giao việc, chị nói ngắn và rõ: "Bát của con, con mang ra bồn nhé." Một câu cụ thể con làm được ngay. Còn "con phụ mẹ dọn nhà đi" thì tới người lớn cũng chẳng biết bắt đầu từ đâu. Con làm xong, chị gọi tên đúng việc ấy: "Con tự treo khăn rồi này."
 
 Tối nay chị chưa cần đụng tới cả ba góc. Chọn góc đang làm chị mệt nhất, giao một việc, giữ nguyên việc đó trong hai tuần. Rồi một tối nào đó bồn rửa vẫn đầy bát, nhưng có một cái tự đi từ bàn ra đó, và không phải chị bưng.
-
-*Bài này Giang nhận lời Nguyễn Huỳnh Thu Trúc viết giúp, thông tin về Trúc lấy từ trucvietnam.com, xem ngày 16/12/2026.*

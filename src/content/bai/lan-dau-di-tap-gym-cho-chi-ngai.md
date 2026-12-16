@@ -76,5 +76,3 @@ Trong phòng tập có một thứ dễ làm mình nản hơn cả tạ nặng, 
 Còn nếu chị áy náy vì bỏ cơm nước một tiếng để đi tập, mời chị đọc [chăm sóc bản thân không phải là ích kỷ](/bai/cham-soc-ban-than-khong-ich-ky/). Một tiếng ấy chị được phép giữ cho mình.
 
 Giờ thì chị ra tủ, cắt cái mác áo đi đã.
-
-*Giang viết theo lời nhờ của Kim Anh; thông tin về Kim Anh do cô gửi và lấy từ kimanhfitness.vn, xem ngày 16/12/2026.*

@@ -25,7 +25,7 @@ lienQuan:
 
 Chọn **bát đĩa gốm sứ** qua mạng, thứ dễ làm mình xiêu lòng nhất là hoa văn. Còn thứ quyết định món đó có được dùng mỗi ngày hay không lại là cỡ: có vừa mâm, vừa tủ, vừa phần canh nhà mình không. Vậy nên chị cầm thước trước, rồi hãy ngắm hoa.
 
-Trang này bình thường Giang viết về da. Hôm nay Giang đổi sang chuyện mâm cơm, theo lời nhờ của Thảo, người bán bát đĩa và cùng cộng đồng IPS với Giang.
+Trang này bình thường Giang viết về da. Hôm nay Giang đổi sang chuyện mâm cơm, cùng Thảo, người bán bát đĩa và cùng cộng đồng IPS với Giang.
 
 ## Thảo là ai?
 
@@ -78,5 +78,3 @@ Với mỹ phẩm, Giang hay nhắc chị [đọc bảng thành phần](/bai/cac
 Và cũng như khi [mua thêm mỹ phẩm](/bai/truoc-khi-mua-them-my-pham/), chị không cần thay cả tủ bát một lúc. Một món vừa tay, ngày nào cũng được bày ra mâm, đã đáng hơn một bộ đẹp nằm yên trong tủ. Chị mê đồ làm bằng tay thì đọc thêm chuyện [anh Hồ Văn Quý bền bỉ với nghề thủ công Việt](/bai/ho-van-quy-ben-bi-giu-nghe-thu-cong-viet/).
 
 Nhà chị có chiếc bát nào dùng mãi không chán không? Kể Giang nghe nhé.
-
-*Giang viết bài này theo lời nhờ của Thảo. Thông tin về Thảo và YoloHome do Thảo cung cấp hoặc lấy từ thaoyolovn.com, xem ngày 16/12/2026. Đây là bài chia sẻ, không phải bài đánh giá sản phẩm.*
