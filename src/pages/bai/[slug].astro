@@ -170,7 +170,7 @@ if (d.video) {
 
           {d.gapBacSi.length > 0 && (
             <div role="region" class="box box-doctor" aria-label="Khi nào cần gặp bác sĩ">
-              <h2 class="box-title">Khi nào cần gặp bác sĩ da liễu</h2>
+              <h2 class="box-title">Khi nào cần gặp {['cham-da', 'nam-sam'].includes(d.chuDe) ? 'bác sĩ da liễu' : 'bác sĩ'}</h2>
               <ul>{d.gapBacSi.map((y) => <li>{y}</li>)}</ul>
             </div>
           )}
@@ -194,7 +194,7 @@ if (d.video) {
             </div>
           </aside>
 
-          <p class="post-note">Bài viết mang tính tham khảo, không thay thế chẩn đoán và điều trị của bác sĩ da liễu.</p>
+          <p class="post-note">Bài viết mang tính tham khảo, không thay thế chẩn đoán và điều trị của {['cham-da', 'nam-sam'].includes(d.chuDe) ? 'bác sĩ da liễu' : 'bác sĩ'}.</p>
         </div>
       </div>
     </article>
