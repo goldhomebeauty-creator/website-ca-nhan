@@ -38,7 +38,7 @@ hoiDap:
   dap: Không nếu chị chưa rõ chẩn đoán, có biểu hiện bất thường hoặc cần điều trị. Chăm sóc nền và đánh giá chuyên
     môn có vai trò khác nhau.
 nhap: false
-capNhat: '2026-11-27'
+capNhat: 2026-12-17
 noiBat: true
 anh: ../../assets/anh/nam-da-la-gi-bia.webp
 anhMoTa: Lê Thu Giang mặc sơ mi màu kem, cầm gương tròn bên cửa sổ
@@ -59,7 +59,7 @@ Giang muốn chị giữ sự khác biệt giữa “trông giống” và “đ
 
 ### Nám khác các đốm sạm khác ở điểm nào?
 
-Tàn nhang, đốm nâu do nắng và tăng sắc tố sau viêm có thể nằm trong các tình trạng cần phân biệt. Vì thế, bảng ảnh so màu không nên thay buổi khám. [DermNet: Melasma](https://dermnetnz.org/topics/melasma)
+Tàn nhang, đốm nâu do nắng và tăng sắc tố sau viêm có thể nằm trong các tình trạng cần phân biệt. Vì thế, bảng ảnh so màu không nên thay buổi khám. [DermNet: Melasma](https://dermnetnz.org/topics/melasma) Chị xem thêm bài [phân biệt nám và tàn nhang](/bai/nam-va-tan-nhang/) để biết nên để ý điều gì.
 
 Thay vì cố gắn nhãn ở nhà, chị có thể ghi lại vị trí, thời điểm bắt đầu và những thay đổi đã thấy. Nếu vùng da có đau, ngứa, chảy máu hoặc biểu hiện khác thường, đừng dùng tên “nám” để tự trấn an mà bỏ qua việc kiểm tra.
 

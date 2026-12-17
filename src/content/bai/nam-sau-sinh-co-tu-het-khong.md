@@ -3,6 +3,7 @@ tieuDe: Nám sau sinh có tự hết không? Chị nên chờ thế nào?
 moTa: Nám sau sinh có tự hết không còn tuỳ từng người. Giang giải thích kỳ vọng thực tế, cách chăm da nhẹ nhàng
   và điều cần hỏi bác sĩ khi chị đang cho con bú.
 ngay: '2026-11-27'
+capNhat: 2026-12-17
 chuDe: nam-sam
 tomTat:
 - Nám xuất hiện trong thai kỳ có thể nhạt sau sinh nhưng không phải ai cũng như nhau.
@@ -72,6 +73,8 @@ Nếu chị đang dùng biện pháp tránh thai hoặc thuốc khác, hãy trao
 Giang đề xuất chị chọn một lịch tối giản có thể lặp lại, thay vì lập một chu trình nhiều bước rồi thấy có lỗi mỗi khi bỏ dở. Hãy nhìn vào những thời điểm thực tế trong ngày: lúc đánh răng, trước khi ra ngoài, sau khi đã có người hỗ trợ chăm con.
 
 Về chăm da nám, AAD nhấn mạnh [bảo vệ nắng](/bai/chong-nang-cho-da-nam/) và tránh sản phẩm gây kích ứng. Đó là nền để chị xây lịch chăm sóc, không phải lời hứa rằng chỉ cần làm đủ các bước thì nám chắc chắn nhạt theo một mốc. [AAD: Tự chăm sóc da nám](https://www.aad.org/public/diseases/a-z/melasma-self-care)
+
+Giang có viết riêng về [cách chăm da nám tại nhà](/bai/cham-soc-da-nam-tai-nha/) theo thứ tự ưu tiên, để chị chọn phần vừa sức mình trước.
 
 Chị có thể chuẩn bị như sau:
 

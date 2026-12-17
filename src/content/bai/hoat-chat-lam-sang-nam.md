@@ -3,6 +3,7 @@ tieuDe: 'Hoạt chất làm sáng nám: nên bắt đầu từ đâu?'
 moTa: Hiểu hoạt chất làm sáng nám, giới hạn của từng lựa chọn và cách bắt đầu khi da dễ kích ứng. Giang cùng chị
   phân biệt mỹ phẩm bôi với thuốc cần bác sĩ.
 ngay: '2026-11-27'
+capNhat: 2026-12-17
 chuDe: nam-sam
 tomTat:
 - Chọn hoạt chất cần đi cùng hiểu tình trạng da và khả năng dung nạp.
@@ -104,6 +105,8 @@ Không nên coi bong tróc hay châm chích là một cột mốc bắt buộc p
 Nếu đang được kê thuốc, chị mang cả danh sách mỹ phẩm đến lần tái khám. Hỏi rõ món nào giữ, món nào cần ngừng và khi nào đánh giá lại. Đừng tự thêm serum chỉ vì chưa thấy thay đổi như ảnh của người khác.
 
 Giang mong chị ra khỏi bài này với một quyết định vừa sức: hiểu món mình định dùng trước khi bôi. Không có nghĩa chị phải tự trở thành người phân tích công thức. Khi thông tin vượt quá khả năng tự đánh giá, hỏi bác sĩ là một bước chăm da chủ động.
+
+Những bài khác về chủ đề này Giang gom ở [chuyên mục nám và sạm màu](/chu-de/nam-sam/).
 
 Bài viết chia sẻ thông tin chăm sóc da phổ thông, không thay thế khám và tư vấn của bác sĩ da liễu.
 

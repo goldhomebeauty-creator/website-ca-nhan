@@ -3,6 +3,7 @@ tieuDe: Rửa mặt xong da khô căng có sao không?
 moTa: Rửa mặt xong da khô căng có sao không? Giang cùng chị xem lại cách làm sạch, dưỡng ẩm và dấu hiệu cần hỏi
   bác sĩ, thay vì cố rửa thêm cho thật kỹ mỗi ngày.
 ngay: '2026-11-27'
+capNhat: 2026-12-17
 chuDe: cham-da
 tomTat:
 - Cảm giác căng không phải thước đo da đã được làm sạch tốt.
@@ -93,6 +94,8 @@ Ví dụ giả định: chị đổi sữa rửa mặt và khăn lau trong cùng
 Dưỡng ẩm là một phần chăm sóc da khô, không phải dấu hiệu chị đã thất bại ở bước làm sạch. AAD khuyên thoa dưỡng ẩm khi da còn ẩm sau rửa hoặc tắm, và trao đổi với bác sĩ nếu khô kéo dài hay sản phẩm gây rát. [AAD: Chăm sóc da khô](https://www.aad.org/public/everyday-care/skin-care-basics/dry/dermatologists-tips-relieve-dry-skin)
 
 Điều Giang muốn chị tránh là dùng kem như cách buộc mình chịu một bước rửa luôn gây khó chịu. Chị vẫn có thể dưỡng ẩm, đồng thời xem lại việc làm sạch. Hai việc ấy không loại trừ nhau.
+
+Nếu da vẫn khô sau khi đã đổi cách rửa, chị đọc tiếp bài [da khô phải làm sao](/bai/da-kho-phai-lam-sao/).
 
 Khi lựa chọn, hãy bắt đầu từ món chị đang có và hướng dẫn của nó. Đừng biến câu hỏi “da có đang khô không?” thành danh sách nhiều lớp dưỡng bắt buộc. Nếu một món khiến chị rát rõ, việc tiếp tục xếp thêm sản phẩm lên trên không giúp xác định vấn đề.
 

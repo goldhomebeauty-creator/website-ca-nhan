@@ -3,6 +3,7 @@ tieuDe: 'Sai lầm khi chăm da nám: những điều nên xem lại'
 moTa: Sai lầm khi chăm da nám thường bắt đầu từ kỳ vọng quá nhanh. Giang cùng chị xem lại chống nắng, kích ứng và
   giới hạn của tự chăm sóc trước khi đổi cách.
 ngay: '2026-11-27'
+capNhat: 2026-12-17
 chuDe: nam-sam
 tomTat:
 - Không dùng cảm giác rát để đánh giá sản phẩm đang có tác dụng.
@@ -92,6 +93,8 @@ Chị có quyền chưa quyết định trong lần nghe tư vấn đầu tiên.
 Nám có thể tái phát. Vì vậy, một giai đoạn cải thiện không phải lời bảo đảm rằng mọi chăm sóc đều có thể dừng. [DermNet: Melasma](https://dermnetnz.org/topics/melasma)
 
 Nếu nám đậm lại, chị hãy mang thông tin đã ghi để trao đổi thay vì tự trách. Có thể [kế hoạch cần được xem lại](/bai/kien-nhan-khi-cham-da/); điều đó không cho phép ai kết luận chị lười hay thiếu kiên trì chỉ bằng một ảnh chụp.
+
+Khi sắp xếp lại việc chăm hằng ngày, chị có thể bắt đầu từ bài [chăm sóc da nám tại nhà nên ưu tiên điều gì](/bai/cham-soc-da-nam-tai-nha/).
 
 Điều Giang mong chị tránh nhất là đưa ra quyết định tiếp theo trong lúc quá thất vọng. Chị có thể dừng việc mua thêm, gom nhãn sản phẩm đang dùng và đặt một buổi tư vấn. Mỗi lần xem lại nên giúp kế hoạch rõ hơn, không làm chị sợ làn da của mình hơn.
 

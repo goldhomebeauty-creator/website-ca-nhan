@@ -3,6 +3,7 @@ tieuDe: Nám và thâm mụn khác nhau thế nào?
 moTa: Nám và thâm mụn khác nhau thế nào? Giang giải thích dấu hiệu gợi ý, giới hạn tự nhận biết, lúc cần khám sớm
   và thông tin chị nên chuẩn bị khi gặp bác sĩ.
 ngay: '2026-11-27'
+capNhat: 2026-12-17
 chuDe: nam-sam
 tomTat:
 - Đốm nâu không mặc nhiên là nám hoặc thâm sau mụn.
@@ -65,6 +66,8 @@ Giang thích bắt đầu bằng câu chuyện xuất hiện hơn là hỏi màu
 Một hình minh họa có thể giúp chị hiểu thuật ngữ. Nhưng nó không chứa lịch sử làn da của chị, những sản phẩm đã dùng hay cảm giác đi kèm. So ảnh giống nhau rồi chọn cách điều trị giống nhau là bước nhảy mà Giang không muốn chị phải đánh cược.
 
 Theo AAD, bác sĩ thường khám trực tiếp để nhận diện nám; trong một số trường hợp có thể dùng thiết bị hoặc đánh giá thêm để phân biệt tình trạng khác. Điều đó cho thấy việc gọi tên không chỉ dựa vào một chi tiết nhìn thấy trên ảnh. [AAD: Chẩn đoán nám](https://www.aad.org/public/diseases/a-z/melasma-treatment)
+
+Nếu chị băn khoăn giữa nám và tàn nhang, Giang có bài riêng về [nám và tàn nhang khác nhau thế nào](/bai/nam-va-tan-nhang/).
 
 Nếu muốn mang ảnh tới buổi khám, chị nên dùng ảnh sẵn có để kể diễn biến. Không cần chỉnh màu cho vùng sạm hiện rõ hơn hoặc cố chụp sao cho giống hình bệnh trên mạng. Có thể ghi đơn giản thời điểm chụp và khi ấy chị đang dùng gì.
 

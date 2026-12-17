@@ -2,6 +2,7 @@
 tieuDe: "Da chị thuộc loại nào? Cách tự xác định tại nhà"
 moTa: "Cách tự xác định loại da tại nhà: da thường, khô, dầu, hỗn hợp hay nhạy cảm, dấu hiệu nhận biết từng loại và cách chăm cơ bản cho đúng làn da của mình."
 ngay: 2026-11-27
+capNhat: 2026-12-17
 chuDe: cham-da
 anh: ../../assets/anh/tu-van-soi-da.webp
 anhMoTa: "Giang tư vấn và soi da cho khách"
@@ -75,6 +76,8 @@ Dù loại da nào, nền tảng vẫn là ba bước: làm sạch dịu nhẹ, 
 - Da khô: kem dưỡng đặc hơn, giàu dưỡng ẩm.
 - Da hỗn hợp: có thể dùng loại nhẹ cho vùng chữ T, loại đặc hơn cho hai má.
 - Da nhạy cảm: ít thành phần, không hương liệu, thử từng sản phẩm một.
+
+Nếu chị thuộc nhóm da khô, Giang có bài riêng về [cách chăm da khô nhẹ nhàng hơn](/bai/da-kho-phai-lam-sao/).
 
 Chi tiết từng bước có trong bài [quy trình chăm da 3 bước tối giản](/bai/quy-trinh-cham-da-3-buoc-toi-gian/). Khi đi mua, chị đọc thêm [cách đọc bảng thành phần mỹ phẩm](/bai/cach-doc-bang-thanh-phan-my-pham/) để chọn đúng.
 

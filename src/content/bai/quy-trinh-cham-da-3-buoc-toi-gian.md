@@ -2,6 +2,7 @@
 tieuDe: "Quy trình chăm da 3 bước tối giản cho người bận"
 moTa: "Quy trình chăm da tối giản 3 bước: làm sạch dịu nhẹ, dưỡng ẩm và chống nắng. Cách làm từng bước đúng, thứ tự sáng tối và khi nào mới nên thêm hoạt chất."
 ngay: 2026-11-27
+capNhat: 2026-12-17
 chuDe: cham-da
 anh: ../../assets/anh/duong-da-buoi-toi.webp
 anhMoTa: "Giang dưỡng da buổi tối"
@@ -55,6 +56,8 @@ Buổi tối, nếu chị có trang điểm hoặc bôi kem chống nắng, hãy
 Kem dưỡng ẩm giúp giữ nước trong da và hỗ trợ hàng rào bảo vệ da. Mẹo nhỏ: **bôi kem dưỡng khi da còn hơi ẩm**, ngay sau khi thấm khô mặt, để giữ nước tốt hơn.
 
 Chọn kết cấu theo loại da: da dầu dùng dạng gel mỏng, da khô dùng dạng kem đặc hơn. Chưa rõ da mình thuộc loại nào thì chị đọc bài [da chị thuộc loại nào](/bai/da-thuoc-loai-nao/).
+
+Đã dưỡng đều mà da vẫn khô, chị xem bài [da khô nên chăm thế nào](/bai/da-kho-phai-lam-sao/).
 
 ## Bước 3: Chống nắng mỗi sáng
 

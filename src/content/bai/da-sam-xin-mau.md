@@ -2,6 +2,7 @@
 tieuDe: "Da sạm xỉn màu: chăm thế nào, khi nào cần khám?"
 moTa: "Da sạm xỉn màu do nhiều nguyên nhân. Giang cùng chị hiểu cơ chế tăng sắc tố, những bước chăm sóc tại nhà có thể làm và dấu hiệu cần đến bác sĩ da liễu."
 ngay: 2026-12-04
+capNhat: 2026-12-17
 chuDe: nam-sam
 anh: ../../assets/anh/da-sam-xin-mau-bia.webp
 anhMoTa: "Tuýp kem chống nắng SPF không có nhãn hàng đặt bên khay sứ trắng, nền sáng mềm, không có người"
@@ -64,6 +65,8 @@ Các nguyên nhân phổ biến:
 Nám (melasma) thường có đặc điểm: mảng sẫm màu theo hình dạng đối xứng hai bên mặt, thường ở gò má, trán, trên môi, liên quan chặt chẽ đến nội tiết và nắng. Nám rất nhạy cảm với tia UV và thường trở nặng khi tiếp xúc nắng. Bài [nám da là gì](/bai/nam-da-la-gi/) đi sâu hơn vào đặc điểm của nám.
 
 Sạm da nói chung (hyperpigmentation) là thuật ngữ rộng hơn. Vết thâm sau mụn, đốm nâu do nắng, vùng da sẫm sau tổn thương - đều là các dạng hyperpigmentation. Chúng không nhất thiết theo mảng đối xứng và không nhất thiết liên quan đến nội tiết.
+
+Một trường hợp khác cũng hay bị gọi lẫn là tàn nhang, chị đọc ở bài [nám và tàn nhang](/bai/nam-va-tan-nhang/).
 
 Điều này quan trọng vì: các hoạt chất hỗ trợ nám (như chống nắng phổ rộng, oxit sắt) và các hoạt chất hỗ trợ sạm chung có phần khác nhau. Nếu chị chưa rõ mình đang đối mặt với loại nào, buổi khám da liễu sẽ cho câu trả lời rõ hơn nhiều bài đọc online.
 

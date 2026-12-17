@@ -2,6 +2,7 @@
 tieuDe: "Nám tái phát khi đã nhạt: cần xem lại điều gì?"
 moTa: "Nghi nám tái phát sau khi đã nhạt? Đừng vội kết luận lần điều trị trước thất bại. Giang cùng chị xem lại diễn biến, việc chăm da và câu hỏi duy trì."
 ngay: 2026-12-02
+capNhat: 2026-12-17
 chuDe: nam-sam
 tomTat:
   - "Thấy màu da đậm hơn là một quan sát, chưa phải chẩn đoán tái phát nám."
@@ -76,6 +77,8 @@ AAD cũng nêu bảo vệ da khỏi nắng có thể giúp nám nhạt và hạn
 Khi chuẩn bị trao đổi, chị hãy kể lịch sinh hoạt thực tế thay vì chỉ nói “em chống nắng đầy đủ”. Chị làm việc ở đâu, có những khoảng di chuyển nào, đã dùng sản phẩm gì và có vướng điều gì khi dùng? Nếu có phần hướng dẫn chưa làm được, nói thật phần ấy sẽ giúp kế hoạch gần với cuộc sống hơn.
 
 Một thông tin khác là cảm giác khi bôi. Sản phẩm gây rát hoặc châm chích có thể làm đốm sắc tố đậm thêm do kích ứng. Không nên tự diễn giải điều đó là sản phẩm đang “đẩy nám”. [AAD về sản phẩm dịu nhẹ cho da nám](https://www.aad.org/public/diseases/a-z/melasma-self-care).
+
+Nếu muốn rà lại từng bước, chị đọc thêm [các bước chăm sóc da nám tại nhà](/bai/cham-soc-da-nam-tai-nha/).
 
 Chị không phải kể sao cho đạt điểm chăm da. Có ngày bận, có sản phẩm khó dùng, có chỉ dẫn mình chưa hiểu hết: tất cả đều là dữ kiện để hỏi lại. Phần bảo vệ khỏi ánh sáng được trình bày riêng trong bài [chống nắng cho da nám](/bai/chong-nang-cho-da-nam/); ở đây, điều quan trọng là nối hướng dẫn với cách chị đang thực hiện.
 
