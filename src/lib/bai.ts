@@ -55,7 +55,7 @@ export function phutDocBai(b: CollectionEntry<'bai'>): number {
 }
 
 export const KENH = {
-  youtube: 'https://www.youtube.com/@L%C3%AAThuGiangOfficial',
+  youtube: 'https://www.youtube.com/@lethugiang-com',
   facebook: 'https://www.facebook.com/lethugiang.official',
   messenger: 'https://m.me/lethugiang.official',
   zalo: 'https://zalo.me/0946789136',
