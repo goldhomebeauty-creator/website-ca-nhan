@@ -2,10 +2,11 @@
 tieuDe: "Da chị thuộc loại nào? Cách tự xác định tại nhà"
 moTa: "Cách tự xác định loại da tại nhà: da thường, khô, dầu, hỗn hợp hay nhạy cảm, dấu hiệu nhận biết từng loại và cách chăm cơ bản cho đúng làn da của mình."
 ngay: 2026-11-27
-capNhat: 2026-12-17
+capNhat: 2026-12-23
 chuDe: cham-da
-anh: ../../assets/anh/tu-van-soi-da.webp
-anhMoTa: "Giang tư vấn và soi da cho khách"
+anh: ../../assets/anh/mun-noi-tiet-o-cam-bia-so-va-guong.webp
+anhMoTa: "Tay ghi sổ cạnh gương cầm tay và tách trà, ghi lại tình trạng da để tự xác định loại da"
+anhChuThich: "Ảnh minh hoạ"
 lienQuan:
   - quy-trinh-cham-da-3-buoc-toi-gian
   - cach-doc-bang-thanh-phan-my-pham
@@ -31,14 +32,14 @@ gapBacSi:
   - "Da ngứa, nổi mẩn khi dùng hầu hết các sản phẩm."
 hoiDap:
   - hoi: "Da dầu có cần kem dưỡng ẩm không?"
-    dap: "Có. Da dầu vẫn có thể thiếu nước. Chị chọn loại kem dưỡng mỏng nhẹ, dạng gel hoặc lotion, thay vì bỏ hẳn bước dưỡng ẩm."
+    dap: "Có. Chị chọn loại kem dưỡng mỏng nhẹ, dạng gel hoặc lotion, thay vì bỏ hẳn bước dưỡng ẩm."
   - hoi: "Loại da có thay đổi được không?"
     dap: "Có thể thay đổi theo tuổi tác, thời tiết, nội tiết như mang thai, sau sinh, và theo cách chăm da. Vì vậy thỉnh thoảng chị nên kiểm tra lại."
   - hoi: "Da nhạy cảm có phải là một loại da riêng không?"
     dap: "Da nhạy cảm có thể đi kèm bất kỳ loại da nào: da khô nhạy cảm, da dầu nhạy cảm. Dấu hiệu là dễ đỏ, rát, châm chích khi dùng sản phẩm mới."
 ---
 
-Chị đã từng mua một lọ kem được khen rất nhiều, dùng xong lại thấy bí, nổi mụn hay khô căng? Rất có thể sản phẩm không sai, chỉ là nó không hợp loại da của chị. Hiểu da là bước đầu tiên trong lộ trình chăm da Giang luôn khuyên. Bài này giúp chị tự xác định loại da tại nhà, không cần máy móc.
+Chị đã từng mua một lọ kem được khen rất nhiều, dùng xong lại thấy bí, nổi mụn hay khô căng? Một lý do có thể là sản phẩm chưa hợp với loại da của chị. Hiểu da là bước đầu tiên trong lộ trình chăm da Giang luôn khuyên. Bài này giúp chị tự xác định loại da tại nhà, không cần máy móc.
 
 ## Có những loại da nào?
 
@@ -66,7 +67,7 @@ Cách đọc kết quả:
 
 ## Loại da không cố định mãi
 
-Da chị năm 25 tuổi khác da chị năm 40. Mùa hè da tiết dầu nhiều hơn, mùa đông khô hơn. Mang thai, sau sinh, thay đổi nội tiết cũng làm da khác đi. Thói quen chà xát mạnh hay dùng quá nhiều hoạt chất có thể khiến da dầu trở nên khô rát và nhạy cảm. Vì vậy, mỗi lần đổi mùa, chị nên kiểm tra lại.
+Da chị năm 25 tuổi khác da chị năm 40. Loại da có thể đổi giữa mùa hè và mùa đông. Mang thai, cho con bú, thay đổi nội tiết cũng có thể làm da khác đi. Thói quen chà xát mạnh hay dùng quá nhiều hoạt chất có thể khiến da dầu trở nên khô rát và nhạy cảm. Vì vậy, mỗi lần đổi mùa, chị nên kiểm tra lại.
 
 ## Biết loại da rồi, chăm thế nào?
 
@@ -82,5 +83,5 @@ Nếu chị thuộc nhóm da khô, Giang có bài riêng về [cách chăm da kh
 Chi tiết từng bước có trong bài [quy trình chăm da 3 bước tối giản](/bai/quy-trinh-cham-da-3-buoc-toi-gian/). Khi đi mua, chị đọc thêm [cách đọc bảng thành phần mỹ phẩm](/bai/cach-doc-bang-thanh-phan-my-pham/) để chọn đúng.
 
 ## Nguồn tham khảo
-- [Cleveland Clinic: Understanding your skin type](https://health.clevelandclinic.org/understanding-skin-types)
+- [Cleveland Clinic: What Is My Skin Type and Why Does It Matter?](https://health.clevelandclinic.org/understanding-skin-types)
 - [DermNet: Soaps and cleansers](https://dermnetnz.org/topics/soaps-and-cleansers)
