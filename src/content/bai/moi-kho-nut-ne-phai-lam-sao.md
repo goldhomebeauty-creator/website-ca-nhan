@@ -3,8 +3,8 @@ tieuDe: "Môi khô nứt nẻ phải làm sao? Chăm dịu tại nhà"
 moTa: "Môi khô nứt nẻ mùa hanh khiến chị cứ muốn liếm, muốn bóc. Giang nói về nguyên nhân hay gặp, cách chăm dịu tại nhà và lúc nào nên đi khám bác sĩ."
 ngay: 2026-12-26
 chuDe: cham-da
-anh: ../../assets/anh/boi-kem-chong-nang-co-can-tay-trang-khong-05-duong-am.webp
-anhMoTa: "Khăn mềm, hũ kem dưỡng mở nắp và bát nước đặt trên mặt bàn đá"
+anh: ../../assets/anh/giac-ngu-va-lan-da-dau-giuong.webp
+anhMoTa: "Đèn ngủ, cuốn sách và cốc nước trên tủ đầu giường cạnh chăn gối"
 anhChuThich: "Ảnh minh hoạ."
 tomTat:
   - "Liếm môi, cắn và bóc da khô thường làm môi khô lâu hơn."

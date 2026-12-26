@@ -3,8 +3,8 @@ tieuDe: "Ngồi cạnh cửa kính, trong ô tô có sạm da không?"
 moTa: "Ngồi cạnh cửa kính hay lái ô tô cả buổi, da có sạm không? Giang giải thích tia nắng nào còn xuyên qua kính và cách che đơn giản cho chị hay bị nám."
 ngay: 2026-12-26
 chuDe: nam-sam
-anh: ../../assets/anh/cach-boi-kem-chong-nang-dung-cach-bia-che-nang.webp
-anhMoTa: "Mũ cói, kính râm, ô gấp và túi vải đặt trên ghế gỗ cạnh cửa ra vào"
+anh: ../../assets/anh/nam-da-la-gi-che-nang.webp
+anhMoTa: "Người phụ nữ đội mũ rộng vành đứng trên lối đi rợp bóng cây"
 anhChuThich: "Ảnh minh hoạ."
 tomTat:
   - "Kính chặn khá tốt tia UVB nhưng vẫn có thể để tia UVA và ánh sáng nhìn thấy đi qua."

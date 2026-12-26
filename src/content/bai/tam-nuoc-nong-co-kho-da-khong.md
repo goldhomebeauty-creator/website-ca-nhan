@@ -3,8 +3,8 @@ tieuDe: "Tắm nước nóng lâu có làm khô da không?"
 moTa: "Tắm nước nóng lâu ngày lạnh rất dễ chịu nhưng da hay căng, ngứa sau đó. Giang giải thích vì sao và cách tắm ấm, giữ ẩm để da đỡ khô trong mùa hanh."
 ngay: 2026-12-26
 chuDe: loi-song
-anh: ../../assets/anh/hang-rao-bao-ve-da-bi-ton-thuong-01-khan-sach.webp
-anhMoTa: "Cốc nước, chậu cây xanh và khăn trắng gấp gọn trên kệ gỗ cạnh cửa sổ"
+anh: ../../assets/anh/cham-da-mun-rua-mat.webp
+anhMoTa: "Người phụ nữ đeo băng đô rửa mặt bên bồn, khăn trắng đặt bên cạnh"
 anhChuThich: "Ảnh minh hoạ."
 tomTat:
   - "Nước càng nóng và tắm càng lâu, lớp dầu tự nhiên giữ ẩm cho da càng dễ bị cuốn đi."
