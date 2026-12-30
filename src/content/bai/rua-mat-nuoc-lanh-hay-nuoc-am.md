@@ -2,8 +2,8 @@
 tieuDe: "Rửa mặt nước lạnh hay nước ấm trong ngày rét?"
 moTa: "Rửa mặt nước lạnh hay nước ấm tốt cho da? Giang kể thói quen cũ của mình, cách chỉnh nhiệt độ nước, rửa mặt ngày rét và lúc nào chị nên đi khám da."
 ngay: 2026-12-30
-anh: ../../assets/anh/hang-rao-bao-ve-da-bi-ton-thuong-02-tham-khan.webp
-anhMoTa: "Hai bàn tay thấm khô bằng khăn bông màu kem bên chậu rửa trắng"
+anh: ../../assets/anh/rua-mat-nuoc-lanh-hay-nuoc-am-bia.webp
+anhMoTa: "Chậu sứ trắng đựng nước ấm bên ca men, khăn gấp và tuýp kem trên bàn gỗ cạnh cửa sổ"
 anhChuThich: "Ảnh minh hoạ tạo bằng AI"
 chuDe: cham-da
 tomTat:
